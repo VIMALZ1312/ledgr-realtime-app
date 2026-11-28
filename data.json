@@ -2,7 +2,7 @@
   "kpis": {
     "income": 17291.08,
     "income_period": "November 2026",
-    "true_outflows": 5038.51,
+    "true_outflows": 5154.51,
     "outflows_period": "November 2026",
     "investments": 0,
     "india_total": 1083.67
@@ -64,7 +64,7 @@
       "type": "depository",
       "subtype": "checking",
       "balance": 22.63,
-      "available": 22.63,
+      "available": 1022.63,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -190,7 +190,7 @@
       "type": "depository",
       "subtype": "checking",
       "balance": 22.63,
-      "available": 22.63,
+      "available": 1022.63,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -232,7 +232,7 @@
       "type": "depository",
       "subtype": "checking",
       "balance": 18864.07,
-      "available": 18864.07,
+      "available": 17864.07,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -344,7 +344,7 @@
     "Refund": -11835.699999999999,
     "Gas/Travel": 8624.199999999999,
     "Shopping": 27061.710000000003,
-    "Groceries": 6098.819999999999,
+    "Groceries": 6214.819999999999,
     "Restaurants": 5011.88,
     "Tax/Professional": 19417.010000000002,
     "Insurance": 496.64
@@ -615,8 +615,25 @@
       "period_label": "October 2026"
     }
   ],
-  "pending_transactions": [],
+  "pending_transactions": [
+    {
+      "date": "11-28",
+      "desc": "Garden Farm",
+      "amount": 116,
+      "category": "Groceries",
+      "bank": "BofA",
+      "pending": true
+    }
+  ],
   "detected_recurring": [
+    {
+      "desc": "Garden Farm",
+      "category": "Shopping",
+      "count": 14,
+      "months": 11,
+      "avg_amount": 70.07,
+      "last_amount": 79.37
+    },
     {
       "desc": "ShopRite",
       "category": "Groceries",
@@ -640,14 +657,6 @@
       "months": 11,
       "avg_amount": 18.43,
       "last_amount": 28.24
-    },
-    {
-      "desc": "Garden Farm",
-      "category": "Shopping",
-      "count": 13,
-      "months": 10,
-      "avg_amount": 66.54,
-      "last_amount": 79.37
     },
     {
       "desc": "BP",
@@ -1581,7 +1590,7 @@
       "income": 17291.08,
       "bofa_income": 17291.08,
       "td_income": 0,
-      "outflows": 5038.51,
+      "outflows": 5154.51,
       "xoom": 0,
       "investments": 0
     }
@@ -9024,10 +9033,10 @@
         "Gas/Travel": 612.51,
         "Shopping": 1036.44,
         "Restaurants": 204.29,
-        "Groceries": 708.41,
+        "Groceries": 824.41,
         "Refund": -75.98
       },
-      "total": 5038.509999999999,
+      "total": 5154.509999999999,
       "transactions": [
         {
           "id": "YDE1KKBbaLt1rwnmzMa3hLnPR4A1mqCzNJDn8",
@@ -9919,6 +9928,20 @@
           "category": "Healthcare",
           "city": null,
           "state": "NJ",
+          "bank": "BofA",
+          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
+          "mask": "2776",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "DJDLbxYRw0SaEvL0LEeys0kewa69zYFqBj0Z6",
+          "date": "11-28",
+          "desc": "Garden Farm",
+          "amount": 116,
+          "category": "Groceries",
+          "city": "Brunswick",
+          "state": null,
           "bank": "BofA",
           "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
           "mask": "2776",
@@ -28894,8 +28917,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-11-28T11:01:41.058Z",
-  "rebuilt_at": "2026-11-28T11:01:41.681Z",
+  "generated_at": "2026-11-28T23:01:44.118Z",
+  "rebuilt_at": "2026-11-28T23:01:44.782Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -28923,7 +28946,7 @@
           "7309",
           "8206"
         ],
-        "txns": 251,
+        "txns": 252,
         "pages": 1,
         "truncated": false,
         "last_txn": "2026-11-28"
@@ -28980,8 +29003,8 @@
           "5677",
           "9715"
         ],
-        "txns": 390,
-        "pages": 1,
+        "txns": 393,
+        "pages": 2,
         "truncated": false,
         "last_txn": "2026-11-28"
       },
@@ -29033,16 +29056,16 @@
       "pnc",
       "zillow",
       "td",
-      "robin",
-      "wf",
       "wifebofa",
-      "bofa"
+      "robin",
+      "bofa",
+      "wf"
     ],
     "refresh_errors": {
       "discover": "PRODUCTS_NOT_SUPPORTED"
     },
     "cached_balances": [],
-    "txns_fetched": 1449,
+    "txns_fetched": 1453,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
@@ -29051,7 +29074,7 @@
       "discover": "ADDITIONAL_CONSENT_REQUIRED",
       "robin": "ADDITIONAL_CONSENT_REQUIRED"
     },
-    "duplicates_removed": 26,
+    "duplicates_removed": 27,
     "duplicate_sample": [
       {
         "mask": "1739",
