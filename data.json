@@ -148,7 +148,7 @@
       "type": "credit",
       "subtype": "credit card",
       "balance": 457.86,
-      "available": 2253,
+      "available": 2247,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -28612,7 +28612,7 @@
           "k": "7309"
         }
       ],
-      "days": 28,
+      "days": 29,
       "days_in_month": 30
     }
   },
@@ -28917,8 +28917,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-11-28T23:01:44.118Z",
-  "rebuilt_at": "2026-11-28T23:01:44.782Z",
+  "generated_at": "2026-11-29T11:01:40.513Z",
+  "rebuilt_at": "2026-11-29T11:01:41.131Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -28949,7 +28949,7 @@
         "txns": 252,
         "pages": 1,
         "truncated": false,
-        "last_txn": "2026-11-28"
+        "last_txn": "2026-11-29"
       },
       {
         "nickname": "wf",
@@ -29056,9 +29056,9 @@
       "pnc",
       "zillow",
       "td",
-      "wifebofa",
-      "robin",
       "bofa",
+      "robin",
+      "wifebofa",
       "wf"
     ],
     "refresh_errors": {
