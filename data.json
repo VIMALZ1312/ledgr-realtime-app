@@ -2,7 +2,7 @@
   "kpis": {
     "income": 17291.08,
     "income_period": "November 2026",
-    "true_outflows": 5154.51,
+    "true_outflows": 5189.16,
     "outflows_period": "November 2026",
     "investments": 0,
     "india_total": 1083.67
@@ -148,7 +148,7 @@
       "type": "credit",
       "subtype": "credit card",
       "balance": 457.86,
-      "available": 2247,
+      "available": 2028,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -343,9 +343,9 @@
     "Tech/Subs": 16398.890000000003,
     "Refund": -11835.699999999999,
     "Gas/Travel": 8624.199999999999,
-    "Shopping": 27061.710000000003,
+    "Shopping": 27088.370000000003,
     "Groceries": 6214.819999999999,
-    "Restaurants": 5011.88,
+    "Restaurants": 5019.87,
     "Tax/Professional": 19417.010000000002,
     "Insurance": 496.64
   },
@@ -621,6 +621,22 @@
       "desc": "Garden Farm",
       "amount": 116,
       "category": "Groceries",
+      "bank": "BofA",
+      "pending": true
+    },
+    {
+      "date": "11-29",
+      "desc": "Mahtani Jewelers",
+      "amount": 26.66,
+      "category": "Shopping",
+      "bank": "BofA",
+      "pending": true
+    },
+    {
+      "date": "11-29",
+      "desc": "Nayax Vending",
+      "amount": 7.99,
+      "category": "Restaurants",
       "bank": "BofA",
       "pending": true
     }
@@ -1590,7 +1606,7 @@
       "income": 17291.08,
       "bofa_income": 17291.08,
       "td_income": 0,
-      "outflows": 5154.51,
+      "outflows": 5189.16,
       "xoom": 0,
       "investments": 0
     }
@@ -9031,12 +9047,12 @@
         "Healthcare": 211.25999999999996,
         "Insurance": 265.9,
         "Gas/Travel": 612.51,
-        "Shopping": 1036.44,
-        "Restaurants": 204.29,
+        "Shopping": 1063.1,
+        "Restaurants": 212.28,
         "Groceries": 824.41,
         "Refund": -75.98
       },
-      "total": 5154.509999999999,
+      "total": 5189.159999999999,
       "transactions": [
         {
           "id": "YDE1KKBbaLt1rwnmzMa3hLnPR4A1mqCzNJDn8",
@@ -9941,6 +9957,34 @@
           "amount": 116,
           "category": "Groceries",
           "city": "Brunswick",
+          "state": null,
+          "bank": "BofA",
+          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
+          "mask": "2776",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "41g9ynB68xHJX68N8XANTMv8OZQN0DCRgeyBo",
+          "date": "11-29",
+          "desc": "Mahtani Jewelers",
+          "amount": 26.66,
+          "category": "Shopping",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
+          "mask": "2776",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "aYQMpdmRV6T7gOM4MgA4HPLmDdzKVyH7NRLgN",
+          "date": "11-29",
+          "desc": "Nayax Vending",
+          "amount": 7.99,
+          "category": "Restaurants",
+          "city": null,
           "state": null,
           "bank": "BofA",
           "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
@@ -28917,8 +28961,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-11-29T11:01:40.513Z",
-  "rebuilt_at": "2026-11-29T11:01:41.131Z",
+  "generated_at": "2026-11-29T23:01:43.951Z",
+  "rebuilt_at": "2026-11-29T23:01:44.575Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -29003,10 +29047,10 @@
           "5677",
           "9715"
         ],
-        "txns": 393,
+        "txns": 395,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-11-28"
+        "last_txn": "2026-11-29"
       },
       {
         "nickname": "zillow",
@@ -29056,8 +29100,8 @@
       "pnc",
       "zillow",
       "td",
-      "bofa",
       "robin",
+      "bofa",
       "wifebofa",
       "wf"
     ],
@@ -29065,7 +29109,7 @@
       "discover": "PRODUCTS_NOT_SUPPORTED"
     },
     "cached_balances": [],
-    "txns_fetched": 1453,
+    "txns_fetched": 1455,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
