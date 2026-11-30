@@ -2,7 +2,7 @@
   "kpis": {
     "income": 17291.08,
     "income_period": "November 2026",
-    "true_outflows": 5189.16,
+    "true_outflows": 5499.67,
     "outflows_period": "November 2026",
     "investments": 0,
     "india_total": 1083.67
@@ -16,7 +16,7 @@
       "outflows": 0
     },
     "wf": {
-      "balance": 457.86,
+      "balance": 768.37,
       "is_credit": true,
       "period_label": "Live",
       "wf_checking": 10.71
@@ -147,8 +147,8 @@
       "mask": "9762",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 457.86,
-      "available": 2028,
+      "balance": 768.37,
+      "available": 2003,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -325,9 +325,9 @@
   ],
   "net_worth": {
     "total_checking": 75823.19,
-    "total_credit": 1403.3400000000001,
+    "total_credit": 1713.85,
     "total_loans": 384584.29,
-    "net": -310164.43999999994
+    "net": -310474.94999999995
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -338,14 +338,14 @@
     "by_month": []
   },
   "spending": {
-    "Entertainment": 3121.2299999999996,
+    "Entertainment": 3205.4599999999996,
     "Healthcare": 4626.929999999999,
     "Tech/Subs": 16398.890000000003,
     "Refund": -11835.699999999999,
-    "Gas/Travel": 8624.199999999999,
+    "Gas/Travel": 8644.449999999999,
     "Shopping": 27088.370000000003,
     "Groceries": 6214.819999999999,
-    "Restaurants": 5019.87,
+    "Restaurants": 5225.9,
     "Tax/Professional": 19417.010000000002,
     "Insurance": 496.64
   },
@@ -733,9 +733,9 @@
     {
       "desc": "Apple",
       "category": "Shopping",
-      "count": 27,
+      "count": 28,
       "months": 9,
-      "avg_amount": 22.6,
+      "avg_amount": 24.8,
       "last_amount": 5.32
     },
     {
@@ -1606,7 +1606,7 @@
       "income": 17291.08,
       "bofa_income": 17291.08,
       "td_income": 0,
-      "outflows": 5189.16,
+      "outflows": 5499.67,
       "xoom": 0,
       "investments": 0
     }
@@ -9043,16 +9043,16 @@
       "period": "2026-11",
       "categories": {
         "Tech/Subs": 1978.0500000000002,
-        "Entertainment": 97.63,
+        "Entertainment": 181.86,
         "Healthcare": 211.25999999999996,
         "Insurance": 265.9,
-        "Gas/Travel": 612.51,
+        "Gas/Travel": 632.76,
         "Shopping": 1063.1,
-        "Restaurants": 212.28,
+        "Restaurants": 418.3099999999999,
         "Groceries": 824.41,
         "Refund": -75.98
       },
-      "total": 5189.159999999999,
+      "total": 5499.669999999999,
       "transactions": [
         {
           "id": "YDE1KKBbaLt1rwnmzMa3hLnPR4A1mqCzNJDn8",
@@ -9720,6 +9720,62 @@
           "category": "Shopping",
           "city": null,
           "state": null,
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "9ZOgpP1wgEtJ6yMMM8EJSY5yQ4zLDjhwQBA39",
+          "date": "11-29",
+          "desc": "Apple",
+          "amount": 84.23,
+          "category": "Entertainment",
+          "city": null,
+          "state": "CA",
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "V45azrwOaPH0L6oooqQ0U0xZen4XQ3FEBxRbo",
+          "date": "11-28",
+          "desc": "Hooters",
+          "amount": 135.75,
+          "category": "Restaurants",
+          "city": "Atlantic City",
+          "state": "NJ",
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "OKokzPgQk7h14Bqqqdx1SPmLezxVBYIbYRw0q",
+          "date": "11-27",
+          "desc": "ParkWhiz",
+          "amount": 20.25,
+          "category": "Gas/Travel",
+          "city": "Austin",
+          "state": "TX",
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "M3EyzxmZyjco9rbbbq0oc3q4EeVMvAc9EY8LE",
+          "date": "11-27",
+          "desc": "Houseofbi",
+          "amount": 70.28,
+          "category": "Restaurants",
+          "city": null,
+          "state": "CA",
           "bank": "Wells Fargo",
           "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
           "mask": "9762",
@@ -16296,6 +16352,36 @@
       "category": "Entertainment",
       "city": null,
       "state": "TN",
+      "period": "2026-11",
+      "period_label": "November 2026"
+    },
+    {
+      "date": "11-29",
+      "desc": "Apple",
+      "amount": 84.23,
+      "category": "Entertainment",
+      "city": null,
+      "state": "CA",
+      "period": "2026-11",
+      "period_label": "November 2026"
+    },
+    {
+      "date": "11-27",
+      "desc": "ParkWhiz",
+      "amount": 20.25,
+      "category": "Gas/Travel",
+      "city": "Austin",
+      "state": "TX",
+      "period": "2026-11",
+      "period_label": "November 2026"
+    },
+    {
+      "date": "11-27",
+      "desc": "Houseofbi",
+      "amount": 70.28,
+      "category": "Restaurants",
+      "city": null,
+      "state": "CA",
       "period": "2026-11",
       "period_label": "November 2026"
     },
@@ -27701,8 +27787,8 @@
         "other_in": 0
       },
       "spent": {
-        "total": 12516.94,
-        "purchases": 4989.49,
+        "total": 12827.45,
+        "purchases": 5300,
         "refunds": 75.98,
         "loans": 4540.74,
         "fees": 108.25,
@@ -27720,14 +27806,14 @@
       "by_category": {
         "Bills & utilities": 1047.98,
         "Sent to India": 2799.44,
-        "Entertainment": 97.63,
+        "Entertainment": 181.86,
         "Tech/Subs": 16.45,
         "Healthcare": 211.26,
         "Insurance": 265.9,
-        "Gas/Travel": 612.51,
+        "Gas/Travel": 632.76,
         "Shopping": 911.44,
         "Kids": 834.2,
-        "Restaurants": 183.71,
+        "Restaurants": 389.74,
         "Groceries": 708.41,
         "AI tools": 100,
         "Zelle to people": 155
@@ -28643,6 +28729,42 @@
           "g": "Gas/Travel",
           "b": "BofA",
           "k": "7309"
+        },
+        {
+          "id": "OKokzPgQk7h14Bqqqdx1SPmLezxVBYIbYRw0q",
+          "d": "11-27",
+          "n": "ParkWhiz",
+          "a": 20.25,
+          "g": "Gas/Travel",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
+          "id": "M3EyzxmZyjco9rbbbq0oc3q4EeVMvAc9EY8LE",
+          "d": "11-27",
+          "n": "Houseofbi",
+          "a": 70.28,
+          "g": "Restaurants",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
+          "id": "V45azrwOaPH0L6oooqQ0U0xZen4XQ3FEBxRbo",
+          "d": "11-28",
+          "n": "Hooters",
+          "a": 135.75,
+          "g": "Restaurants",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
+          "id": "9ZOgpP1wgEtJ6yMMM8EJSY5yQ4zLDjhwQBA39",
+          "d": "11-29",
+          "n": "Apple",
+          "a": 84.23,
+          "g": "Entertainment",
+          "b": "Wells Fargo",
+          "k": "9762"
         }
       ],
       "tx_moved": [
@@ -28656,7 +28778,7 @@
           "k": "7309"
         }
       ],
-      "days": 29,
+      "days": 30,
       "days_in_month": 30
     }
   },
@@ -28884,7 +29006,7 @@
       "nickname": "wf",
       "name": "WELLS FARGO ACTIVE CASH VISA CARD ...9762",
       "mask": "9762",
-      "balance": 457.86,
+      "balance": 768.37,
       "limit": 3000,
       "payments": [
         {
@@ -28935,7 +29057,7 @@
       "statement_date": "2026-11-02",
       "statement_date_estimated": true,
       "paid_since_statement": 3805.02,
-      "remaining_due": 457.86
+      "remaining_due": 768.37
     },
     {
       "bank": "Discover",
@@ -28961,8 +29083,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-11-29T23:01:43.951Z",
-  "rebuilt_at": "2026-11-29T23:01:44.575Z",
+  "generated_at": "2026-11-30T11:01:48.258Z",
+  "rebuilt_at": "2026-11-30T11:01:48.860Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -28993,7 +29115,7 @@
         "txns": 252,
         "pages": 1,
         "truncated": false,
-        "last_txn": "2026-11-29"
+        "last_txn": "2026-11-30"
       },
       {
         "nickname": "wf",
@@ -29005,10 +29127,10 @@
           "8036",
           "9762"
         ],
-        "txns": 647,
+        "txns": 651,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-11-27"
+        "last_txn": "2026-11-29"
       },
       {
         "nickname": "pnc",
@@ -29100,16 +29222,16 @@
       "pnc",
       "zillow",
       "td",
+      "wifebofa",
       "robin",
       "bofa",
-      "wifebofa",
       "wf"
     ],
     "refresh_errors": {
       "discover": "PRODUCTS_NOT_SUPPORTED"
     },
     "cached_balances": [],
-    "txns_fetched": 1455,
+    "txns_fetched": 1459,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
