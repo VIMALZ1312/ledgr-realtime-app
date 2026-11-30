@@ -2,7 +2,7 @@
   "kpis": {
     "income": 17291.08,
     "income_period": "November 2026",
-    "true_outflows": 5499.67,
+    "true_outflows": 6519.72,
     "outflows_period": "November 2026",
     "investments": 0,
     "india_total": 1083.67
@@ -64,7 +64,7 @@
       "type": "depository",
       "subtype": "checking",
       "balance": 22.63,
-      "available": 1022.63,
+      "available": 22.63,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -78,7 +78,7 @@
       "type": "depository",
       "subtype": "savings",
       "balance": 0.09,
-      "available": 0.09,
+      "available": 100.09,
       "is_credit": false,
       "is_loan": false,
       "is_checking": false,
@@ -92,7 +92,7 @@
       "type": "depository",
       "subtype": "checking",
       "balance": 125.07,
-      "available": 87.47,
+      "available": 1087.47,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -190,7 +190,7 @@
       "type": "depository",
       "subtype": "checking",
       "balance": 22.63,
-      "available": 1022.63,
+      "available": 22.63,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -218,7 +218,7 @@
       "type": "depository",
       "subtype": "savings",
       "balance": 0.09,
-      "available": 0.09,
+      "available": 100.09,
       "is_credit": false,
       "is_loan": false,
       "is_checking": false,
@@ -232,7 +232,7 @@
       "type": "depository",
       "subtype": "checking",
       "balance": 18864.07,
-      "available": 17864.07,
+      "available": 16279.94,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -301,7 +301,7 @@
       "mask": "7397",
       "type": "investment",
       "subtype": "crypto exchange",
-      "balance": 13.58,
+      "balance": 13.26,
       "available": null,
       "is_credit": false,
       "is_loan": false,
@@ -315,7 +315,7 @@
       "mask": "7724",
       "type": "investment",
       "subtype": "brokerage",
-      "balance": 55700.48,
+      "balance": 56311.04,
       "available": 4703.7,
       "is_credit": false,
       "is_loan": false,
@@ -324,10 +324,10 @@
     }
   ],
   "net_worth": {
-    "total_checking": 75823.19,
+    "total_checking": 76433.75,
     "total_credit": 1713.85,
     "total_loans": 384584.29,
-    "net": -310474.94999999995
+    "net": -309864.39
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -338,12 +338,12 @@
     "by_month": []
   },
   "spending": {
-    "Entertainment": 3205.4599999999996,
+    "Entertainment": 4100.509999999999,
     "Healthcare": 4626.929999999999,
     "Tech/Subs": 16398.890000000003,
     "Refund": -11835.699999999999,
     "Gas/Travel": 8644.449999999999,
-    "Shopping": 27088.370000000003,
+    "Shopping": 27213.370000000003,
     "Groceries": 6214.819999999999,
     "Restaurants": 5225.9,
     "Tax/Professional": 19417.010000000002,
@@ -637,6 +637,22 @@
       "desc": "Nayax Vending",
       "amount": 7.99,
       "category": "Restaurants",
+      "bank": "BofA",
+      "pending": true
+    },
+    {
+      "date": "11-30",
+      "desc": "Rock N Air Adventure",
+      "amount": 895.05,
+      "category": "Entertainment",
+      "bank": "BofA",
+      "pending": true
+    },
+    {
+      "date": "11-30",
+      "desc": "Zelle Transfer CONF# VOH9IK2Z7; TERE CLEANING LADY",
+      "amount": 125,
+      "category": "Shopping",
       "bank": "BofA",
       "pending": true
     }
@@ -1606,7 +1622,7 @@
       "income": 17291.08,
       "bofa_income": 17291.08,
       "td_income": 0,
-      "outflows": 5499.67,
+      "outflows": 6519.72,
       "xoom": 0,
       "investments": 0
     }
@@ -9043,16 +9059,16 @@
       "period": "2026-11",
       "categories": {
         "Tech/Subs": 1978.0500000000002,
-        "Entertainment": 181.86,
+        "Entertainment": 1076.9099999999999,
         "Healthcare": 211.25999999999996,
         "Insurance": 265.9,
         "Gas/Travel": 632.76,
-        "Shopping": 1063.1,
+        "Shopping": 1188.1,
         "Restaurants": 418.3099999999999,
         "Groceries": 824.41,
         "Refund": -75.98
       },
-      "total": 5499.669999999999,
+      "total": 6519.719999999999,
       "transactions": [
         {
           "id": "YDE1KKBbaLt1rwnmzMa3hLnPR4A1mqCzNJDn8",
@@ -10045,6 +10061,34 @@
           "bank": "BofA",
           "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
           "mask": "2776",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "RY3rEAJR0gTOJzrLrJZAtMvdOMbQz5UrQqP0w4",
+          "date": "11-30",
+          "desc": "Rock N Air Adventure",
+          "amount": 895.05,
+          "category": "Entertainment",
+          "city": "East Brunswick",
+          "state": "NJ",
+          "bank": "BofA",
+          "account_id": "83zEvxkPmLhAbZm6mkZJHXRAvAaOKNUZZLpVY",
+          "mask": "9715",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "QYrjVkJRvgTwk9j6jky5IYjdwYDXZMhoD4Rv8w",
+          "date": "11-30",
+          "desc": "Zelle Transfer CONF# VOH9IK2Z7; TERE CLEANING LADY",
+          "amount": 125,
+          "category": "Shopping",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "83zEvxkPmLhAbZm6mkZJHXRAvAaOKNUZZLpVY",
+          "mask": "9715",
           "pending": false,
           "refund": false
         },
@@ -28792,6 +28836,11 @@
       "limit": 2200,
       "payments": [
         {
+          "date": "2026-11-30",
+          "amount": 464.08,
+          "pending": true
+        },
+        {
           "date": "2026-11-10",
           "amount": 538.06,
           "pending": false
@@ -28825,11 +28874,6 @@
           "date": "2026-06-10",
           "amount": 685.34,
           "pending": false
-        },
-        {
-          "date": "2026-05-18",
-          "amount": 776.25,
-          "pending": false
         }
       ],
       "source": "estimated",
@@ -28838,8 +28882,8 @@
       "due_estimated": true,
       "statement_date": "2026-11-03",
       "statement_date_estimated": true,
-      "paid_since_statement": 538.06,
-      "remaining_due": 464.08
+      "paid_since_statement": 1002.14,
+      "remaining_due": 0
     },
     {
       "bank": "Robinhood",
@@ -29083,8 +29127,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-11-30T11:01:48.258Z",
-  "rebuilt_at": "2026-11-30T11:01:48.860Z",
+  "generated_at": "2026-11-30T23:01:44.248Z",
+  "rebuilt_at": "2026-11-30T23:01:44.884Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -29112,7 +29156,7 @@
           "7309",
           "8206"
         ],
-        "txns": 252,
+        "txns": 255,
         "pages": 1,
         "truncated": false,
         "last_txn": "2026-11-30"
@@ -29169,10 +29213,10 @@
           "5677",
           "9715"
         ],
-        "txns": 395,
+        "txns": 402,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-11-29"
+        "last_txn": "2026-11-30"
       },
       {
         "nickname": "zillow",
@@ -29223,15 +29267,15 @@
       "zillow",
       "td",
       "wifebofa",
-      "robin",
       "bofa",
+      "robin",
       "wf"
     ],
     "refresh_errors": {
       "discover": "PRODUCTS_NOT_SUPPORTED"
     },
     "cached_balances": [],
-    "txns_fetched": 1459,
+    "txns_fetched": 1469,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
@@ -29240,7 +29284,7 @@
       "discover": "ADDITIONAL_CONSENT_REQUIRED",
       "robin": "ADDITIONAL_CONSENT_REQUIRED"
     },
-    "duplicates_removed": 27,
+    "duplicates_removed": 29,
     "duplicate_sample": [
       {
         "mask": "1739",
