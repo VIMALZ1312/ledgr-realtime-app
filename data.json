@@ -148,7 +148,7 @@
       "type": "credit",
       "subtype": "credit card",
       "balance": 856.86,
-      "available": 2003,
+      "available": 1697,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -232,7 +232,7 @@
       "type": "depository",
       "subtype": "checking",
       "balance": 17174.99,
-      "available": 15999.94,
+      "available": 14999.94,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -301,7 +301,7 @@
       "mask": "7397",
       "type": "investment",
       "subtype": "crypto exchange",
-      "balance": 13.26,
+      "balance": 13.76,
       "available": null,
       "is_credit": false,
       "is_loan": false,
@@ -315,7 +315,7 @@
       "mask": "7724",
       "type": "investment",
       "subtype": "brokerage",
-      "balance": 56311.04,
+      "balance": 57905.56,
       "available": 4703.7,
       "is_credit": false,
       "is_loan": false,
@@ -324,10 +324,10 @@
     }
   ],
   "net_worth": {
-    "total_checking": 75442.78,
+    "total_checking": 77037.3,
     "total_credit": 1488.9099999999999,
     "total_loans": 384584.29,
-    "net": -310630.42
+    "net": -309035.89999999997
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -29475,8 +29475,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-01T11:01:51.899Z",
-  "rebuilt_at": "2026-12-01T11:01:52.480Z",
+  "generated_at": "2026-12-01T22:40:58.215Z",
+  "rebuilt_at": "2026-12-01T22:40:58.858Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -29561,7 +29561,7 @@
           "5677",
           "9715"
         ],
-        "txns": 403,
+        "txns": 404,
         "pages": 2,
         "truncated": false,
         "last_txn": "2026-12-01"
@@ -29612,18 +29612,17 @@
     "failed": [],
     "forced_refresh": [
       "pnc",
-      "zillow",
+      "discover",
       "td",
-      "wifebofa",
       "robin",
+      "wifebofa",
+      "zillow",
       "bofa",
       "wf"
     ],
-    "refresh_errors": {
-      "discover": "PRODUCTS_NOT_SUPPORTED"
-    },
+    "refresh_errors": {},
     "cached_balances": [],
-    "txns_fetched": 1483,
+    "txns_fetched": 1484,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
