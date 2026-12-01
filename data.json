@@ -1,22 +1,22 @@
 {
   "kpis": {
-    "income": 17291.08,
-    "income_period": "November 2026",
-    "true_outflows": 6519.72,
-    "outflows_period": "November 2026",
+    "income": 0,
+    "income_period": "",
+    "true_outflows": 794.01,
+    "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
   },
   "accounts": {
     "bofa": {
-      "balance": 19537.29,
+      "balance": 18505.61,
       "is_checking": true,
       "period_label": "Live",
       "payroll": 0,
       "outflows": 0
     },
     "wf": {
-      "balance": 768.37,
+      "balance": 856.86,
       "is_credit": true,
       "period_label": "Live",
       "wf_checking": 10.71
@@ -77,7 +77,7 @@
       "mask": "5677",
       "type": "depository",
       "subtype": "savings",
-      "balance": 0.09,
+      "balance": 100.09,
       "available": 100.09,
       "is_credit": false,
       "is_loan": false,
@@ -91,8 +91,8 @@
       "mask": "7309",
       "type": "depository",
       "subtype": "checking",
-      "balance": 125.07,
-      "available": 1087.47,
+      "balance": 1082.47,
+      "available": 568.46,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -105,7 +105,7 @@
       "mask": "8206",
       "type": "depository",
       "subtype": "savings",
-      "balance": 502.71,
+      "balance": 2.71,
       "available": 2.71,
       "is_credit": false,
       "is_loan": false,
@@ -147,7 +147,7 @@
       "mask": "9762",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 768.37,
+      "balance": 856.86,
       "available": 2003,
       "is_credit": true,
       "is_loan": false,
@@ -161,7 +161,7 @@
       "mask": "5961",
       "type": "depository",
       "subtype": "checking",
-      "balance": 574.71,
+      "balance": 615.42,
       "available": 615.42,
       "is_credit": false,
       "is_loan": false,
@@ -203,8 +203,8 @@
       "mask": "2776",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 464.08,
-      "available": 1735.92,
+      "balance": 150.65,
+      "available": 2049.35,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -217,7 +217,7 @@
       "mask": "5677",
       "type": "depository",
       "subtype": "savings",
-      "balance": 0.09,
+      "balance": 100.09,
       "available": 100.09,
       "is_credit": false,
       "is_loan": false,
@@ -231,8 +231,8 @@
       "mask": "9715",
       "type": "depository",
       "subtype": "checking",
-      "balance": 18864.07,
-      "available": 16279.94,
+      "balance": 17174.99,
+      "available": 15999.94,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -324,10 +324,10 @@
     }
   ],
   "net_worth": {
-    "total_checking": 76433.75,
-    "total_credit": 1713.85,
+    "total_checking": 75442.78,
+    "total_credit": 1488.9099999999999,
     "total_loans": 384584.29,
-    "net": -309864.39
+    "net": -310630.42
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -340,13 +340,13 @@
   "spending": {
     "Entertainment": 4100.509999999999,
     "Healthcare": 4626.929999999999,
-    "Tech/Subs": 16398.890000000003,
+    "Tech/Subs": 17192.900000000005,
     "Refund": -11835.699999999999,
-    "Gas/Travel": 8644.449999999999,
-    "Shopping": 27213.370000000003,
+    "Gas/Travel": 8669.449999999999,
+    "Shopping": 27219.7,
     "Groceries": 6214.819999999999,
-    "Restaurants": 5225.9,
-    "Tax/Professional": 19417.010000000002,
+    "Restaurants": 5261.74,
+    "Tax/Professional": 19427.67,
     "Insurance": 496.64
   },
   "zelle_received": [
@@ -617,42 +617,50 @@
   ],
   "pending_transactions": [
     {
-      "date": "11-28",
-      "desc": "Garden Farm",
-      "amount": 116,
-      "category": "Groceries",
+      "date": "12-01",
+      "desc": "Optimum",
+      "amount": 69.66,
+      "category": "Tech/Subs",
       "bank": "BofA",
       "pending": true
     },
     {
-      "date": "11-29",
-      "desc": "Mahtani Jewelers",
-      "amount": 26.66,
-      "category": "Shopping",
+      "date": "12-01",
+      "desc": "Renaissance",
+      "amount": 115,
+      "category": "Tech/Subs",
       "bank": "BofA",
       "pending": true
     },
     {
-      "date": "11-29",
-      "desc": "Nayax Vending",
-      "amount": 7.99,
-      "category": "Restaurants",
+      "date": "12-01",
+      "desc": "ACH HOLD Twp of North Bru ON 12/01",
+      "amount": 142.31,
+      "category": "Tech/Subs",
+      "bank": "BofA",
+      "pending": true
+    },
+    {
+      "date": "12-01",
+      "desc": "Pse&g",
+      "amount": 187.04,
+      "category": "Tech/Subs",
+      "bank": "BofA",
+      "pending": true
+    },
+    {
+      "date": "12-01",
+      "desc": "Kumon",
+      "amount": 280,
+      "category": "Tech/Subs",
       "bank": "BofA",
       "pending": true
     },
     {
       "date": "11-30",
-      "desc": "Rock N Air Adventure",
+      "desc": "Rock N Air Advent",
       "amount": 895.05,
       "category": "Entertainment",
-      "bank": "BofA",
-      "pending": true
-    },
-    {
-      "date": "11-30",
-      "desc": "Zelle Transfer CONF# VOH9IK2Z7; TERE CLEANING LADY",
-      "amount": 125,
-      "category": "Shopping",
       "bank": "BofA",
       "pending": true
     }
@@ -677,9 +685,9 @@
     {
       "desc": "Amazon",
       "category": "Shopping",
-      "count": 107,
+      "count": 108,
       "months": 11,
-      "avg_amount": 27.52,
+      "avg_amount": 27.33,
       "last_amount": 28.95
     },
     {
@@ -771,6 +779,14 @@
       "last_amount": 121.51
     },
     {
+      "desc": "NJ E-ZPass",
+      "category": "Gas/Travel",
+      "count": 10,
+      "months": 7,
+      "avg_amount": 66.68,
+      "last_amount": 25
+    },
+    {
       "desc": "Dunkin'",
       "category": "Restaurants",
       "count": 10,
@@ -805,18 +821,18 @@
     {
       "desc": "Zelle payment to Tere Cleaning Lady Conf# z7k9t7gd4",
       "category": "Shopping",
-      "count": 7,
+      "count": 8,
       "months": 6,
-      "avg_amount": 128.57,
+      "avg_amount": 128.13,
       "last_amount": 125
     },
     {
-      "desc": "NJ E-ZPass",
-      "category": "Gas/Travel",
-      "count": 9,
+      "desc": "Optimum",
+      "category": "Tech/Subs",
+      "count": 7,
       "months": 6,
-      "avg_amount": 71.32,
-      "last_amount": 25
+      "avg_amount": 61.52,
+      "last_amount": 69.66
     },
     {
       "desc": "Netflix",
@@ -865,14 +881,6 @@
       "months": 5,
       "avg_amount": 82.4,
       "last_amount": 91.3
-    },
-    {
-      "desc": "Optimum",
-      "category": "Tech/Subs",
-      "count": 6,
-      "months": 5,
-      "avg_amount": 60.16,
-      "last_amount": 69.66
     },
     {
       "desc": "Everwash",
@@ -1011,6 +1019,14 @@
       "last_amount": 190.62
     },
     {
+      "desc": "Pse&g",
+      "category": "Tech/Subs",
+      "count": 3,
+      "months": 3,
+      "avg_amount": 217.14,
+      "last_amount": 187.04
+    },
+    {
       "desc": "Best Brains",
       "category": "Tech/Subs",
       "count": 3,
@@ -1030,6 +1046,14 @@
       "desc": "Renaissance Gree",
       "category": "Tech/Subs",
       "count": 4,
+      "months": 3,
+      "avg_amount": 115,
+      "last_amount": 115
+    },
+    {
+      "desc": "Renaissance",
+      "category": "Tech/Subs",
+      "count": 3,
       "months": 3,
       "avg_amount": 115,
       "last_amount": 115
@@ -1227,14 +1251,6 @@
       "last_amount": 229.29
     },
     {
-      "desc": "Pse&g",
-      "category": "Tech/Subs",
-      "count": 2,
-      "months": 2,
-      "avg_amount": 232.19,
-      "last_amount": 189.18
-    },
-    {
       "desc": "Best Buy",
       "category": "Shopping",
       "count": 2,
@@ -1265,14 +1281,6 @@
       "months": 2,
       "avg_amount": 155.35,
       "last_amount": 265.9
-    },
-    {
-      "desc": "Renaissance",
-      "category": "Tech/Subs",
-      "count": 2,
-      "months": 2,
-      "avg_amount": 115,
-      "last_amount": 115
     },
     {
       "desc": "Axb",
@@ -1622,7 +1630,17 @@
       "income": 17291.08,
       "bofa_income": 17291.08,
       "td_income": 0,
-      "outflows": 6519.72,
+      "outflows": 6597.55,
+      "xoom": 0,
+      "investments": 0
+    },
+    {
+      "period": "2026-12",
+      "period_label": "December 2026",
+      "income": 0,
+      "bofa_income": 0,
+      "td_income": 0,
+      "outflows": 794.01,
       "xoom": 0,
       "investments": 0
     }
@@ -9062,13 +9080,14 @@
         "Entertainment": 1076.9099999999999,
         "Healthcare": 211.25999999999996,
         "Insurance": 265.9,
-        "Gas/Travel": 632.76,
-        "Shopping": 1188.1,
-        "Restaurants": 418.3099999999999,
+        "Gas/Travel": 657.76,
+        "Shopping": 1194.43,
+        "Restaurants": 454.1499999999999,
         "Groceries": 824.41,
-        "Refund": -75.98
+        "Refund": -75.98,
+        "Tax/Professional": 10.66
       },
-      "total": 6519.719999999999,
+      "total": 6597.549999999999,
       "transactions": [
         {
           "id": "YDE1KKBbaLt1rwnmzMa3hLnPR4A1mqCzNJDn8",
@@ -9799,6 +9818,76 @@
           "refund": false
         },
         {
+          "id": "wry0agwK05I7rpdddmY8tYQBokaMOZsvZ9Yp9",
+          "date": "11-29",
+          "desc": "Roman Delight Pizza",
+          "amount": 10.98,
+          "category": "Restaurants",
+          "city": "Woodbridge",
+          "state": "NJ",
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "6xV5pL6r5QIBnqoooN6asZXdryq8a0fN6vx1M",
+          "date": "11-29",
+          "desc": "Amazon",
+          "amount": 6.33,
+          "category": "Shopping",
+          "city": null,
+          "state": null,
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "LBo3zx5E3nHvdmkkkgb7sqN3BQRYw6hBYAerb",
+          "date": "11-29",
+          "desc": "Fantasy Ride LLC",
+          "amount": 10.66,
+          "category": "Tax/Professional",
+          "city": "Woodbridge",
+          "state": "NJ",
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "10EapgV4axH3B6wwwz41I58gXmDdabCg1RpLv",
+          "date": "11-29",
+          "desc": "NJ E-ZPass",
+          "amount": 25,
+          "category": "Gas/Travel",
+          "city": null,
+          "state": "NJ",
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "PkoAzX7jAqCV9Mjjjw1Bfy6jAQpd7xuAMne4z",
+          "date": "11-29",
+          "desc": "Realfruitbubbletea",
+          "amount": 24.86,
+          "category": "Restaurants",
+          "city": null,
+          "state": "NJ",
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
           "id": "16xbqn1JarhmwQazawqpUM8KNV0d8aiYXk0Yd",
           "date": "11-04",
           "desc": "Zelle payment to Tere Cleaning Lady Conf# yznyst4l1",
@@ -10023,39 +10112,39 @@
           "refund": false
         },
         {
-          "id": "DJDLbxYRw0SaEvL0LEeys0kewa69zYFqBj0Z6",
-          "date": "11-28",
-          "desc": "Garden Farm",
-          "amount": 116,
-          "category": "Groceries",
-          "city": "Brunswick",
-          "state": null,
-          "bank": "BofA",
-          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
-          "mask": "2776",
-          "pending": false,
-          "refund": false
-        },
-        {
-          "id": "41g9ynB68xHJX68N8XANTMv8OZQN0DCRgeyBo",
-          "date": "11-29",
-          "desc": "Mahtani Jewelers",
-          "amount": 26.66,
-          "category": "Shopping",
-          "city": null,
-          "state": null,
-          "bank": "BofA",
-          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
-          "mask": "2776",
-          "pending": false,
-          "refund": false
-        },
-        {
-          "id": "aYQMpdmRV6T7gOM4MgA4HPLmDdzKVyH7NRLgN",
-          "date": "11-29",
+          "id": "gYKXeP8anBT0bwg5gbqpT0DyRBmXPDIBN1K3k",
+          "date": "11-30",
           "desc": "Nayax Vending",
           "amount": 7.99,
           "category": "Restaurants",
+          "city": "Hunt Valley",
+          "state": "MD",
+          "bank": "BofA",
+          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
+          "mask": "2776",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "7BEMAxK1o6i4YQp3pYJ6fVpqz7LMOpfwgm5Dn",
+          "date": "11-30",
+          "desc": "Mahtani Jewelers",
+          "amount": 26.66,
+          "category": "Shopping",
+          "city": "Woodbridge",
+          "state": "NJ",
+          "bank": "BofA",
+          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
+          "mask": "2776",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "9yER0xAqgDIqM0g8gMDOtpa6n5BQbaHVnbxkZ",
+          "date": "11-30",
+          "desc": "Garden Farm",
+          "amount": 116,
+          "category": "Groceries",
           "city": null,
           "state": null,
           "bank": "BofA",
@@ -10065,9 +10154,9 @@
           "refund": false
         },
         {
-          "id": "RY3rEAJR0gTOJzrLrJZAtMvdOMbQz5UrQqP0w4",
+          "id": "mYm6ek4p1vTxjayVyj7rFdYAXo0dp6f8YNYgA",
           "date": "11-30",
-          "desc": "Rock N Air Adventure",
+          "desc": "Rock N Air Advent",
           "amount": 895.05,
           "category": "Entertainment",
           "city": "East Brunswick",
@@ -10079,9 +10168,9 @@
           "refund": false
         },
         {
-          "id": "QYrjVkJRvgTwk9j6jky5IYjdwYDXZMhoD4Rv8w",
+          "id": "6qQOkeyD5wuyoX5N5oJaCZX6m7PZ8OCAKYKga",
           "date": "11-30",
-          "desc": "Zelle Transfer CONF# VOH9IK2Z7; TERE CLEANING LADY",
+          "desc": "Zelle payment to Tere Cleaning Lady Conf# voh9ik2z7",
           "amount": 125,
           "category": "Shopping",
           "city": null,
@@ -10229,6 +10318,86 @@
           "bank": "Robinhood",
           "account_id": "5MB5q7zqbKTgrg69ZA7muD1V9Od3wPU14MOok",
           "mask": "1345",
+          "pending": false,
+          "refund": false
+        }
+      ]
+    },
+    "2026-12": {
+      "label": "December 2026",
+      "period": "2026-12",
+      "categories": {
+        "Tech/Subs": 794.01
+      },
+      "total": 794.01,
+      "transactions": [
+        {
+          "id": "66JR00d9voCrzkZnvxbLFZX6oqEL9LIKq8rKk",
+          "date": "12-01",
+          "desc": "Optimum",
+          "amount": 69.66,
+          "category": "Tech/Subs",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "jJEy77qLQxHNznaqxjJAhmEBM05B06iRRwaZd",
+          "mask": "7309",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "L5rDppkLPvtzwXZdAx6BcqNgaRyXbXT7NqQ77",
+          "date": "12-01",
+          "desc": "Renaissance",
+          "amount": 115,
+          "category": "Tech/Subs",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "jJEy77qLQxHNznaqxjJAhmEBM05B06iRRwaZd",
+          "mask": "7309",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "Dj3r99XK7PtMqRzA1B8dUQaVn4ZzrzidM5rd3",
+          "date": "12-01",
+          "desc": "ACH HOLD Twp of North Bru ON 12/01",
+          "amount": 142.31,
+          "category": "Tech/Subs",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "jJEy77qLQxHNznaqxjJAhmEBM05B06iRRwaZd",
+          "mask": "7309",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "1VjQyy593oCLMkbBVpxri589wD01B1hD0PZD0",
+          "date": "12-01",
+          "desc": "Pse&g",
+          "amount": 187.04,
+          "category": "Tech/Subs",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "jJEy77qLQxHNznaqxjJAhmEBM05B06iRRwaZd",
+          "mask": "7309",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "zKg0eaLd4PIRdzbpbdxqT9dA7xj98zhMYKY06",
+          "date": "12-01",
+          "desc": "Kumon",
+          "amount": 280,
+          "category": "Tech/Subs",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "83zEvxkPmLhAbZm6mkZJHXRAvAaOKNUZZLpVY",
+          "mask": "9715",
           "pending": false,
           "refund": false
         }
@@ -16750,6 +16919,16 @@
       "period_label": "August 2026"
     },
     {
+      "date": "11-30",
+      "desc": "Nayax Vending",
+      "amount": 7.99,
+      "category": "Restaurants",
+      "city": "Hunt Valley",
+      "state": "MD",
+      "period": "2026-11",
+      "period_label": "November 2026"
+    },
+    {
       "date": "06-16",
       "desc": "CVS",
       "amount": 5.38,
@@ -16769,45 +16948,6 @@
     "cable": 50.66
   },
   "cashflow": {
-    "2025-11": {
-      "income": {
-        "total": 0,
-        "salary": 0,
-        "zelle_in": 0,
-        "interest": 0,
-        "other_in": 0
-      },
-      "spent": {
-        "total": 0,
-        "purchases": 0,
-        "refunds": 0,
-        "loans": 0,
-        "fees": 0,
-        "zelle_out": 0,
-        "other_out": 0,
-        "india": 0
-      },
-      "moved": {
-        "invested": 0
-      },
-      "internal": {
-        "count": 0,
-        "total": 0
-      },
-      "by_category": {},
-      "ai": {},
-      "fees": [],
-      "big": [],
-      "unmatched": [],
-      "refunds_big": [],
-      "loan_items": [],
-      "bounced": [],
-      "tx_in": [],
-      "tx_out": [],
-      "tx_moved": [],
-      "days": 30,
-      "days_in_month": 30
-    },
     "2025-12": {
       "income": {
         "total": 0,
@@ -27831,21 +27971,21 @@
         "other_in": 0
       },
       "spent": {
-        "total": 12827.45,
-        "purchases": 5300,
+        "total": 13734.19,
+        "purchases": 5539.14,
         "refunds": 75.98,
         "loans": 4540.74,
-        "fees": 108.25,
-        "zelle_out": 155,
-        "other_out": 0,
+        "fees": 113.25,
+        "zelle_out": 280,
+        "other_out": 537.6,
         "india": 2799.44
       },
       "moved": {
         "invested": 100
       },
       "internal": {
-        "count": 24,
-        "total": 12472.59
+        "count": 36,
+        "total": 19600.75
       },
       "by_category": {
         "Bills & utilities": 1047.98,
@@ -27854,18 +27994,31 @@
         "Tech/Subs": 16.45,
         "Healthcare": 211.26,
         "Insurance": 265.9,
-        "Gas/Travel": 632.76,
-        "Shopping": 911.44,
+        "Gas/Travel": 657.76,
+        "Shopping": 944.43,
         "Kids": 834.2,
-        "Restaurants": 389.74,
-        "Groceries": 708.41,
+        "Restaurants": 433.57,
+        "Groceries": 824.41,
         "AI tools": 100,
-        "Zelle to people": 155
+        "Tax/Professional": 21.32,
+        "Zelle to people": 280
       },
       "ai": {
         "Anthropic": 100
       },
       "fees": [
+        {
+          "date": "2026-11-30",
+          "desc": "BX CLUB -7 11/28 #XXXXX3476 WITHDRWL BX CLUB -7707 ATLANTIC ",
+          "amount": 2.5,
+          "label": "other"
+        },
+        {
+          "date": "2026-11-30",
+          "desc": "BX CLUB -7 11/28 #XXXXX8134 WITHDRWL BX CLUB -7707 ATLANTIC ",
+          "amount": 2.5,
+          "label": "other"
+        },
         {
           "date": "2026-11-02",
           "desc": "INTEREST CHARGE ON PURCHASES",
@@ -27892,7 +28045,20 @@
         }
       ],
       "big": [],
-      "unmatched": [],
+      "unmatched": [
+        {
+          "date": "2026-11-30",
+          "desc": "BX CLUB -7 11/28 #XXXXX3476 WITHDRWL BX CLUB -7707",
+          "amount": 448,
+          "label": "out"
+        },
+        {
+          "date": "2026-11-30",
+          "desc": "BX CLUB -7 11/28 #XXXXX8134 WITHDRWL BX CLUB -7707",
+          "amount": 89.6,
+          "label": "out"
+        }
+      ],
       "refunds_big": [],
       "loan_items": [
         {
@@ -28809,6 +28975,132 @@
           "g": "Entertainment",
           "b": "Wells Fargo",
           "k": "9762"
+        },
+        {
+          "id": "wry0agwK05I7rpdddmY8tYQBokaMOZsvZ9Yp9",
+          "d": "11-29",
+          "n": "Roman Delight Pizza",
+          "a": 10.98,
+          "g": "Restaurants",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
+          "id": "6xV5pL6r5QIBnqoooN6asZXdryq8a0fN6vx1M",
+          "d": "11-29",
+          "n": "Amazon",
+          "a": 6.33,
+          "g": "Shopping",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
+          "id": "LBo3zx5E3nHvdmkkkgb7sqN3BQRYw6hBYAerb",
+          "d": "11-29",
+          "n": "Fantasy Ride LLC",
+          "a": 10.66,
+          "g": "Tax/Professional",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
+          "id": "DdowzmjkwDf6AJEEE0jDIQaERA4P5YcRonDB4",
+          "d": "11-29",
+          "n": "Fantasy Ride LLC",
+          "a": 10.66,
+          "g": "Tax/Professional",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
+          "id": "10EapgV4axH3B6wwwz41I58gXmDdabCg1RpLv",
+          "d": "11-29",
+          "n": "NJ E-ZPass",
+          "a": 25,
+          "g": "Gas/Travel",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
+          "id": "PkoAzX7jAqCV9Mjjjw1Bfy6jAQpd7xuAMne4z",
+          "d": "11-29",
+          "n": "Realfruitbubbletea",
+          "a": 24.86,
+          "g": "Restaurants",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
+          "id": "P7JB665My4cdQmo9rE6kCy6MbpP959Cjg96jp",
+          "d": "11-30",
+          "n": "BX CLUB -7 11/28 #XXXXX3476 WITHDRWL BX CLUB -7707",
+          "a": 2.5,
+          "g": "Bank & card fees",
+          "b": "BofA",
+          "k": "7309"
+        },
+        {
+          "id": "q7MXQQyZNLc9Yka8qVP3F083ojwepeH4qdMvZ",
+          "d": "11-30",
+          "n": "BX CLUB -7 11/28 #XXXXX8134 WITHDRWL BX CLUB -7707",
+          "a": 2.5,
+          "g": "Bank & card fees",
+          "b": "BofA",
+          "k": "7309"
+        },
+        {
+          "id": "Bvq9ggZ1bDIm9egKnrPdIKJO6YvVXVh5gBXkR",
+          "d": "11-30",
+          "n": "BX CLUB -7 11/28 #XXXXX3476 WITHDRWL BX CLUB -7707",
+          "a": 448,
+          "g": "Cash & other money out",
+          "b": "BofA",
+          "k": "7309"
+        },
+        {
+          "id": "3M4QkkZ9KosNzk5yKpOgFdPxaYgwbwtdV1kBY",
+          "d": "11-30",
+          "n": "BX CLUB -7 11/28 #XXXXX8134 WITHDRWL BX CLUB -7707",
+          "a": 89.6,
+          "g": "Cash & other money out",
+          "b": "BofA",
+          "k": "7309"
+        },
+        {
+          "id": "gYKXeP8anBT0bwg5gbqpT0DyRBmXPDIBN1K3k",
+          "d": "11-30",
+          "n": "Nayax Vending",
+          "a": 7.99,
+          "g": "Restaurants",
+          "b": "BofA",
+          "k": "2776"
+        },
+        {
+          "id": "7BEMAxK1o6i4YQp3pYJ6fVpqz7LMOpfwgm5Dn",
+          "d": "11-30",
+          "n": "Mahtani Jewelers",
+          "a": 26.66,
+          "g": "Shopping",
+          "b": "BofA",
+          "k": "2776"
+        },
+        {
+          "id": "9yER0xAqgDIqM0g8gMDOtpa6n5BQbaHVnbxkZ",
+          "d": "11-30",
+          "n": "Garden Farm",
+          "a": 116,
+          "g": "Groceries",
+          "b": "BofA",
+          "k": "2776"
+        },
+        {
+          "id": "6qQOkeyD5wuyoX5N5oJaCZX6m7PZ8OCAKYKga",
+          "d": "11-30",
+          "n": "Zelle payment to Tere Cleaning Lady Conf# voh9ik2z",
+          "a": 125,
+          "g": "Zelle to people",
+          "b": "BofA",
+          "k": "9715"
         }
       ],
       "tx_moved": [
@@ -28824,6 +29116,62 @@
       ],
       "days": 30,
       "days_in_month": 30
+    },
+    "2026-12": {
+      "income": {
+        "total": 40.71,
+        "salary": 0,
+        "zelle_in": 0,
+        "interest": 0,
+        "other_in": 40.71
+      },
+      "spent": {
+        "total": 0,
+        "purchases": 0,
+        "refunds": 0,
+        "loans": 0,
+        "fees": 0,
+        "zelle_out": 0,
+        "other_out": 0,
+        "india": 0
+      },
+      "moved": {
+        "invested": 0
+      },
+      "internal": {
+        "count": 0,
+        "total": 0
+      },
+      "by_category": {},
+      "ai": {},
+      "fees": [],
+      "big": [],
+      "unmatched": [
+        {
+          "date": "2026-12-01",
+          "desc": "ZEL FROM DEEPAK REDDY DEVULAPALLY",
+          "amount": 40.71,
+          "label": "in"
+        }
+      ],
+      "refunds_big": [],
+      "loan_items": [],
+      "bounced": [],
+      "tx_in": [
+        {
+          "id": "neZXRp3A47F5qpwz713MtNyE91azXvU4dZ8D9",
+          "d": "12-01",
+          "n": "ZEL FROM DEEPAK REDDY DEVULAPALLY",
+          "a": 40.71,
+          "g": "Other money in",
+          "b": "PNC",
+          "k": "5961"
+        }
+      ],
+      "tx_out": [],
+      "tx_moved": [],
+      "days": 1,
+      "days_in_month": 31
     }
   },
   "cards": [
@@ -28832,13 +29180,13 @@
       "nickname": "wifebofa",
       "name": "Customized Cash Rewards Visa Signature",
       "mask": "2776",
-      "balance": 464.08,
+      "balance": 150.65,
       "limit": 2200,
       "payments": [
         {
           "date": "2026-11-30",
           "amount": 464.08,
-          "pending": true
+          "pending": false
         },
         {
           "date": "2026-11-10",
@@ -28883,7 +29231,7 @@
       "statement_date": "2026-11-03",
       "statement_date_estimated": true,
       "paid_since_statement": 1002.14,
-      "remaining_due": 0
+      "remaining_due": 150.65
     },
     {
       "bank": "Robinhood",
@@ -29050,7 +29398,7 @@
       "nickname": "wf",
       "name": "WELLS FARGO ACTIVE CASH VISA CARD ...9762",
       "mask": "9762",
-      "balance": 768.37,
+      "balance": 856.86,
       "limit": 3000,
       "payments": [
         {
@@ -29101,7 +29449,7 @@
       "statement_date": "2026-11-02",
       "statement_date_estimated": true,
       "paid_since_statement": 3805.02,
-      "remaining_due": 768.37
+      "remaining_due": 856.86
     },
     {
       "bank": "Discover",
@@ -29127,8 +29475,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-11-30T23:01:44.248Z",
-  "rebuilt_at": "2026-11-30T23:01:44.884Z",
+  "generated_at": "2026-12-01T11:01:51.899Z",
+  "rebuilt_at": "2026-12-01T11:01:52.480Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -29156,10 +29504,10 @@
           "7309",
           "8206"
         ],
-        "txns": 255,
+        "txns": 261,
         "pages": 1,
         "truncated": false,
-        "last_txn": "2026-11-30"
+        "last_txn": "2026-12-01"
       },
       {
         "nickname": "wf",
@@ -29171,7 +29519,7 @@
           "8036",
           "9762"
         ],
-        "txns": 651,
+        "txns": 657,
         "pages": 2,
         "truncated": false,
         "last_txn": "2026-11-29"
@@ -29184,10 +29532,10 @@
         "masks": [
           "5961"
         ],
-        "txns": 16,
+        "txns": 17,
         "pages": 1,
         "truncated": false,
-        "last_txn": "2026-11-28"
+        "last_txn": "2026-12-01"
       },
       {
         "nickname": "td",
@@ -29213,10 +29561,10 @@
           "5677",
           "9715"
         ],
-        "txns": 402,
+        "txns": 403,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-11-30"
+        "last_txn": "2026-12-01"
       },
       {
         "nickname": "zillow",
@@ -29267,15 +29615,15 @@
       "zillow",
       "td",
       "wifebofa",
-      "bofa",
       "robin",
+      "bofa",
       "wf"
     ],
     "refresh_errors": {
       "discover": "PRODUCTS_NOT_SUPPORTED"
     },
     "cached_balances": [],
-    "txns_fetched": 1469,
+    "txns_fetched": 1483,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
