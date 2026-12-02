@@ -266,6 +266,10 @@ body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:14.5px;-webk
 .rc-item-m{display:block;font-size:10.5px;color:var(--muted);}
 .rc-item-a{text-align:right;font-family:IBM Plex Mono,monospace;white-space:nowrap;}
 .rc-item-a.late{color:var(--red);}
+.rc-hide{border:none;background:none;color:var(--muted);font-size:12px;cursor:pointer;padding:0 2px 0 6px;align-self:center;}
+.rc-hide:hover{color:var(--red);}
+.rc-hidden{font-size:11px;color:var(--muted);margin-top:10px;line-height:2;}
+.rc-unhide{border:none;background:var(--s2);color:var(--text);border-radius:999px;padding:2px 9px;font-size:11px;font-family:inherit;cursor:pointer;}
 /* Unusual spending (Overview) */
 .un-heads{display:flex;flex-direction:column;gap:8px;margin-bottom:12px;}
 .un-head{font-size:13px;line-height:1.45;background:color-mix(in srgb,#f2788f 12%,var(--card));border-radius:12px;padding:9px 12px;}
@@ -987,6 +991,18 @@ function merchKey(x){
 // median), and not an everyday-shopping category — so the weekly ShopRite run
 // or Amazon orders don't pass for subscriptions. Home/car loans always count.
 // Returns {key: {median, day, months}}.
+// Merchants the owner marked "not recurring" in the by-date view (merchKey → 1).
+var NOT_RECURRING = {};
+try { NOT_RECURRING = JSON.parse(localStorage.getItem('lgr_not_recurring') || '{}'); } catch(e) {}
+// Buttons refer to merchant keys by index, so no key needs quoting in HTML.
+var _rcKeys = [];
+function rcKeyIdx(k){ var i = _rcKeys.indexOf(k); if(i < 0){ _rcKeys.push(k); i = _rcKeys.length - 1; } return i; }
+function rcHide(i, on){ if(_rcKeys[i] != null) setNotRecurring(_rcKeys[i], on); }
+function setNotRecurring(key, on){
+  if(on) NOT_RECURRING[key] = 1; else delete NOT_RECURRING[key];
+  try { localStorage.setItem('lgr_not_recurring', JSON.stringify(NOT_RECURRING)); } catch(e) {}
+  render();
+}
 var LOOSE_RECURRING_GROUPS = { 'Bills & utilities':1, 'Kids':1, 'Bank & card fees':1 };
 var NOT_RECURRING_GROUPS = { 'Groceries':1, 'Restaurants':1, 'Food delivery':1, 'Gas/Travel':1, 'Shopping':1, 'Amazon':1, 'Sent to India':1, 'Refunds & cashback':1, 'Home projects':1 };
 function findRecurring(cf, hist){
@@ -1011,7 +1027,11 @@ function findRecurring(cf, hist){
     var lo = h.some(function(e){ return e.bill; }) ? 0.5 : 0.75, hi = lo === 0.5 ? 2 : 1.25;
     var steady = amts.filter(function(a){ return a >= m*lo && a <= m*hi; }).length >= 3;
     var monthly = h.every(function(e){ return e.n <= 2; });
-    if(h.some(function(e){ return e.loan; }) || (h.length >= 3 && steady && monthly)){
+    // Regular, not scattered: in at least 3 of the last 4 months. "3 of 6"
+    // let a bakery visited in Jun, Jul and Nov pass as a monthly bill.
+    var last4 = hist.slice(-4), inLast4 = h.filter(function(e){ return last4.indexOf(e.p) >= 0; }).length;
+    if(NOT_RECURRING[k]) return;
+    if(h.some(function(e){ return e.loan; }) || (inLast4 >= Math.min(3, last4.length) && h.length >= 3 && steady && monthly)){
       var last = h[h.length-1];
       out[k] = { median: m, day: Math.round(med(h.map(function(e){ return e.day; }))), months: h.map(function(e){ return e.p; }),
                  n: last.name, b: last.b, k: last.k, g: last.g };
@@ -1140,14 +1160,14 @@ function recurringSchedule(b, which){
       var r = b.rec[k];
       // Still active: charged this month, or in one of the last 2 full months.
       if(!paidKeys[k] && !r.months.some(function(q){ return recent.indexOf(q) >= 0; })) return;
-      items.push({ day: Math.min(r.day, dim), name: label(k), a: r.median, b: r.b, k: r.k, g: r.g, st: 'due' });
+      items.push({ key: k, day: Math.min(r.day, dim), name: label(k), a: r.median, b: r.b, k: r.k, g: r.g, st: 'due' });
     });
   } else {
     p = b.cur; dim = b.m.days_in_month;
-    b.now.sub.forEach(function(x){ items.push({ day: +String(x.d).slice(3,5), name: niceName(x.n), a: x.a, b: x.b, k: x.k, g: x.g, st: 'paid', id: x.id }); });
+    b.now.sub.forEach(function(x){ items.push({ key: merchKey(x), day: +String(x.d).slice(3,5), name: niceName(x.n), a: x.a, b: x.b, k: x.k, g: x.g, st: 'paid', id: x.id }); });
     b.expected.forEach(function(e){
       var r = b.rec[e.key] || {};
-      items.push({ day: Math.min(e.day, dim), name: label(e.key), a: e.a, b: r.b, k: r.k, g: r.g, st: e.late ? 'late' : 'due' });
+      items.push({ key: e.key, day: Math.min(e.day, dim), name: label(e.key), a: e.a, b: r.b, k: r.k, g: r.g, st: e.late ? 'late' : 'due' });
     });
   }
   var byDay = {};
@@ -1228,10 +1248,15 @@ function recurringBody(b, which){
     html += '<div class="rc-items" hidden>' + g.items.map(function(x){
       return '<div class="rc-item"><span class="rc-item-n">'+esc(x.name)+'<span class="rc-item-m">'+esc(x.g || '')+(x.b ? ' · '+esc(x.b)+(x.k ? ' ••'+esc(x.k) : '') : '')+'</span></span>'
         + '<span class="rc-item-a'+(x.st === 'late' ? ' late' : '')+'">'+(x.st === 'paid' ? '' : '~')+fmt2(x.a)
-        + (x.st === 'late' ? '<span class="rc-item-m">not seen yet</span>' : x.st === 'due' ? '<span class="rc-item-m">expected</span>' : '<span class="rc-item-m">paid</span>')+'</span></div>';
+        + (x.st === 'late' ? '<span class="rc-item-m">not seen yet</span>' : x.st === 'due' ? '<span class="rc-item-m">expected</span>' : '<span class="rc-item-m">paid</span>')+'</span>'
+        + '<button class="rc-hide" title="Not recurring — remove from this view" onclick="event.stopPropagation();rcHide('+rcKeyIdx(x.key)+',true)">✕</button></div>';
     }).join('') + '</div>';
   });
-  html += '<div style="font-size:11px;color:var(--muted);margin-top:10px">“From” is the account that paid it last time — keep at least that much there before the date. Card charges don’t need cash on the day. Amounts marked ~ are the usual amount from past months. Tap a date for each charge.</div>';
+  var hidden = Object.keys(NOT_RECURRING);
+  if(hidden.length) html += '<div class="rc-hidden">Not recurring (hidden): ' + hidden.map(function(k){
+      return '<button class="rc-unhide" onclick="rcHide('+rcKeyIdx(k)+',false)">'+esc(k.replace(/\b\w/g,function(c){ return c.toUpperCase(); }))+' ↺</button>';
+    }).join(' ') + '</div>';
+  html += '<div style="font-size:11px;color:var(--muted);margin-top:10px">Only charges seen in at least 3 of the last 4 months, plus loans. Tap ✕ on a charge that isn’t really recurring to drop it. “From” is the account that paid it last time — keep at least that much there before the date. Card charges don’t need cash on the day. Amounts marked ~ are the usual amount from past months. Tap a date for each charge.</div>';
   return html;
 }
 function rcJump(d){

@@ -155,11 +155,13 @@ function categorize(txn) {
 
 function categorizeName(name) {
   const n = name.toUpperCase();
-  if (/ESMERALDA|TGI\s*FRIDAY|MCDONALD|BURGER|PIZZA|SUSHI|DINER|GRILL|KITCHEN|BISTRO|CAFE|TACO|BRUNDAVANAM|TRIVENI|BIRYANI|SPICE|HALAL CART/.test(n)) return 'Restaurants';
+  if (/ESMERALDA|TGI\s*FRIDAY|MCDONALD|BURGER|PIZZA|SUSHI|DINER|GRILL|KITCHEN|BISTRO|CAFE|TACO|BRUNDAVANAM|TRIVENI|BIRYANI|SPICE|HALAL CART|BAKERY|BAKE SHOP|SWEETS/.test(n)) return 'Restaurants';
   if (/SHOPRITE|PATIDAR|PATEL|COSTCO|TRADER JOE|WHOLE FOOD|ALDI|STOP & SHOP|FOOD BAZAAR/.test(n)) return 'Groceries';
   if (/MERCURY|GEICO|ALLSTATE|PROGRESSIVE|INSURANCE/.test(n)) return 'Insurance';
   if (/IRS|INTERNAL REVENUE|TURBO TAX|H&R BLOCK|TAX/.test(n)) return 'Tax/Professional';
-  if (/NORTH BRUNSWICK|TOWNSHIP|COUNTY|STATE OF NJ|DMV|PERMIT/.test(n)) return 'Tax/Professional';
+  // Town bills only: a shop's address ("Atul Bakery - North Brunswick Township")
+  // used to match here and read as a government charge.
+  if (/TWP OF|TOWNSHIP OF|COUNTY OF|STATE OF NJ|DMV|PERMIT/.test(n)) return 'Tax/Professional';
   if (/SHELL|BP |EXXON|GULF|SUNOCO|WAWA|LUKOIL|GAS|FUEL|EZPASS|E-ZPASS/.test(n)) return 'Gas/Travel';
   if (/WALGREEN|CVS|RITE AID|PHARMACY/.test(n)) return 'Pharmacy';
   if (/TARGET|WALMART|HOME DEPOT|MARSHALLS|TJMAXX|ROSS|DOLLAR/.test(n)) return 'Shopping';
@@ -363,7 +365,7 @@ function flowCategory(t) {
   const n = (t.merchant_name || t.name || '').toUpperCase();
   if (AI_RE.test(n)) return 'AI tools';
   if (/KUMON|BEST BRAINS|BIG BLUE|SWIM SCHOOL|SCHOLASTIC|BRIGHTCHAMP|TUTOR|KIDS EVENT/.test(n)) return 'Kids';
-  if (/VERIZON|PSE&G|PSEG|PUBLIC SERVICE|OPTIMUM|TWP OF|TOWNSHIP|COMCAST|XFINITY|NJ NATURAL|T-MOBILE|AT&T|WATER|ELECTRIC/.test(n)) return 'Bills & utilities';
+  if (/VERIZON|PSE&G|PSEG|PUBLIC SERVICE|OPTIMUM|TWP OF|TOWNSHIP OF|COMCAST|XFINITY|NJ NATURAL|T-MOBILE|AT&T|WATER|ELECTRIC/.test(n)) return 'Bills & utilities';
   if ((t.personal_finance_category || {}).primary === 'RENT_AND_UTILITIES') return 'Bills & utilities';
   if (/DOORDASH|UBER ?EATS|GRUBHUB|INSTACART|POSTMATES/.test(n)) return 'Food delivery';
   if (/COVERED EXTERIOR|HOME DEPOT|LOWE'?S|CONTRACTOR|ROOFING|LIGHT INSTALLATION/.test(n)) return 'Home projects';
