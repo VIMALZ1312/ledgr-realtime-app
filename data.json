@@ -2,21 +2,21 @@
   "kpis": {
     "income": 0,
     "income_period": "",
-    "true_outflows": 794.01,
+    "true_outflows": 1689.06,
     "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
   },
   "accounts": {
     "bofa": {
-      "balance": 18505.61,
+      "balance": 15816.550000000001,
       "is_checking": true,
       "period_label": "Live",
       "payroll": 0,
       "outflows": 0
     },
     "wf": {
-      "balance": 856.86,
+      "balance": 996.95,
       "is_credit": true,
       "period_label": "Live",
       "wf_checking": 10.71
@@ -91,8 +91,8 @@
       "mask": "7309",
       "type": "depository",
       "subtype": "checking",
-      "balance": 1082.47,
-      "available": 568.46,
+      "balance": 568.46,
+      "available": 526.46,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -147,8 +147,8 @@
       "mask": "9762",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 856.86,
-      "available": 1697,
+      "balance": 996.95,
+      "available": 1650,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -231,7 +231,7 @@
       "mask": "9715",
       "type": "depository",
       "subtype": "checking",
-      "balance": 17174.99,
+      "balance": 14999.94,
       "available": 14999.94,
       "is_credit": false,
       "is_loan": false,
@@ -324,10 +324,10 @@
     }
   ],
   "net_worth": {
-    "total_checking": 77037.3,
-    "total_credit": 1488.9099999999999,
+    "total_checking": 74348.23999999999,
+    "total_credit": 1629,
     "total_loans": 384584.29,
-    "net": -309035.89999999997
+    "net": -311865.05
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -338,12 +338,12 @@
     "by_month": []
   },
   "spending": {
-    "Entertainment": 4100.509999999999,
+    "Entertainment": 4100.51,
     "Healthcare": 4626.929999999999,
     "Tech/Subs": 17192.900000000005,
     "Refund": -11835.699999999999,
     "Gas/Travel": 8669.449999999999,
-    "Shopping": 27219.7,
+    "Shopping": 27359.79,
     "Groceries": 6214.819999999999,
     "Restaurants": 5261.74,
     "Tax/Professional": 19427.67,
@@ -615,56 +615,7 @@
       "period_label": "October 2026"
     }
   ],
-  "pending_transactions": [
-    {
-      "date": "12-01",
-      "desc": "Optimum",
-      "amount": 69.66,
-      "category": "Tech/Subs",
-      "bank": "BofA",
-      "pending": true
-    },
-    {
-      "date": "12-01",
-      "desc": "Renaissance",
-      "amount": 115,
-      "category": "Tech/Subs",
-      "bank": "BofA",
-      "pending": true
-    },
-    {
-      "date": "12-01",
-      "desc": "ACH HOLD Twp of North Bru ON 12/01",
-      "amount": 142.31,
-      "category": "Tech/Subs",
-      "bank": "BofA",
-      "pending": true
-    },
-    {
-      "date": "12-01",
-      "desc": "Pse&g",
-      "amount": 187.04,
-      "category": "Tech/Subs",
-      "bank": "BofA",
-      "pending": true
-    },
-    {
-      "date": "12-01",
-      "desc": "Kumon",
-      "amount": 280,
-      "category": "Tech/Subs",
-      "bank": "BofA",
-      "pending": true
-    },
-    {
-      "date": "11-30",
-      "desc": "Rock N Air Advent",
-      "amount": 895.05,
-      "category": "Entertainment",
-      "bank": "BofA",
-      "pending": true
-    }
-  ],
+  "pending_transactions": [],
   "detected_recurring": [
     {
       "desc": "Garden Farm",
@@ -867,6 +818,14 @@
       "last_amount": 5.33
     },
     {
+      "desc": "Twp of North Bru DES:XXXXX70922 ID:XXXXX76786 INDN:Vimal raj Loganathan CO ID:XXXXX79161 WEB",
+      "category": "Tech/Subs",
+      "count": 6,
+      "months": 5,
+      "avg_amount": 143.89,
+      "last_amount": 142.31
+    },
+    {
       "desc": "House of Biryani's and Kebabs",
       "category": "Restaurants",
       "count": 6,
@@ -913,14 +872,6 @@
       "months": 4,
       "avg_amount": 280,
       "last_amount": 280
-    },
-    {
-      "desc": "Twp of North Bru DES:XXXXX70922 ID:XXXXX76786 INDN:Vimal raj Loganathan CO ID:XXXXX79161 WEB",
-      "category": "Tech/Subs",
-      "count": 5,
-      "months": 4,
-      "avg_amount": 144.2,
-      "last_amount": 194.2
     },
     {
       "desc": "PetSmart",
@@ -1073,6 +1024,14 @@
       "months": 3,
       "avg_amount": 100,
       "last_amount": 100
+    },
+    {
+      "desc": "H&M",
+      "category": "Shopping",
+      "count": 3,
+      "months": 3,
+      "avg_amount": 83.04,
+      "last_amount": 32.95
     },
     {
       "desc": "The Music Shop",
@@ -1345,14 +1304,6 @@
       "months": 2,
       "avg_amount": 57.7,
       "last_amount": 50.06
-    },
-    {
-      "desc": "H&M",
-      "category": "Shopping",
-      "count": 2,
-      "months": 2,
-      "avg_amount": 54.52,
-      "last_amount": 32.95
     },
     {
       "desc": "QuickChek",
@@ -1630,7 +1581,7 @@
       "income": 17291.08,
       "bofa_income": 17291.08,
       "td_income": 0,
-      "outflows": 6597.55,
+      "outflows": 5842.59,
       "xoom": 0,
       "investments": 0
     },
@@ -1640,7 +1591,7 @@
       "income": 0,
       "bofa_income": 0,
       "td_income": 0,
-      "outflows": 794.01,
+      "outflows": 1689.06,
       "xoom": 0,
       "investments": 0
     }
@@ -9077,17 +9028,17 @@
       "period": "2026-11",
       "categories": {
         "Tech/Subs": 1978.0500000000002,
-        "Entertainment": 1076.9099999999999,
+        "Entertainment": 181.86,
         "Healthcare": 211.25999999999996,
         "Insurance": 265.9,
         "Gas/Travel": 657.76,
-        "Shopping": 1194.43,
+        "Shopping": 1334.5200000000002,
         "Restaurants": 454.1499999999999,
         "Groceries": 824.41,
         "Refund": -75.98,
         "Tax/Professional": 10.66
       },
-      "total": 6597.549999999999,
+      "total": 5842.589999999999,
       "transactions": [
         {
           "id": "YDE1KKBbaLt1rwnmzMa3hLnPR4A1mqCzNJDn8",
@@ -9888,6 +9839,20 @@
           "refund": false
         },
         {
+          "id": "nBwPy9o6PqH86KZZZOmrUOvn8dJp08tqwR3r0",
+          "date": "11-29",
+          "desc": "H&M",
+          "amount": 140.09,
+          "category": "Shopping",
+          "city": "Woodbridge",
+          "state": "NJ",
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
           "id": "16xbqn1JarhmwQazawqpUM8KNV0d8aiYXk0Yd",
           "date": "11-04",
           "desc": "Zelle payment to Tere Cleaning Lady Conf# yznyst4l1",
@@ -10154,20 +10119,6 @@
           "refund": false
         },
         {
-          "id": "mYm6ek4p1vTxjayVyj7rFdYAXo0dp6f8YNYgA",
-          "date": "11-30",
-          "desc": "Rock N Air Advent",
-          "amount": 895.05,
-          "category": "Entertainment",
-          "city": "East Brunswick",
-          "state": "NJ",
-          "bank": "BofA",
-          "account_id": "83zEvxkPmLhAbZm6mkZJHXRAvAaOKNUZZLpVY",
-          "mask": "9715",
-          "pending": false,
-          "refund": false
-        },
-        {
           "id": "6qQOkeyD5wuyoX5N5oJaCZX6m7PZ8OCAKYKga",
           "date": "11-30",
           "desc": "Zelle payment to Tere Cleaning Lady Conf# voh9ik2z7",
@@ -10327,12 +10278,13 @@
       "label": "December 2026",
       "period": "2026-12",
       "categories": {
-        "Tech/Subs": 794.01
+        "Tech/Subs": 794.01,
+        "Entertainment": 895.05
       },
-      "total": 794.01,
+      "total": 1689.06,
       "transactions": [
         {
-          "id": "66JR00d9voCrzkZnvxbLFZX6oqEL9LIKq8rKk",
+          "id": "Mm41XXQDq0tj64Z9mPYpHVX0eB9AjZtpZ4vJE",
           "date": "12-01",
           "desc": "Optimum",
           "amount": 69.66,
@@ -10346,7 +10298,7 @@
           "refund": false
         },
         {
-          "id": "L5rDppkLPvtzwXZdAx6BcqNgaRyXbXT7NqQ77",
+          "id": "EryEVVZY9qfgERjQPrv7sx8V0oOrZQUnmjO90",
           "date": "12-01",
           "desc": "Renaissance",
           "amount": 115,
@@ -10360,9 +10312,9 @@
           "refund": false
         },
         {
-          "id": "Dj3r99XK7PtMqRzA1B8dUQaVn4ZzrzidM5rd3",
+          "id": "RVZyDDwMkxCbe9RjaKDXFekYwrX5bMFqxJXLJ",
           "date": "12-01",
-          "desc": "ACH HOLD Twp of North Bru ON 12/01",
+          "desc": "Twp of North Bru DES:XXXXX70922 ID:XXXXX80320 INDN:Vimal raj Loganathan CO ID:XXXXX79161 WEB",
           "amount": 142.31,
           "category": "Tech/Subs",
           "city": null,
@@ -10374,7 +10326,7 @@
           "refund": false
         },
         {
-          "id": "1VjQyy593oCLMkbBVpxri589wD01B1hD0PZD0",
+          "id": "Q983LLdMKaixPVz34dL8sOmygNAMDYi4Y3A7A",
           "date": "12-01",
           "desc": "Pse&g",
           "amount": 187.04,
@@ -10388,11 +10340,25 @@
           "refund": false
         },
         {
-          "id": "zKg0eaLd4PIRdzbpbdxqT9dA7xj98zhMYKY06",
+          "id": "K7KyXPmNBgCRMgyXyMzyF7QZNenZ75Tmoj67d",
           "date": "12-01",
           "desc": "Kumon",
           "amount": 280,
           "category": "Tech/Subs",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "83zEvxkPmLhAbZm6mkZJHXRAvAaOKNUZZLpVY",
+          "mask": "9715",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "A49dZ8N0QkcPzvd0dzEdIdRMj1eMdpCn4az0M",
+          "date": "12-01",
+          "desc": "Rock N Air Adventure",
+          "amount": 895.05,
+          "category": "Entertainment",
           "city": null,
           "state": null,
           "bank": "BofA",
@@ -21014,11 +20980,11 @@
       "by_category": {
         "Sent to India": 10567.87,
         "Healthcare": 1214.85,
-        "Bills & utilities": 760.36,
+        "Bills & utilities": 747.88,
         "Entertainment": 688.15,
         "Shopping": 698.93,
         "Kids": 546,
-        "Restaurants": 292.03,
+        "Restaurants": 304.51,
         "Tax/Professional": 1094.91,
         "Gas/Travel": 739.28,
         "Tech/Subs": 145.67,
@@ -21505,7 +21471,7 @@
           "d": "06-11",
           "n": "Atul Bakery - North Brunswick Township",
           "a": 12.48,
-          "g": "Bills & utilities",
+          "g": "Restaurants",
           "b": "BofA",
           "k": "2776"
         },
@@ -22261,7 +22227,7 @@
         "total": 18267.82
       },
       "by_category": {
-        "Bills & utilities": 1387.21,
+        "Bills & utilities": 1359.5,
         "Zelle to people": 1003,
         "Tech/Subs": 161.81,
         "Entertainment": 367.36,
@@ -22274,7 +22240,7 @@
         "Legal/immigration": 855,
         "AI tools": 130.08,
         "Groceries": 784.83,
-        "Restaurants": 281.44,
+        "Restaurants": 309.15,
         "Food delivery": 76.7
       },
       "ai": {
@@ -22787,7 +22753,7 @@
           "d": "07-07",
           "n": "Atul Bakery - North Brunswick Township",
           "a": 27.71,
-          "g": "Bills & utilities",
+          "g": "Restaurants",
           "b": "BofA",
           "k": "2776"
         },
@@ -27971,8 +27937,8 @@
         "other_in": 0
       },
       "spent": {
-        "total": 13734.19,
-        "purchases": 5539.14,
+        "total": 13874.28,
+        "purchases": 5679.23,
         "refunds": 75.98,
         "loans": 4540.74,
         "fees": 113.25,
@@ -27988,16 +27954,16 @@
         "total": 19600.75
       },
       "by_category": {
-        "Bills & utilities": 1047.98,
+        "Bills & utilities": 1027.4,
         "Sent to India": 2799.44,
         "Entertainment": 181.86,
         "Tech/Subs": 16.45,
         "Healthcare": 211.26,
         "Insurance": 265.9,
         "Gas/Travel": 657.76,
-        "Shopping": 944.43,
+        "Shopping": 1084.52,
         "Kids": 834.2,
-        "Restaurants": 433.57,
+        "Restaurants": 454.15,
         "Groceries": 824.41,
         "AI tools": 100,
         "Tax/Professional": 21.32,
@@ -28351,7 +28317,7 @@
           "d": "11-06",
           "n": "Atul Bakery - North Brunswick Township",
           "a": 14.03,
-          "g": "Bills & utilities",
+          "g": "Restaurants",
           "b": "BofA",
           "k": "2776"
         },
@@ -28774,7 +28740,7 @@
           "d": "11-22",
           "n": "Atul Bakery - North Brunswick Township",
           "a": 6.55,
-          "g": "Bills & utilities",
+          "g": "Restaurants",
           "b": "Wells Fargo",
           "k": "9762"
         },
@@ -29031,6 +28997,15 @@
           "k": "9762"
         },
         {
+          "id": "nBwPy9o6PqH86KZZZOmrUOvn8dJp08tqwR3r0",
+          "d": "11-29",
+          "n": "H&M",
+          "a": 140.09,
+          "g": "Shopping",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
           "id": "P7JB665My4cdQmo9rE6kCy6MbpP959Cjg96jp",
           "d": "11-30",
           "n": "BX CLUB -7 11/28 #XXXXX3476 WITHDRWL BX CLUB -7707",
@@ -29126,14 +29101,14 @@
         "other_in": 40.71
       },
       "spent": {
-        "total": 0,
-        "purchases": 0,
+        "total": 2689.06,
+        "purchases": 1689.06,
         "refunds": 0,
         "loans": 0,
         "fees": 0,
         "zelle_out": 0,
         "other_out": 0,
-        "india": 0
+        "india": 1000
       },
       "moved": {
         "invested": 0
@@ -29142,7 +29117,12 @@
         "count": 0,
         "total": 0
       },
-      "by_category": {},
+      "by_category": {
+        "Bills & utilities": 514.01,
+        "Kids": 280,
+        "Sent to India": 1000,
+        "Entertainment": 895.05
+      },
       "ai": {},
       "fees": [],
       "big": [],
@@ -29168,9 +29148,73 @@
           "k": "5961"
         }
       ],
-      "tx_out": [],
+      "tx_out": [
+        {
+          "id": "Mm41XXQDq0tj64Z9mPYpHVX0eB9AjZtpZ4vJE",
+          "d": "12-01",
+          "n": "Optimum",
+          "a": 69.66,
+          "g": "Bills & utilities",
+          "b": "BofA",
+          "k": "7309"
+        },
+        {
+          "id": "EryEVVZY9qfgERjQPrv7sx8V0oOrZQUnmjO90",
+          "d": "12-01",
+          "n": "Renaissance",
+          "a": 115,
+          "g": "Bills & utilities",
+          "b": "BofA",
+          "k": "7309"
+        },
+        {
+          "id": "RVZyDDwMkxCbe9RjaKDXFekYwrX5bMFqxJXLJ",
+          "d": "12-01",
+          "n": "Twp of North Bru DES:XXXXX70922 ID:XXXXX80320 INDN",
+          "a": 142.31,
+          "g": "Bills & utilities",
+          "b": "BofA",
+          "k": "7309"
+        },
+        {
+          "id": "Q983LLdMKaixPVz34dL8sOmygNAMDYi4Y3A7A",
+          "d": "12-01",
+          "n": "Pse&g",
+          "a": 187.04,
+          "g": "Bills & utilities",
+          "b": "BofA",
+          "k": "7309"
+        },
+        {
+          "id": "K7KyXPmNBgCRMgyXyMzyF7QZNenZ75Tmoj67d",
+          "d": "12-01",
+          "n": "Kumon",
+          "a": 280,
+          "g": "Kids",
+          "b": "BofA",
+          "k": "9715"
+        },
+        {
+          "id": "kYodeybpLkTmvd070vP0iyk7aVY7yqFvemnBR",
+          "d": "12-01",
+          "n": "Remitly",
+          "a": 1000,
+          "g": "Sent to India",
+          "b": "BofA",
+          "k": "9715"
+        },
+        {
+          "id": "A49dZ8N0QkcPzvd0dzEdIdRMj1eMdpCn4az0M",
+          "d": "12-01",
+          "n": "Rock N Air Adventure",
+          "a": 895.05,
+          "g": "Entertainment",
+          "b": "BofA",
+          "k": "9715"
+        }
+      ],
       "tx_moved": [],
-      "days": 1,
+      "days": 2,
       "days_in_month": 31
     }
   },
@@ -29398,7 +29442,7 @@
       "nickname": "wf",
       "name": "WELLS FARGO ACTIVE CASH VISA CARD ...9762",
       "mask": "9762",
-      "balance": 856.86,
+      "balance": 996.95,
       "limit": 3000,
       "payments": [
         {
@@ -29444,12 +29488,12 @@
       ],
       "source": "estimated",
       "due_date": "2026-12-27",
-      "due_basis": "statement closed ~2026-11-02 (interest posted) + 25 days",
+      "due_basis": "statement closed ~2026-12-02 (interest posted) + 25 days",
       "due_estimated": true,
-      "statement_date": "2026-11-02",
+      "statement_date": "2026-12-02",
       "statement_date_estimated": true,
-      "paid_since_statement": 3805.02,
-      "remaining_due": 856.86
+      "paid_since_statement": 0,
+      "remaining_due": 996.95
     },
     {
       "bank": "Discover",
@@ -29475,8 +29519,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-01T23:01:48.759Z",
-  "rebuilt_at": "2026-12-01T23:01:49.388Z",
+  "generated_at": "2026-12-02T11:01:47.132Z",
+  "rebuilt_at": "2026-12-02T11:01:47.753Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -29504,10 +29548,10 @@
           "7309",
           "8206"
         ],
-        "txns": 261,
+        "txns": 262,
         "pages": 1,
         "truncated": false,
-        "last_txn": "2026-12-01"
+        "last_txn": "2026-12-02"
       },
       {
         "nickname": "wf",
@@ -29519,7 +29563,7 @@
           "8036",
           "9762"
         ],
-        "txns": 657,
+        "txns": 658,
         "pages": 2,
         "truncated": false,
         "last_txn": "2026-11-29"
@@ -29611,18 +29655,18 @@
     ],
     "failed": [],
     "forced_refresh": [
-      "pnc",
       "discover",
       "zillow",
-      "robin",
-      "td",
+      "pnc",
       "wifebofa",
       "bofa",
+      "td",
+      "robin",
       "wf"
     ],
     "refresh_errors": {},
     "cached_balances": [],
-    "txns_fetched": 1484,
+    "txns_fetched": 1486,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
