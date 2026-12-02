@@ -2,7 +2,7 @@
   "kpis": {
     "income": 0,
     "income_period": "",
-    "true_outflows": 1689.06,
+    "true_outflows": 1715.08,
     "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
@@ -232,7 +232,7 @@
       "type": "depository",
       "subtype": "checking",
       "balance": 14999.94,
-      "available": 14999.94,
+      "available": 14983.94,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -301,7 +301,7 @@
       "mask": "7397",
       "type": "investment",
       "subtype": "crypto exchange",
-      "balance": 13.76,
+      "balance": 13.46,
       "available": null,
       "is_credit": false,
       "is_loan": false,
@@ -315,7 +315,7 @@
       "mask": "7724",
       "type": "investment",
       "subtype": "brokerage",
-      "balance": 57905.56,
+      "balance": 57900.59,
       "available": 4703.7,
       "is_credit": false,
       "is_loan": false,
@@ -324,10 +324,10 @@
     }
   ],
   "net_worth": {
-    "total_checking": 74348.23999999999,
+    "total_checking": 74343.26999999999,
     "total_credit": 1629,
     "total_loans": 384584.29,
-    "net": -311865.05
+    "net": -311870.02
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -344,7 +344,7 @@
     "Refund": -11835.699999999999,
     "Gas/Travel": 8669.449999999999,
     "Shopping": 27359.79,
-    "Groceries": 6214.819999999999,
+    "Groceries": 6240.839999999999,
     "Restaurants": 5261.74,
     "Tax/Professional": 19427.67,
     "Insurance": 496.64
@@ -615,8 +615,25 @@
       "period_label": "October 2026"
     }
   ],
-  "pending_transactions": [],
+  "pending_transactions": [
+    {
+      "date": "12-02",
+      "desc": "ShopRite",
+      "amount": 26.02,
+      "category": "Groceries",
+      "bank": "BofA",
+      "pending": true
+    }
+  ],
   "detected_recurring": [
+    {
+      "desc": "ShopRite",
+      "category": "Groceries",
+      "count": 31,
+      "months": 12,
+      "avg_amount": 31.61,
+      "last_amount": 58.97
+    },
     {
       "desc": "Garden Farm",
       "category": "Shopping",
@@ -624,14 +641,6 @@
       "months": 11,
       "avg_amount": 70.07,
       "last_amount": 79.37
-    },
-    {
-      "desc": "ShopRite",
-      "category": "Groceries",
-      "count": 30,
-      "months": 11,
-      "avg_amount": 31.8,
-      "last_amount": 58.97
     },
     {
       "desc": "Amazon",
@@ -1591,7 +1600,7 @@
       "income": 0,
       "bofa_income": 0,
       "td_income": 0,
-      "outflows": 1689.06,
+      "outflows": 1715.08,
       "xoom": 0,
       "investments": 0
     }
@@ -10279,9 +10288,10 @@
       "period": "2026-12",
       "categories": {
         "Tech/Subs": 794.01,
-        "Entertainment": 895.05
+        "Entertainment": 895.05,
+        "Groceries": 26.02
       },
-      "total": 1689.06,
+      "total": 1715.08,
       "transactions": [
         {
           "id": "Mm41XXQDq0tj64Z9mPYpHVX0eB9AjZtpZ4vJE",
@@ -10364,6 +10374,20 @@
           "bank": "BofA",
           "account_id": "83zEvxkPmLhAbZm6mkZJHXRAvAaOKNUZZLpVY",
           "mask": "9715",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "kYodeybpLkTmvd070vPQfebdJNjnPKcb36dJr",
+          "date": "12-02",
+          "desc": "ShopRite",
+          "amount": 26.02,
+          "category": "Groceries",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
+          "mask": "2776",
           "pending": false,
           "refund": false
         }
@@ -29519,8 +29543,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-02T11:01:47.132Z",
-  "rebuilt_at": "2026-12-02T11:01:47.753Z",
+  "generated_at": "2026-12-02T23:01:45.228Z",
+  "rebuilt_at": "2026-12-02T23:01:45.803Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -29605,10 +29629,10 @@
           "5677",
           "9715"
         ],
-        "txns": 404,
+        "txns": 406,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-12-01"
+        "last_txn": "2026-12-02"
       },
       {
         "nickname": "zillow",
@@ -29655,18 +29679,18 @@
     ],
     "failed": [],
     "forced_refresh": [
+      "pnc",
       "discover",
       "zillow",
-      "pnc",
-      "wifebofa",
-      "bofa",
-      "td",
       "robin",
+      "td",
+      "bofa",
+      "wifebofa",
       "wf"
     ],
     "refresh_errors": {},
     "cached_balances": [],
-    "txns_fetched": 1486,
+    "txns_fetched": 1488,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
