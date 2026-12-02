@@ -253,7 +253,10 @@ body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:14.5px;-webk
 .rc-main{flex:1;min-width:0;}
 .rc-title{font-size:13px;font-weight:800;}
 .rc-flag{display:inline-block;background:#f2788f;color:#fff;border-radius:999px;padding:1px 7px;font-size:10px;font-weight:700;margin-left:4px;vertical-align:1px;}
-.rc-names{font-size:12px;color:var(--text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-top:1px;}
+.rc-line{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:13px;font-weight:600;line-height:1.5;}
+.rc-line-n{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.rc-line-a{font-size:11px;font-weight:500;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap;}
+.rc-right .rc-flag{margin:3px 0 0;}
 .rc-acct{font-size:11px;color:var(--muted);margin-top:2px;line-height:1.4;}
 .rc-acct b{color:var(--text);font-weight:700;}
 .rc-right{text-align:right;flex-shrink:0;}
@@ -1170,6 +1173,11 @@ function recurringSchedule(b, which){
       items.push({ key: e.key, day: Math.min(e.day, dim), name: label(e.key), a: e.a, b: r.b, k: r.k, g: r.g, st: e.late ? 'late' : 'due' });
     });
   }
+  // Fees, interest and bank service charges are handled separately (Payment
+  // monitor), so this view leaves them out.
+  items = items.filter(function(it){
+    return it.g !== 'Bank & card fees' && !/INTEREST|FEES?|SERVICE CHARGE|MAINTENANCE/i.test(it.name || '');
+  });
   var byDay = {};
   items.forEach(function(it){ (byDay[it.day] = byDay[it.day] || []).push(it); });
   var days = Object.keys(byDay).map(Number).sort(function(a,c){ return a - c; }).map(function(d){
@@ -1229,7 +1237,9 @@ function recurringBody(b, which){
     var dt = new Date(s.p+'-'+('0'+g.day).slice(-2)+'T00:00:00');
     var heavy = g.items.length >= 4 || g.total >= heavyAt;
     var id = 'rcd-'+g.day;
-    var names = g.items.slice(0,3).map(function(x){ return esc(x.name); }).join(', ') + (g.items.length > 3 ? ' +'+(g.items.length-3) : '');
+    var names = g.items.map(function(x){
+      return '<div class="rc-line"><span class="rc-line-n">'+esc(x.name)+'</span><span class="rc-line-a">'+(x.st === 'paid' ? '' : '~')+fmt(x.a)+'</span></div>';
+    }).join('');
     var acctBits = Object.keys(g.accts).sort(function(x,y){ return g.accts[y] - g.accts[x]; })
       .map(function(k){ return '<b>'+fmt(g.accts[k])+'</b> from '+esc(k); });
     if(g.card) acctBits.push('<b>'+fmt(g.card)+'</b> on cards');
@@ -1239,12 +1249,11 @@ function recurringBody(b, which){
       : g.day === today ? 'today' : g.day < today ? 'partly paid' : 'in '+(g.day - today)+' day'+(g.day - today > 1 ? 's' : '');
     html += '<div class="rc-day'+(heavy ? ' heavy' : '')+(which === 'this' && g.paid ? ' done' : '')+'" id="'+id+'" onclick="var e=this.nextElementSibling;e.hidden=!e.hidden">'
       + '<div class="rc-date"><div class="rc-dow">'+dt.toLocaleString('en-US',{weekday:'short'})+'</div><div class="rc-dnum">'+g.day+'</div></div>'
-      + '<div class="rc-main"><div class="rc-title">'+g.items.length+' charge'+(g.items.length > 1 ? 's' : '')
-      +   (heavy ? ' <span class="rc-flag">Big day</span>' : '')+'</div>'
-      +   '<div class="rc-names">'+names+'</div>'
+      + '<div class="rc-main">'+names
       +   '<div class="rc-acct">'+acctBits.join(' · ')+'</div></div>'
       + '<div class="rc-right"><div class="rc-amt">'+(which === 'next' || !g.paid ? '~' : '')+fmt(g.total)+'</div>'
-      +   '<div class="rc-st'+(g.late ? ' late' : '')+'">'+st+'</div></div></div>';
+      +   '<div class="rc-st'+(g.late ? ' late' : '')+'">'+st+'</div>'
+      +   (heavy ? '<span class="rc-flag">Big day</span>' : '')+'</div></div>';
     html += '<div class="rc-items" hidden>' + g.items.map(function(x){
       return '<div class="rc-item"><span class="rc-item-n">'+esc(x.name)+'<span class="rc-item-m">'+esc(x.g || '')+(x.b ? ' · '+esc(x.b)+(x.k ? ' ••'+esc(x.k) : '') : '')+'</span></span>'
         + '<span class="rc-item-a'+(x.st === 'late' ? ' late' : '')+'">'+(x.st === 'paid' ? '' : '~')+fmt2(x.a)
@@ -1256,7 +1265,7 @@ function recurringBody(b, which){
   if(hidden.length) html += '<div class="rc-hidden">Not recurring (hidden): ' + hidden.map(function(k){
       return '<button class="rc-unhide" onclick="rcHide('+rcKeyIdx(k)+',false)">'+esc(k.replace(/\b\w/g,function(c){ return c.toUpperCase(); }))+' ↺</button>';
     }).join(' ') + '</div>';
-  html += '<div style="font-size:11px;color:var(--muted);margin-top:10px">Only charges seen in at least 3 of the last 4 months, plus loans. Tap ✕ on a charge that isn’t really recurring to drop it. “From” is the account that paid it last time — keep at least that much there before the date. Card charges don’t need cash on the day. Amounts marked ~ are the usual amount from past months. Tap a date for each charge.</div>';
+  html += '<div style="font-size:11px;color:var(--muted);margin-top:10px">Only charges seen in at least 3 of the last 4 months, plus loans; fees, interest and bank service charges are left out. Tap ✕ on a charge that isn’t really recurring to drop it. “From” is the account that paid it last time — keep at least that much there before the date. Card charges don’t need cash on the day. Amounts marked ~ are the usual amount from past months. Tap a date for each charge.</div>';
   return html;
 }
 function rcJump(d){
