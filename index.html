@@ -232,6 +232,62 @@ body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:14.5px;-webk
 .bank-tl-net{font-size:11px;font-weight:800;text-align:center;border-top:1px solid var(--border);padding-top:4px;}
 .dash-est{background:repeating-linear-gradient(-45deg,color-mix(in srgb,var(--ink) 45%,transparent) 0 6px,color-mix(in srgb,var(--ink) 22%,transparent) 6px 12px);}
 .dash-cats{margin-top:14px;}
+/* Recurring by date (Overview) */
+.rc-panel .panel-head{flex-wrap:wrap;gap:8px;}
+.rc-sum{display:flex;gap:22px;flex-wrap:wrap;margin-bottom:12px;}
+.rc-strip{display:flex;align-items:flex-end;gap:2px;height:54px;background:var(--s2);border-radius:12px;padding:6px 6px 0;}
+.rc-strip-col{flex:1;height:100%;display:flex;align-items:flex-end;border-radius:3px 3px 0 0;cursor:default;}
+.rc-strip-col[onclick]{cursor:pointer;}
+.rc-strip-col.today{background:color-mix(in srgb,var(--purple) 14%,transparent);}
+.rc-strip-bar{width:100%;background:#b7abfb;border-radius:3px 3px 0 0;}
+.rc-strip-bar.heavy{background:#f2788f;}
+.rc-strip-bar.paid{opacity:.45;}
+.rc-strip-axis{display:flex;justify-content:space-between;font-size:10px;color:var(--muted);margin:3px 6px 10px;}
+.rc-day{display:flex;align-items:center;gap:12px;padding:10px 8px;margin:0 -8px;border-top:1px solid var(--border2);cursor:pointer;border-radius:12px;transition:background .3s;}
+.rc-day:hover,.rc-day.flash{background:var(--s2);}
+.rc-day.heavy .rc-date{background:color-mix(in srgb,#f2788f 22%,var(--card));color:var(--text);}
+.rc-day.done{opacity:.6;}
+.rc-date{width:44px;flex-shrink:0;text-align:center;background:var(--p-lav);border-radius:12px;padding:5px 0;}
+.rc-dow{font-size:9.5px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);}
+.rc-dnum{font-size:18px;font-weight:800;line-height:1.1;}
+.rc-main{flex:1;min-width:0;}
+.rc-title{font-size:13px;font-weight:800;}
+.rc-flag{display:inline-block;background:#f2788f;color:#fff;border-radius:999px;padding:1px 7px;font-size:10px;font-weight:700;margin-left:4px;vertical-align:1px;}
+.rc-names{font-size:12px;color:var(--text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-top:1px;}
+.rc-acct{font-size:11px;color:var(--muted);margin-top:2px;line-height:1.4;}
+.rc-acct b{color:var(--text);font-weight:700;}
+.rc-right{text-align:right;flex-shrink:0;}
+.rc-amt{font-size:15px;font-weight:800;font-variant-numeric:tabular-nums;}
+.rc-st{font-size:10.5px;color:var(--muted);font-weight:600;}
+.rc-st.late{color:var(--red);}
+.rc-items{padding:0 4px 8px 60px;}
+.rc-item{display:flex;justify-content:space-between;gap:10px;padding:5px 0;font-size:12px;border-top:1px dashed var(--border2);}
+.rc-item-n{min-width:0;overflow:hidden;text-overflow:ellipsis;}
+.rc-item-m{display:block;font-size:10.5px;color:var(--muted);}
+.rc-item-a{text-align:right;font-family:IBM Plex Mono,monospace;white-space:nowrap;}
+.rc-item-a.late{color:var(--red);}
+/* Unusual spending (Overview) */
+.un-heads{display:flex;flex-direction:column;gap:8px;margin-bottom:12px;}
+.un-head{font-size:13px;line-height:1.45;background:color-mix(in srgb,#f2788f 12%,var(--card));border-radius:12px;padding:9px 12px;}
+.un-head.ok{background:var(--p-mint);margin-bottom:12px;}
+.un-month{cursor:pointer;padding:8px 6px;margin:0 -6px;border-radius:12px;}
+.un-month:hover{background:var(--s2);}
+.un-month-top{display:flex;justify-content:space-between;gap:10px;font-size:12.5px;margin-bottom:6px;}
+.un-so-far{font-weight:500;font-size:11px;color:var(--muted);}
+.un-bar{display:flex;height:12px;border-radius:99px;overflow:hidden;background:var(--s2);}
+.un-legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:11px;color:var(--muted);margin-top:8px;}
+.un-legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;vertical-align:-1px;}
+.un-sec{border-bottom:1px solid var(--border);}
+.un-sec-head{display:flex;justify-content:space-between;padding:11px 0;cursor:pointer;font-size:13.5px;}
+.un-sec-head span{font-family:IBM Plex Mono,monospace;font-weight:600;}
+.un-grp{display:flex;justify-content:space-between;gap:10px;padding:7px 0 7px 10px;font-size:12.5px;cursor:pointer;border-top:1px solid var(--border2);}
+.un-grp>span:last-child{font-family:IBM Plex Mono,monospace;}
+.un-n{font-size:10.5px;color:var(--muted);}
+.un-item{background:color-mix(in srgb,#f2788f 8%,var(--card));border-radius:12px;padding:8px 10px;margin-bottom:8px;}
+.un-item-top{display:flex;justify-content:space-between;gap:10px;font-size:13px;}
+.un-item-top span{font-family:IBM Plex Mono,monospace;font-weight:700;color:var(--red);}
+.un-why{font-size:11px;color:var(--muted);margin:2px 0 2px;}
+.un-spikes{font-size:12px;line-height:1.6;padding:8px 0;}
 .dash-cat{padding:9px 6px;margin:0 -6px;border-radius:12px;cursor:pointer;}
 .dash-cat:hover{background:var(--s2);}
 .dash-cat-row{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:6px;}
@@ -942,8 +998,9 @@ function findRecurring(cf, hist){
       var k = merchKey(x);
       var e = byKey[k] = byKey[k] || { amt:0, n:0, day:+String(x.d).slice(3,5), loan: x.g === 'Home & car loans', bill: !!LOOSE_RECURRING_GROUPS[x.g] };
       e.amt += x.a; e.n++;
+      e.name = x.n; e.b = x.b; e.k = x.k; e.g = x.g;   // latest name/account, for the by-date schedule
     });
-    Object.keys(byKey).forEach(function(k){ (seen[k] = seen[k] || []).push({ p:p, amt:byKey[k].amt, n:byKey[k].n, day:byKey[k].day, loan:byKey[k].loan, bill:byKey[k].bill }); });
+    Object.keys(byKey).forEach(function(k){ var e = byKey[k]; (seen[k] = seen[k] || []).push({ p:p, amt:e.amt, n:e.n, day:e.day, loan:e.loan, bill:e.bill, name:e.name, b:e.b, k:e.k, g:e.g }); });
   });
   var med = function(a){ var s = a.slice().sort(function(x,y){ return x-y; }); var m = s.length>>1; return s.length % 2 ? s[m] : (s[m-1]+s[m])/2; };
   var out = {};
@@ -955,7 +1012,9 @@ function findRecurring(cf, hist){
     var steady = amts.filter(function(a){ return a >= m*lo && a <= m*hi; }).length >= 3;
     var monthly = h.every(function(e){ return e.n <= 2; });
     if(h.some(function(e){ return e.loan; }) || (h.length >= 3 && steady && monthly)){
-      out[k] = { median: m, day: Math.round(med(h.map(function(e){ return e.day; }))), months: h.map(function(e){ return e.p; }) };
+      var last = h[h.length-1];
+      out[k] = { median: m, day: Math.round(med(h.map(function(e){ return e.day; }))), months: h.map(function(e){ return e.p; }),
+                 n: last.name, b: last.b, k: last.k, g: last.g };
     }
   });
   return out;
@@ -998,7 +1057,7 @@ function monthBudget(){
   var catList = Object.keys(cats).filter(function(g){ return cats[g] > 0.5; })
     .map(function(g){ return { g:g, v:cats[g], avg:catAvg(g) }; })
     .sort(function(a,b){ return b.v - a.v; });
-  return { cur:cur, m:m, now:now, expected:expected, avg:avg, cats:catList, rec:rec,
+  return { cur:cur, m:m, now:now, expected:expected, avg:avg, cats:catList, rec:rec, hist:hist, periods:periods,
            paidSub: sum(now.sub), paidNon: sum(now.non), expSub: sum(expected) };
 }
 window._budget = null;
@@ -1033,6 +1092,11 @@ function renderDashboard(netBal, cashBal, cardBal){
   html += bar('sub', 'Subscriptions & recurring', b.paidSub, b.expSub, b.avg.sub, 'var(--p-lav)', '#b7abfb');
   html += bar('non', 'Everything else', b.paidNon, 0, b.avg.non, 'var(--p-peach)', '#f7bf98');
 
+  // 2b. Recurring grouped by date (how much leaves on each day), then the
+  //     unusual-spending check against the previous 5 months.
+  html += renderRecurringByDate(b);
+  html += renderUnusual(b);
+
   // 3. Categories, biggest spend first
   if(b.cats.length){
     html += '<div class="panel dash-cats"><div class="panel-head"><div class="panel-title">Where it went · '+mon+'</div><div class="panel-action">vs usual</div></div>';
@@ -1049,6 +1113,335 @@ function renderDashboard(netBal, cashBal, cardBal){
     html += '<div style="font-size:11px;color:var(--muted);margin-top:8px">The tick marks your 6-month average for that category. Tap a row to see its transactions.</div></div>';
   }
   return html;
+}
+
+// ── Recurring by date (Overview, under "Everything else") ──────────────────
+// Every recurring charge for the month grouped by the day it hits, with the
+// day's total and which account it comes out of — so a day like the 1st, when
+// the mortgage and four bills land together, is visible before it happens.
+// "This month" = what already posted + what's still expected at its usual day;
+// "Next month" = every recurring charge projected at its usual day and amount.
+function nextPeriod(p){ var y = +p.slice(0,4), m = +p.slice(5,7) + 1; if(m > 12){ m = 1; y++; } return y+'-'+('0'+m).slice(-2); }
+function daysIn(p){ return new Date(+p.slice(0,4), +p.slice(5,7), 0).getDate(); }
+function ordinal(d){ var t = d % 100; return d + (t >= 11 && t <= 13 ? 'th' : ['th','st','nd','rd'][d % 10] || 'th'); }
+function acctIsCard(mask){
+  if(!mask) return false;
+  var a = (D.all_accounts || []).filter(function(x){ return x.mask === mask; })[0];
+  return !!(a && a.is_credit);
+}
+function recurringSchedule(b, which){
+  var items = [], p, dim;
+  var label = function(k){ var r = b.rec[k] || {}; return r.n ? niceName(r.n) : k.replace(/\b\w/g, function(c){ return c.toUpperCase(); }); };
+  if(which === 'next'){
+    p = nextPeriod(b.cur); dim = daysIn(p);
+    var paidKeys = {}; b.now.sub.forEach(function(x){ paidKeys[merchKey(x)] = 1; });
+    var recent = b.hist.slice(-2);
+    Object.keys(b.rec).forEach(function(k){
+      var r = b.rec[k];
+      // Still active: charged this month, or in one of the last 2 full months.
+      if(!paidKeys[k] && !r.months.some(function(q){ return recent.indexOf(q) >= 0; })) return;
+      items.push({ day: Math.min(r.day, dim), name: label(k), a: r.median, b: r.b, k: r.k, g: r.g, st: 'due' });
+    });
+  } else {
+    p = b.cur; dim = b.m.days_in_month;
+    b.now.sub.forEach(function(x){ items.push({ day: +String(x.d).slice(3,5), name: niceName(x.n), a: x.a, b: x.b, k: x.k, g: x.g, st: 'paid', id: x.id }); });
+    b.expected.forEach(function(e){
+      var r = b.rec[e.key] || {};
+      items.push({ day: Math.min(e.day, dim), name: label(e.key), a: e.a, b: r.b, k: r.k, g: r.g, st: e.late ? 'late' : 'due' });
+    });
+  }
+  var byDay = {};
+  items.forEach(function(it){ (byDay[it.day] = byDay[it.day] || []).push(it); });
+  var days = Object.keys(byDay).map(Number).sort(function(a,c){ return a - c; }).map(function(d){
+    var l = byDay[d].sort(function(x,y){ return y.a - x.a; });
+    var accts = {}, card = 0;
+    l.forEach(function(it){
+      if(acctIsCard(it.k)) { card += it.a; return; }
+      var ak = (it.b || 'Bank') + (it.k ? ' ••'+it.k : '');
+      accts[ak] = (accts[ak] || 0) + it.a;
+    });
+    return { day: d, items: l, total: l.reduce(function(t,x){ return t + x.a; }, 0), accts: accts, card: card,
+             paid: l.every(function(x){ return x.st === 'paid'; }), late: l.filter(function(x){ return x.st === 'late'; }).length };
+  });
+  var total = days.reduce(function(t,d){ return t + d.total; }, 0);
+  var left = items.filter(function(x){ return x.st !== 'paid'; }).reduce(function(t,x){ return t + x.a; }, 0);
+  return { p: p, dim: dim, days: days, total: total, left: left, count: items.length };
+}
+window._rcWhich = 'this';
+function renderRecurringByDate(b){
+  if(!b || !Object.keys(b.rec).length) return '';
+  return '<div class="panel rc-panel"><div class="panel-head"><div class="panel-title">Recurring by date</div>'
+    + '<div class="seg"><button class="seg-btn'+(window._rcWhich === 'this' ? ' on' : '')+'" onclick="rcShow(\'this\')">This month</button>'
+    + '<button class="seg-btn'+(window._rcWhich === 'next' ? ' on' : '')+'" onclick="rcShow(\'next\')">Next month</button></div></div>'
+    + '<div id="rc-body">'+recurringBody(b, window._rcWhich)+'</div></div>';
+}
+function rcShow(which){
+  window._rcWhich = which;
+  var b = window._budget; if(!b) return;
+  var el = $('rc-body'); if(el) el.innerHTML = recurringBody(b, which);
+  var btns = el ? el.parentNode.querySelectorAll('.panel-head .seg-btn') : [];
+  for(var i = 0; i < btns.length; i++) btns[i].classList.toggle('on', (i === 0) === (which === 'this'));
+}
+function recurringBody(b, which){
+  var s = recurringSchedule(b, which);
+  var mon = new Date(s.p+'-15T00:00:00').toLocaleString('en-US',{month:'long'});
+  var today = which === 'this' ? b.m.days : 0;
+  if(!s.days.length) return '<div style="color:var(--muted);font-size:13px">No recurring charges found for '+mon+'.</div>';
+  // Big day = at least 4 charges, or a fifth of the month's recurring total.
+  var heavyAt = Math.max(300, s.total * 0.2);
+  var mx = Math.max.apply(null, s.days.map(function(d){ return d.total; }));
+  var html = '<div class="rc-sum"><div><div class="kpi-label">'+mon+' recurring</div><div class="kpi-val">'+fmt(s.total)+'</div></div>'
+    + '<div><div class="kpi-label">Charges</div><div class="kpi-val">'+s.count+'</div></div>'
+    + (which === 'this' ? '<div><div class="kpi-label">Still to come</div><div class="kpi-val" style="color:var(--purple)">~'+fmt(s.left)+'</div></div>' : '')
+    + '</div>';
+  // Month strip: one bar per day, height = that day's total.
+  var byDay = {}; s.days.forEach(function(d){ byDay[d.day] = d; });
+  html += '<div class="rc-strip">';
+  for(var d = 1; d <= s.dim; d++){
+    var g = byDay[d], h = g ? Math.max(8, g.total / mx * 100) : 0;
+    var heavy = g && (g.items.length >= 4 || g.total >= heavyAt);
+    html += '<div class="rc-strip-col'+(d === today ? ' today' : '')+'" title="'+(g ? mon.slice(0,3)+' '+d+': '+fmt(g.total)+' · '+g.items.length+' charge'+(g.items.length>1?'s':'') : '')+'"'
+      + (g ? ' onclick="rcJump('+d+')"' : '') + '><div class="rc-strip-bar'+(heavy ? ' heavy' : '')+(g && g.paid && which === 'this' ? ' paid' : '')+'" style="height:'+h+'%"></div></div>';
+  }
+  html += '</div><div class="rc-strip-axis"><span>1</span><span>'+Math.ceil(s.dim/2)+'</span><span>'+s.dim+'</span></div>';
+
+  s.days.forEach(function(g){
+    var dt = new Date(s.p+'-'+('0'+g.day).slice(-2)+'T00:00:00');
+    var heavy = g.items.length >= 4 || g.total >= heavyAt;
+    var id = 'rcd-'+g.day;
+    var names = g.items.slice(0,3).map(function(x){ return esc(x.name); }).join(', ') + (g.items.length > 3 ? ' +'+(g.items.length-3) : '');
+    var acctBits = Object.keys(g.accts).sort(function(x,y){ return g.accts[y] - g.accts[x]; })
+      .map(function(k){ return '<b>'+fmt(g.accts[k])+'</b> from '+esc(k); });
+    if(g.card) acctBits.push('<b>'+fmt(g.card)+'</b> on cards');
+    var st = which === 'next' ? 'expected'
+      : g.paid ? 'paid ✓'
+      : g.late ? g.late+' not seen yet'
+      : g.day === today ? 'today' : g.day < today ? 'partly paid' : 'in '+(g.day - today)+' day'+(g.day - today > 1 ? 's' : '');
+    html += '<div class="rc-day'+(heavy ? ' heavy' : '')+(which === 'this' && g.paid ? ' done' : '')+'" id="'+id+'" onclick="var e=this.nextElementSibling;e.hidden=!e.hidden">'
+      + '<div class="rc-date"><div class="rc-dow">'+dt.toLocaleString('en-US',{weekday:'short'})+'</div><div class="rc-dnum">'+g.day+'</div></div>'
+      + '<div class="rc-main"><div class="rc-title">'+g.items.length+' charge'+(g.items.length > 1 ? 's' : '')
+      +   (heavy ? ' <span class="rc-flag">Big day</span>' : '')+'</div>'
+      +   '<div class="rc-names">'+names+'</div>'
+      +   '<div class="rc-acct">'+acctBits.join(' · ')+'</div></div>'
+      + '<div class="rc-right"><div class="rc-amt">'+(which === 'next' || !g.paid ? '~' : '')+fmt(g.total)+'</div>'
+      +   '<div class="rc-st'+(g.late ? ' late' : '')+'">'+st+'</div></div></div>';
+    html += '<div class="rc-items" hidden>' + g.items.map(function(x){
+      return '<div class="rc-item"><span class="rc-item-n">'+esc(x.name)+'<span class="rc-item-m">'+esc(x.g || '')+(x.b ? ' · '+esc(x.b)+(x.k ? ' ••'+esc(x.k) : '') : '')+'</span></span>'
+        + '<span class="rc-item-a'+(x.st === 'late' ? ' late' : '')+'">'+(x.st === 'paid' ? '' : '~')+fmt2(x.a)
+        + (x.st === 'late' ? '<span class="rc-item-m">not seen yet</span>' : x.st === 'due' ? '<span class="rc-item-m">expected</span>' : '<span class="rc-item-m">paid</span>')+'</span></div>';
+    }).join('') + '</div>';
+  });
+  html += '<div style="font-size:11px;color:var(--muted);margin-top:10px">“From” is the account that paid it last time — keep at least that much there before the date. Card charges don’t need cash on the day. Amounts marked ~ are the usual amount from past months. Tap a date for each charge.</div>';
+  return html;
+}
+function rcJump(d){
+  var el = $('rcd-'+d); if(!el) return;
+  var body = el.nextElementSibling; if(body) body.hidden = false;
+  el.scrollIntoView({ behavior:'smooth', block:'center' });
+  el.classList.add('flash'); setTimeout(function(){ el.classList.remove('flash'); }, 1200);
+}
+
+// ── Unusual spending (Overview) ──────────────────────────────────────────────
+// Every charge in a month is sorted into one of three "known" groups:
+//   1. Recurring     — the same merchants findRecurring() finds (subs, bills, loans)
+//   2. Zelle         — money sent to people
+//   3. Expected      — fixed obligations (loans, utilities, insurance, India,
+//                      fees) plus everyday spending at places you already use,
+//                      or a new store in an everyday category at a normal size
+// Whatever is left is unusual: a merchant never seen in the 5 months before,
+// or a known merchant charging far more than it ever has. Casinos, hotels,
+// flights and betting are always unusual the first time, whatever the size.
+var OBLIGATION_GROUPS = { 'Home & car loans':1, 'Bills & utilities':1, 'Sent to India':1, 'Insurance':1, 'Bank & card fees':1 };
+var EVERYDAY_GROUPS = { 'Groceries':1, 'Restaurants':1, 'Food delivery':1, 'Shopping':1, 'Amazon':1, 'Gas/Travel':1, 'Healthcare':1, 'Kids':1, 'Tech/Subs':1, 'AI tools':1, 'Entertainment':1 };
+var LEISURE_RE = /CASINO|TROPICANA|BORGATA|HARRAH|CAESARS|BALLY'?S|HARD ROCK|GOLDEN NUGGET|RESORTS? (WORLD|CASINO)|ATLANTIC CITY|LAS VEGAS|DRAFTKINGS|FANDUEL|BETMGM|BET365|POKER|HOTEL|MARRIOTT|HILTON|HYATT|SHERATON|WESTIN|HOLIDAY INN|AIRBNB|VRBO|EXPEDIA|BOOKING\.COM|AIRLINE|DELTA AIR|UNITED AIR|AMERICAN AIR|JETBLUE|SPIRIT AIR|FRONTIER AIR|TICKETMASTER|STUBHUB|SEATGEEK/i;
+var GENERIC_WORDS = { zelle:1, payment:1, purchase:1, online:1, transfer:1, debit:1, card:1, checkcard:1, recurring:1, the:1 };
+function isZelleTx(x){ return x.g === 'Zelle to people' || /ZELLE/i.test(x.n || ''); }
+function zelleWho(x){
+  var n = String(x.n || '');
+  var m = n.match(/zelle (?:payment )?to\s+(.+?)(?:\s+conf#|\s+for\s|$)/i) || n.match(/zelle\s+(.+)$/i);
+  var who = m ? m[1].replace(/\d{4,}\w*/g,'').trim().split(/\s+/).slice(0,2).join(' ') : cleanDesc(n);
+  return who.toLowerCase().replace(/\b\w/g, function(c){ return c.toUpperCase(); }) || 'Unknown';
+}
+// Loose merchant ids so "Walgreens #1234" and "Walgreens Store" count as seen.
+function merchIds(x){
+  var k = merchKey(x), w = k.split(' ').filter(function(t){ return t && !GENERIC_WORDS[t]; });
+  var ids = [k];
+  if(w.length >= 2) ids.push(w[0]+' '+w[1]);
+  if(w.length && w[0].length >= 5) ids.push(w[0]);
+  return ids;
+}
+function analyzeMonth(cf, p, rec){
+  var periods = Object.keys(cf).sort();
+  var base = periods.filter(function(q){ return q < p; }).slice(-5);
+  if(base.length < 2) return null;
+  var seen = {}, merchMax = {}, grpAmts = {}, grpTot = {}, zSeen = {};
+  base.forEach(function(q){
+    var perMerch = {};
+    (cf[q].tx_out || []).forEach(function(x){
+      if(x.a <= 0) return;
+      merchIds(x).forEach(function(id){ seen[id] = 1; });
+      var k = merchKey(x); perMerch[k] = (perMerch[k] || 0) + x.a;
+      (grpAmts[x.g] = grpAmts[x.g] || []).push(x.a);
+      grpTot[x.g] = (grpTot[x.g] || 0) + x.a;
+      if(isZelleTx(x)) zSeen[zelleWho(x)] = 1;
+    });
+    Object.keys(perMerch).forEach(function(k){ merchMax[k] = Math.max(merchMax[k] || 0, perMerch[k]); });
+  });
+  var med = function(a){ if(!a || !a.length) return 0; var s = a.slice().sort(function(x,y){ return x-y; }); return s[s.length>>1]; };
+  var m = cf[p], out = { p:p, base:base, partial: m.days < m.days_in_month, rec:[], zelle:[], expected:[], unusual:[], spikes:[] };
+  var thisMerch = {};
+  (m.tx_out || []).forEach(function(x){ if(x.a > 0){ var k = merchKey(x); thisMerch[k] = (thisMerch[k] || 0) + x.a; } });
+  (m.tx_out || []).forEach(function(x){
+    if(x.a <= 0 || x.g === 'Refunds & cashback') return;
+    var k = merchKey(x);
+    if(rec[k]) { out.rec.push(x); return; }
+    if(isZelleTx(x)) { out.zelle.push(Object.assign({ who: zelleWho(x), isNew: !zSeen[zelleWho(x)] }, x)); return; }
+    if(OBLIGATION_GROUPS[x.g]) { out.expected.push(x); return; }
+    var known = merchIds(x).some(function(id){ return seen[id]; });
+    var leisure = LEISURE_RE.test(x.n || '');
+    if(known){
+      // A place you use, but this month's total there dwarfs any past month.
+      var mx = merchMax[k] || 0;
+      if(mx && thisMerch[k] > Math.max(mx * 3, mx + 150)){
+        out.unusual.push(Object.assign({ why: 'big', was: mx }, x)); return;
+      }
+      out.expected.push(x); return;
+    }
+    // Never seen before.
+    var cap = Math.max(100, 2 * med(grpAmts[x.g]));
+    if(!leisure && EVERYDAY_GROUPS[x.g] && x.a <= cap) { out.expected.push(x); return; }
+    if(!leisure && x.a < 25) { out.expected.push(x); return; }
+    out.unusual.push(Object.assign({ why: 'new', leisure: leisure }, x));
+  });
+  // Category spikes (not counting recurring/obligations): over 1.6× its usual
+  // month and at least $200 more. A month in progress is compared as-is, so a
+  // spike there is already past a whole usual month.
+  var cats = {};
+  out.expected.concat(out.unusual).forEach(function(x){ if(!OBLIGATION_GROUPS[x.g]) cats[x.g] = (cats[x.g] || 0) + x.a; });
+  Object.keys(cats).forEach(function(g){
+    var avg = (grpTot[g] || 0) / base.length;
+    if(avg > 0 && cats[g] > avg * 1.6 && cats[g] - avg >= 200) out.spikes.push({ g:g, v:cats[g], avg:avg });
+  });
+  out.spikes.sort(function(a,c){ return (c.v - c.avg) - (a.v - a.avg); });
+  out.unusual.sort(function(a,c){ return c.a - a.a; });
+  var sum = function(l){ return l.reduce(function(t,x){ return t + x.a; }, 0); };
+  out.tot = { rec: sum(out.rec), zelle: sum(out.zelle), expected: sum(out.expected), unusual: sum(out.unusual) };
+  return out;
+}
+// Merge an analysis' unusual charges by merchant: one line per place.
+function unusualByMerchant(an){
+  var by = {};
+  an.unusual.forEach(function(x){
+    var k = merchKey(x);
+    var e = by[k] = by[k] || { name: niceName(x.n), a:0, n:0, first: x.d, g: x.g, why: x.why, leisure: x.leisure, was: x.was, p: an.p, list: [] };
+    e.a += x.a; e.n++; e.list.push(x); if(x.d < e.first) e.first = x.d;
+  });
+  return Object.keys(by).map(function(k){ return by[k]; }).sort(function(a,c){ return (c.a * (c.leisure ? 1.5 : 1)) - (a.a * (a.leisure ? 1.5 : 1)); });
+}
+function unusualHeadlines(list){
+  // list: [{an, merch:[...]}] newest month first. Pick the 1–2 most striking.
+  var cands = [];
+  list.forEach(function(o){
+    var mon = monShort(o.an.p);
+    o.merch.forEach(function(u){
+      if(u.a < 50 && !u.leisure) return;   // tiny one-offs stay in the popup, not the headline
+      var when = mon+' '+(+u.first.slice(3,5));
+      var times = u.n > 1 ? ' ('+u.n+' charges)' : '';
+      cands.push({ score: u.a * (u.leisure ? 2 : 1) * (u.why === 'new' ? 1.2 : 1),
+        html: u.why === 'new'
+          ? (u.leisure ? '🎰 ' : '🆕 ')+'<b>'+esc(u.name)+'</b> — '+fmt2(u.a)+times+' on '+when+'. First time in '+o.an.base.length+' months.'
+          : '📈 <b>'+esc(u.name)+'</b> — '+fmt2(u.a)+' in '+mon+', when your biggest month there was '+fmt(u.was)+'.' });
+    });
+    o.an.spikes.forEach(function(s){
+      if(o.merch.some(function(u){ return u.g === s.g && u.a >= (s.v - s.avg) * 0.5; })) return;
+      cands.push({ score: (s.v - s.avg) * 0.8,
+        html: '📊 <b>'+esc(s.g)+'</b> ran '+fmt(s.v)+' in '+mon+(o.an.partial ? ' so far' : '')+' vs your usual '+fmt(s.avg)+' ('+(s.v/s.avg).toFixed(1)+'×).' });
+    });
+  });
+  return cands.sort(function(a,c){ return c.score - a.score; }).slice(0, 2);
+}
+window._unusual = null;
+function renderUnusual(b){
+  var cf = D.cashflow; if(!cf || !b) return '';
+  var cur = b.cur, prev = b.periods.filter(function(p){ return p < cur; }).slice(-1)[0];
+  var a = [];
+  var aCur = analyzeMonth(cf, cur, b.rec), aPrev = prev ? analyzeMonth(cf, prev, b.rec) : null;
+  if(aCur) a.push({ an: aCur, merch: unusualByMerchant(aCur) });
+  if(aPrev) a.push({ an: aPrev, merch: unusualByMerchant(aPrev) });
+  if(!a.length) return '';
+  window._unusual = a;
+  var heads = unusualHeadlines(a);
+  var html = '<div class="panel un-panel"><div class="panel-head"><div class="panel-title">Unusual spending</div>'
+    + '<div class="panel-action">vs previous 5 months</div></div>';
+  if(heads.length){
+    html += '<div class="un-heads">' + heads.map(function(h){ return '<div class="un-head">'+h.html+'</div>'; }).join('') + '</div>';
+  } else {
+    html += '<div class="un-head ok">✅ Nothing out of the ordinary — everything this month and last is recurring, Zelle, or the kind of spending you usually do.</div>';
+  }
+  // One split bar per month: recurring · Zelle · expected · unusual.
+  a.slice().reverse().forEach(function(o, i){
+    var t = o.an.tot, all = t.rec + t.zelle + t.expected + t.unusual || 1;
+    var idx = a.indexOf(o);
+    var seg = function(v, col){ return v > 0 ? '<div style="width:'+(v/all*100)+'%;background:'+col+'"></div>' : ''; };
+    html += '<div class="un-month" onclick="showUnusual('+idx+')">'
+      + '<div class="un-month-top"><b>'+new Date(o.an.p+'-15T00:00:00').toLocaleString('en-US',{month:'long'})+(o.an.partial ? ' <span class="un-so-far">so far</span>' : '')+'</b>'
+      + '<span>'+(t.unusual ? '<span style="color:var(--red);font-weight:800">'+fmt(t.unusual)+' unusual</span> · ' : '')+fmt(all)+' ›</span></div>'
+      + '<div class="un-bar">'+seg(t.rec,'#b7abfb')+seg(t.zelle,'#8fb6f2')+seg(t.expected,'#86d3b5')+seg(t.unusual,'#f2788f')+'</div></div>';
+  });
+  html += '<div class="un-legend"><span><i style="background:#b7abfb"></i>Recurring</span><span><i style="background:#8fb6f2"></i>Zelle</span><span><i style="background:#86d3b5"></i>Expected spending</span><span><i style="background:#f2788f"></i>Unusual</span></div>';
+  html += '<div style="font-size:11px;color:var(--muted);margin-top:8px">Tap a month for the full breakdown.</div></div>';
+  return html;
+}
+function showUnusual(i){
+  var o = window._unusual && window._unusual[i]; if(!o) return;
+  var an = o.an, t = an.tot;
+  var mon = new Date(an.p+'-15T00:00:00').toLocaleString('en-US',{month:'long', year:'numeric'});
+  var baseLbl = monShort(an.base[0])+'–'+monShort(an.base[an.base.length-1]);
+  var h = '<div class="dash-modal-sum">'
+    + '<div><div class="kpi-label">Recurring</div><div class="kpi-val">'+fmt(t.rec)+'</div></div>'
+    + '<div><div class="kpi-label">Zelle</div><div class="kpi-val">'+fmt(t.zelle)+'</div></div>'
+    + '<div><div class="kpi-label">Expected</div><div class="kpi-val">'+fmt(t.expected)+'</div></div>'
+    + '<div><div class="kpi-label">Unusual</div><div class="kpi-val" style="color:'+(t.unusual ? 'var(--red)' : 'var(--green)')+'">'+fmt(t.unusual)+'</div></div></div>';
+  var sec = function(title, total, inner, open){
+    var id = uid();
+    return '<div class="un-sec"><div class="un-sec-head" onclick="var e=document.getElementById(\''+id+'\');e.hidden=!e.hidden">'
+      + '<b>'+title+'</b><span>'+fmt2(total)+' ›</span></div><div id="'+id+'"'+(open ? '' : ' hidden')+'>'+inner+'</div></div>';
+  };
+  var grouped = function(list, keyFn, note){
+    var g = {}; list.forEach(function(x){ var k = keyFn(x); (g[k] = g[k] || []).push(x); });
+    return Object.keys(g).map(function(k){ return { k:k, l:g[k], s:g[k].reduce(function(t,x){ return t + x.a; }, 0) }; })
+      .sort(function(a,c){ return c.s - a.s; })
+      .map(function(e){
+        var id = uid();
+        return '<div class="un-grp" onclick="var x=document.getElementById(\''+id+'\');x.hidden=!x.hidden"><span>'+esc(e.k)+(note ? note(e) : '')+' <span class="un-n">'+e.l.length+'</span></span><span>'+fmt2(e.s)+'</span></div>'
+          + '<div id="'+id+'" hidden>'+e.l.slice().sort(function(a,c){ return c.a - a.a; }).map(flowRow).join('')+'</div>';
+      }).join('');
+  };
+  // Unusual first and open.
+  var um = o.merch;
+  var uInner = um.length ? um.map(function(u){
+    var why = u.why === 'new'
+      ? (u.leisure ? 'Casino / travel / betting — never seen in '+baseLbl : 'New merchant — never seen in '+baseLbl)
+      : 'Usually at most '+fmt(u.was)+' a month here';
+    return '<div class="un-item"><div class="un-item-top"><b>'+esc(u.name)+'</b><span>'+fmt2(u.a)+'</span></div>'
+      + '<div class="un-why">'+why+' · '+esc(u.g)+'</div>'+u.list.map(flowRow).join('')+'</div>';
+  }).join('') : '<div style="color:var(--muted);font-size:13px;padding:6px 0">Nothing unusual 🎉</div>';
+  h += sec('⚠️ Unusual · '+an.unusual.length, t.unusual, uInner, true);
+  if(an.spikes.length){
+    h += '<div class="un-spikes">'+an.spikes.map(function(s){
+      return '<div>📊 <b>'+esc(s.g)+'</b>: '+fmt(s.v)+' vs usual '+fmt(s.avg)+' ('+(s.v/s.avg).toFixed(1)+'×)</div>';
+    }).join('')+'</div>';
+  }
+  h += sec('🔁 Recurring · '+an.rec.length, t.rec, grouped(an.rec, function(x){ return niceName(x.n); }));
+  h += sec('💸 Zelle · '+an.zelle.length, t.zelle, grouped(an.zelle, function(x){ return x.who; },
+    function(e){ return e.l[0].isNew ? ' <span class="pill">new</span>' : ''; }));
+  h += sec('🛒 Expected spending · '+an.expected.length, t.expected, grouped(an.expected, function(x){ return x.g; }));
+  h += '<div style="font-size:11px;color:var(--muted);margin-top:12px;line-height:1.5">Compared with '+baseLbl+'. '
+    + '<b>Recurring</b> = subscriptions, bills and loans that repeat. <b>Expected</b> = loans, utilities, insurance, India transfers and fees, '
+    + 'plus everyday categories at places you already use (or a new place at a normal size). '
+    + '<b>Unusual</b> = anything else: a merchant you’ve never paid before, or one charging over 3× its biggest past month. '
+    + 'Casinos, hotels, flights and betting are always flagged the first time.</div>';
+  openModal('Spending check · '+mon, 'Recurring, Zelle, expected — and what’s unusual', h);
 }
 
 // Popup for the two bars: what was paid (deletable) and what's still expected.
