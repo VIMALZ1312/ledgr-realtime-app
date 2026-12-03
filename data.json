@@ -2,7 +2,7 @@
   "kpis": {
     "income": 500,
     "income_period": "December 2026",
-    "true_outflows": 2286.76,
+    "true_outflows": 2297.42,
     "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
@@ -287,7 +287,7 @@
       "mask": "7397",
       "type": "investment",
       "subtype": "crypto exchange",
-      "balance": 13.46,
+      "balance": 12.26,
       "available": null,
       "is_credit": false,
       "is_loan": false,
@@ -301,7 +301,7 @@
       "mask": "7724",
       "type": "investment",
       "subtype": "brokerage",
-      "balance": 57900.59,
+      "balance": 59401.64,
       "available": 4703.7,
       "is_credit": false,
       "is_loan": false,
@@ -310,10 +310,10 @@
     }
   ],
   "net_worth": {
-    "total_checking": 74285.26999999999,
+    "total_checking": 75786.32,
     "total_credit": 1937.6800000000003,
     "total_loans": 384584.29,
-    "net": -312236.69999999995
+    "net": -310735.64999999997
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -329,8 +329,8 @@
     "Tech/Subs": 17455.900000000005,
     "Refund": -11835.699999999999,
     "Gas/Travel": 8669.449999999999,
-    "Shopping": 27359.79,
-    "Groceries": 6240.839999999999,
+    "Shopping": 27338.460000000003,
+    "Groceries": 6251.499999999999,
     "Restaurants": 5261.74,
     "Tax/Professional": 19427.67,
     "Insurance": 496.64
@@ -605,6 +605,14 @@
       "category": "Tech/Subs",
       "bank": "BofA",
       "pending": true
+    },
+    {
+      "date": "12-03",
+      "desc": "Deccan Halal Mart",
+      "amount": 10.66,
+      "category": "Groceries",
+      "bank": "BofA",
+      "pending": true
     }
   ],
   "detected_recurring": [
@@ -777,6 +785,14 @@
       "last_amount": 69.66
     },
     {
+      "desc": "Deccan Halal Mart",
+      "category": "Groceries",
+      "count": 22,
+      "months": 6,
+      "avg_amount": 27.16,
+      "last_amount": 10.66
+    },
+    {
       "desc": "Netflix",
       "category": "Entertainment",
       "count": 6,
@@ -839,14 +855,6 @@
       "months": 5,
       "avg_amount": 55.45,
       "last_amount": 55.45
-    },
-    {
-      "desc": "Deccan Halal Mart",
-      "category": "Groceries",
-      "count": 21,
-      "months": 5,
-      "avg_amount": 27.94,
-      "last_amount": 16.55
     },
     {
       "desc": "R K Jewels",
@@ -1071,14 +1079,6 @@
       "months": 3,
       "avg_amount": 42.7,
       "last_amount": 47.44
-    },
-    {
-      "desc": "Five Below",
-      "category": "Shopping",
-      "count": 4,
-      "months": 3,
-      "avg_amount": 24.71,
-      "last_amount": 47.98
     },
     {
       "desc": "Apna Bazaar Cash & Carry",
@@ -1393,6 +1393,14 @@
       "last_amount": 31.55
     },
     {
+      "desc": "Five Below",
+      "category": "Shopping",
+      "count": 3,
+      "months": 2,
+      "avg_amount": 25.84,
+      "last_amount": 47.98
+    },
+    {
       "desc": "Vivek Flowers",
       "category": "Shopping",
       "count": 3,
@@ -1572,7 +1580,7 @@
       "income": 17291.08,
       "bofa_income": 17291.08,
       "td_income": 0,
-      "outflows": 5842.59,
+      "outflows": 5821.26,
       "xoom": 0,
       "investments": 0
     },
@@ -1582,7 +1590,7 @@
       "income": 500,
       "bofa_income": 500,
       "td_income": 0,
-      "outflows": 2286.76,
+      "outflows": 2297.42,
       "xoom": 0,
       "investments": 0
     }
@@ -9023,13 +9031,13 @@
         "Healthcare": 211.25999999999996,
         "Insurance": 265.9,
         "Gas/Travel": 657.76,
-        "Shopping": 1334.5200000000002,
+        "Shopping": 1313.1900000000003,
         "Restaurants": 454.1499999999999,
         "Groceries": 824.41,
         "Refund": -75.98,
         "Tax/Professional": 10.66
       },
-      "total": 5842.589999999999,
+      "total": 5821.259999999999,
       "transactions": [
         {
           "id": "YDE1KKBbaLt1rwnmzMa3hLnPR4A1mqCzNJDn8",
@@ -10208,20 +10216,6 @@
           "refund": false
         },
         {
-          "id": "DMZn5Xo5ebTYbY80LndZSpeOL7KbERfXdXPpM",
-          "date": "11-20",
-          "desc": "Five Below",
-          "amount": 21.33,
-          "category": "Shopping",
-          "city": null,
-          "state": null,
-          "bank": "Robinhood",
-          "account_id": "5MB5q7zqbKTgrg69ZA7muD1V9Od3wPU14MOok",
-          "mask": "1345",
-          "pending": false,
-          "refund": false
-        },
-        {
           "id": "VkLyR15ReVukDkBqJgpAfm4eVEZwDnfax5kXV",
           "date": "11-21",
           "desc": "Verizon",
@@ -10272,9 +10266,9 @@
         "Tech/Subs": 1057.01,
         "Healthcare": 291.2,
         "Entertainment": 912.53,
-        "Groceries": 26.02
+        "Groceries": 36.68
       },
-      "total": 2286.76,
+      "total": 2297.42,
       "transactions": [
         {
           "id": "Mm41XXQDq0tj64Z9mPYpHVX0eB9AjZtpZ4vJE",
@@ -10427,6 +10421,20 @@
           "bank": "BofA",
           "account_id": "83zEvxkPmLhAbZm6mkZJHXRAvAaOKNUZZLpVY",
           "mask": "9715",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "yyVve46pr1I08x1E18a8U69MdjBXE9IpE9Dew",
+          "date": "12-03",
+          "desc": "Deccan Halal Mart",
+          "amount": 10.66,
+          "category": "Groceries",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
+          "mask": "2776",
           "pending": false,
           "refund": false
         }
@@ -27996,8 +28004,8 @@
         "other_in": 0
       },
       "spent": {
-        "total": 13849.28,
-        "purchases": 5679.23,
+        "total": 13827.95,
+        "purchases": 5657.9,
         "refunds": 75.98,
         "loans": 4540.74,
         "fees": 88.25,
@@ -28020,7 +28028,7 @@
         "Healthcare": 211.26,
         "Insurance": 265.9,
         "Gas/Travel": 657.76,
-        "Shopping": 1084.52,
+        "Shopping": 1063.19,
         "Kids": 834.2,
         "Restaurants": 454.15,
         "Groceries": 824.41,
@@ -28706,15 +28714,6 @@
           "g": "Gas/Travel",
           "b": "BofA",
           "k": "2776"
-        },
-        {
-          "id": "DMZn5Xo5ebTYbY80LndZSpeOL7KbERfXdXPpM",
-          "d": "11-20",
-          "n": "Five Below",
-          "a": 21.33,
-          "g": "Shopping",
-          "b": "Robinhood",
-          "k": "1345"
         },
         {
           "id": "pyLBkagDBXSKJjoooPOdtwqqyrPy8zhZgv9oZ",
@@ -29591,8 +29590,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-03T11:01:45.833Z",
-  "rebuilt_at": "2026-12-03T11:01:46.415Z",
+  "generated_at": "2026-12-03T23:01:47.733Z",
+  "rebuilt_at": "2026-12-03T23:01:48.362Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -29671,7 +29670,7 @@
           "5677",
           "9715"
         ],
-        "txns": 407,
+        "txns": 408,
         "pages": 2,
         "truncated": false,
         "last_txn": "2026-12-03"
@@ -29713,7 +29712,7 @@
           "7397",
           "7724"
         ],
-        "txns": 94,
+        "txns": 93,
         "pages": 1,
         "truncated": false,
         "last_txn": "2026-11-26"
@@ -29726,8 +29725,8 @@
       "pnc",
       "discover",
       "zillow",
-      "wifebofa",
       "robin",
+      "wifebofa",
       "bofa",
       "wf"
     ],
