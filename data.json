@@ -1,22 +1,22 @@
 {
   "kpis": {
-    "income": 0,
-    "income_period": "",
-    "true_outflows": 1715.08,
+    "income": 500,
+    "income_period": "December 2026",
+    "true_outflows": 2286.76,
     "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
   },
   "accounts": {
     "bofa": {
-      "balance": 15816.550000000001,
+      "balance": 15758.550000000001,
       "is_checking": true,
       "period_label": "Live",
       "payroll": 0,
       "outflows": 0
     },
     "wf": {
-      "balance": 996.95,
+      "balance": 1305.63,
       "is_credit": true,
       "period_label": "Live",
       "wf_checking": 10.71
@@ -91,7 +91,7 @@
       "mask": "7309",
       "type": "depository",
       "subtype": "checking",
-      "balance": 568.46,
+      "balance": 526.46,
       "available": 526.46,
       "is_credit": false,
       "is_loan": false,
@@ -120,7 +120,7 @@
       "type": "depository",
       "subtype": "checking",
       "balance": 10.71,
-      "available": 10.71,
+      "available": 510.71,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -147,8 +147,8 @@
       "mask": "9762",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 996.95,
-      "available": 1650,
+      "balance": 1305.63,
+      "available": 1649,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -163,20 +163,6 @@
       "subtype": "checking",
       "balance": 615.42,
       "available": 615.42,
-      "is_credit": false,
-      "is_loan": false,
-      "is_checking": true,
-      "is_savings": false
-    },
-    {
-      "bank": "TD Bank",
-      "nickname": "td",
-      "name": "TD BEYOND CHECKING",
-      "mask": "9222",
-      "type": "depository",
-      "subtype": "checking",
-      "balance": 0,
-      "available": null,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -231,8 +217,8 @@
       "mask": "9715",
       "type": "depository",
       "subtype": "checking",
-      "balance": 14999.94,
-      "available": 14983.94,
+      "balance": 14983.94,
+      "available": 14720.94,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -324,10 +310,10 @@
     }
   ],
   "net_worth": {
-    "total_checking": 74343.26999999999,
-    "total_credit": 1629,
+    "total_checking": 74285.26999999999,
+    "total_credit": 1937.6800000000003,
     "total_loans": 384584.29,
-    "net": -311870.02
+    "net": -312236.69999999995
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -338,9 +324,9 @@
     "by_month": []
   },
   "spending": {
-    "Entertainment": 4100.51,
-    "Healthcare": 4626.929999999999,
-    "Tech/Subs": 17192.900000000005,
+    "Entertainment": 4117.99,
+    "Healthcare": 4918.129999999999,
+    "Tech/Subs": 17455.900000000005,
     "Refund": -11835.699999999999,
     "Gas/Travel": 8669.449999999999,
     "Shopping": 27359.79,
@@ -513,18 +499,6 @@
       "period_label": "November 2026"
     },
     {
-      "from": "TD  RECEIVED 630700C0F2OY Zelle RAKESH KUMAR GAL",
-      "amount": 88,
-      "period": "2026-11",
-      "period_label": "November 2026"
-    },
-    {
-      "from": "TD  RECEIVED 627600O03JHD Zelle RAKESH KUMAR GAL",
-      "amount": 88,
-      "period": "2026-10",
-      "period_label": "October 2026"
-    },
-    {
       "from": "payment from RAKESH VISTARAKULA for \"Enjoy\"; Conf# txd9tvy96",
       "amount": 2500,
       "period": "2026-01",
@@ -623,6 +597,14 @@
       "category": "Groceries",
       "bank": "BofA",
       "pending": true
+    },
+    {
+      "date": "12-03",
+      "desc": "Best Brains",
+      "amount": 263,
+      "category": "Tech/Subs",
+      "bank": "BofA",
+      "pending": true
     }
   ],
   "detected_recurring": [
@@ -633,6 +615,14 @@
       "months": 12,
       "avg_amount": 31.61,
       "last_amount": 58.97
+    },
+    {
+      "desc": "Regal Cinemas",
+      "category": "Entertainment",
+      "count": 24,
+      "months": 12,
+      "avg_amount": 17.62,
+      "last_amount": 28.24
     },
     {
       "desc": "Garden Farm",
@@ -651,12 +641,12 @@
       "last_amount": 28.95
     },
     {
-      "desc": "Regal Cinemas",
-      "category": "Entertainment",
-      "count": 22,
-      "months": 11,
-      "avg_amount": 18.43,
-      "last_amount": 28.24
+      "desc": "Big Blue Swim School",
+      "category": "Tech/Subs",
+      "count": 12,
+      "months": 10,
+      "avg_amount": 239.05,
+      "last_amount": 266
     },
     {
       "desc": "BP",
@@ -689,14 +679,6 @@
       "months": 10,
       "avg_amount": 2.26,
       "last_amount": 1.99
-    },
-    {
-      "desc": "Big Blue Swim School",
-      "category": "Tech/Subs",
-      "count": 11,
-      "months": 9,
-      "avg_amount": 234.31,
-      "last_amount": 266
     },
     {
       "desc": "Delight Big Bazar",
@@ -883,6 +865,14 @@
       "last_amount": 280
     },
     {
+      "desc": "Best Brains",
+      "category": "Tech/Subs",
+      "count": 4,
+      "months": 4,
+      "avg_amount": 220.18,
+      "last_amount": 263
+    },
+    {
       "desc": "PetSmart",
       "category": "Shopping",
       "count": 9,
@@ -985,14 +975,6 @@
       "months": 3,
       "avg_amount": 217.14,
       "last_amount": 187.04
-    },
-    {
-      "desc": "Best Brains",
-      "category": "Tech/Subs",
-      "count": 3,
-      "months": 3,
-      "avg_amount": 205.9,
-      "last_amount": 263
     },
     {
       "desc": "The Home Depot",
@@ -1597,10 +1579,10 @@
     {
       "period": "2026-12",
       "period_label": "December 2026",
-      "income": 0,
-      "bofa_income": 0,
+      "income": 500,
+      "bofa_income": 500,
       "td_income": 0,
-      "outflows": 1715.08,
+      "outflows": 2286.76,
       "xoom": 0,
       "investments": 0
     }
@@ -10287,11 +10269,12 @@
       "label": "December 2026",
       "period": "2026-12",
       "categories": {
-        "Tech/Subs": 794.01,
-        "Entertainment": 895.05,
+        "Tech/Subs": 1057.01,
+        "Healthcare": 291.2,
+        "Entertainment": 912.53,
         "Groceries": 26.02
       },
-      "total": 1715.08,
+      "total": 2286.76,
       "transactions": [
         {
           "id": "Mm41XXQDq0tj64Z9mPYpHVX0eB9AjZtpZ4vJE",
@@ -10350,6 +10333,48 @@
           "refund": false
         },
         {
+          "id": "DdowzmjkwDf6AJEEE0jEiexdQvDp9RsXqOwAa",
+          "date": "12-01",
+          "desc": "Big Blue Swim School",
+          "amount": 291.2,
+          "category": "Healthcare",
+          "city": null,
+          "state": null,
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "10EapgV4axH3B6wwwz4wiepQ56PvxXsYq6nak",
+          "date": "12-01",
+          "desc": "Regal Cinemas",
+          "amount": 2.12,
+          "category": "Entertainment",
+          "city": null,
+          "state": "TN",
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "PkoAzX7jAqCV9Mjjjw1jSL8OyzBZwAtO7bopy",
+          "date": "12-01",
+          "desc": "Regal Cinemas",
+          "amount": 15.36,
+          "category": "Entertainment",
+          "city": null,
+          "state": "TN",
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
           "id": "K7KyXPmNBgCRMgyXyMzyF7QZNenZ75Tmoj67d",
           "date": "12-01",
           "desc": "Kumon",
@@ -10388,6 +10413,20 @@
           "bank": "BofA",
           "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
           "mask": "2776",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "83zEvxkPmLhAbZm6mbLbiPAMane094IxoQnE6",
+          "date": "12-03",
+          "desc": "Best Brains",
+          "amount": 263,
+          "category": "Tech/Subs",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "83zEvxkPmLhAbZm6mkZJHXRAvAaOKNUZZLpVY",
+          "mask": "9715",
           "pending": false,
           "refund": false
         }
@@ -16587,6 +16626,26 @@
       "state": "CA",
       "period": "2026-11",
       "period_label": "November 2026"
+    },
+    {
+      "date": "12-01",
+      "desc": "Regal Cinemas",
+      "amount": 2.12,
+      "category": "Entertainment",
+      "city": null,
+      "state": "TN",
+      "period": "2026-12",
+      "period_label": "December 2026"
+    },
+    {
+      "date": "12-01",
+      "desc": "Regal Cinemas",
+      "amount": 15.36,
+      "category": "Entertainment",
+      "city": null,
+      "state": "TN",
+      "period": "2026-12",
+      "period_label": "December 2026"
     },
     {
       "date": "02-11",
@@ -26907,18 +26966,18 @@
     },
     "2026-10": {
       "income": {
-        "total": 17713.37,
+        "total": 17625.37,
         "salary": 16769.66,
-        "zelle_in": 943.71,
+        "zelle_in": 855.71,
         "interest": 0,
         "other_in": 0
       },
       "spent": {
-        "total": 20943.25,
+        "total": 20918.25,
         "purchases": 7351.6,
         "refunds": 35.29,
         "loans": 4431.79,
-        "fees": 162.18,
+        "fees": 137.18,
         "zelle_out": 2022,
         "other_out": 0,
         "india": 7010.97
@@ -26927,8 +26986,8 @@
         "invested": 0
       },
       "internal": {
-        "count": 32,
-        "total": 30106.66
+        "count": 31,
+        "total": 29980.66
       },
       "by_category": {
         "Bills & utilities": 869.84,
@@ -26968,12 +27027,6 @@
           "date": "2026-10-10",
           "desc": "MONTHLY SERVICE CHARGE VR",
           "amount": 7,
-          "label": "maintenance"
-        },
-        {
-          "date": "2026-10-05",
-          "desc": "MAINTENANCE FEE",
-          "amount": 25,
           "label": "maintenance"
         },
         {
@@ -27018,15 +27071,6 @@
       ],
       "bounced": [],
       "tx_in": [
-        {
-          "id": "Z0yJzzkmBzT39JVOBKYYFQ44O5Bo60t8Jbxd6",
-          "d": "10-05",
-          "n": "TD ZELLE RECEIVED 627600O03JHD Zelle RAKESH KUMAR ",
-          "a": 88,
-          "g": "Zelle from people",
-          "b": "TD Bank",
-          "k": "9222"
-        },
         {
           "id": "915b44LnrotenXB6V5ybUpV7D4p6mNU4dLNJB",
           "d": "10-09",
@@ -27307,15 +27351,6 @@
           "g": "Shopping",
           "b": "Wells Fargo",
           "k": "9762"
-        },
-        {
-          "id": "8wJdppr5bpFNqkreo6KKHpYYBM6kbwIYQx9nL",
-          "d": "10-05",
-          "n": "MAINTENANCE FEE",
-          "a": 25,
-          "g": "Bank & card fees",
-          "b": "TD Bank",
-          "k": "9222"
         },
         {
           "id": "K7KyXPmNBgCRMgyXyMdztO0rX5VRAXsydwJar",
@@ -27954,18 +27989,18 @@
     },
     "2026-11": {
       "income": {
-        "total": 17449.08,
+        "total": 17361.08,
         "salary": 17291.08,
-        "zelle_in": 158,
+        "zelle_in": 70,
         "interest": 0,
         "other_in": 0
       },
       "spent": {
-        "total": 13874.28,
+        "total": 13849.28,
         "purchases": 5679.23,
         "refunds": 75.98,
         "loans": 4540.74,
-        "fees": 113.25,
+        "fees": 88.25,
         "zelle_out": 280,
         "other_out": 537.6,
         "india": 2799.44
@@ -27974,8 +28009,8 @@
         "invested": 100
       },
       "internal": {
-        "count": 36,
-        "total": 19600.75
+        "count": 35,
+        "total": 19537.75
       },
       "by_category": {
         "Bills & utilities": 1027.4,
@@ -28022,12 +28057,6 @@
           "label": "maintenance"
         },
         {
-          "date": "2026-11-05",
-          "desc": "MAINTENANCE FEE",
-          "amount": 25,
-          "label": "maintenance"
-        },
-        {
           "date": "2026-11-19",
           "desc": "Interest Charge",
           "amount": 7.83,
@@ -28064,15 +28093,6 @@
       ],
       "bounced": [],
       "tx_in": [
-        {
-          "id": "YvMjzzKqPzhPA1JgxyddsrveR47M0AH37NPAN",
-          "d": "11-03",
-          "n": "TD ZELLE RECEIVED 630700C0F2OY Zelle RAKESH KUMAR ",
-          "a": 88,
-          "g": "Zelle from people",
-          "b": "TD Bank",
-          "k": "9222"
-        },
         {
           "id": "r9Mgnn0ZYDi69ke8XmjNuOZZZxZ0MzhwZQ5zj",
           "d": "11-06",
@@ -28290,15 +28310,6 @@
           "g": "Restaurants",
           "b": "Wells Fargo",
           "k": "9762"
-        },
-        {
-          "id": "eJyxwwZ7Vwsa10Vje8ggfeL8zamM7dT19Mry1",
-          "d": "11-05",
-          "n": "MAINTENANCE FEE",
-          "a": 25,
-          "g": "Bank & card fees",
-          "b": "TD Bank",
-          "k": "9222"
         },
         {
           "id": "6qQOkeyD5wuyoX5N5oJxIQ9NpzbOmOTygmaaO",
@@ -29125,12 +29136,12 @@
         "other_in": 40.71
       },
       "spent": {
-        "total": 2689.06,
-        "purchases": 1689.06,
+        "total": 3013.74,
+        "purchases": 1997.74,
         "refunds": 0,
         "loans": 0,
         "fees": 0,
-        "zelle_out": 0,
+        "zelle_out": 16,
         "other_out": 0,
         "india": 1000
       },
@@ -29138,14 +29149,15 @@
         "invested": 0
       },
       "internal": {
-        "count": 0,
-        "total": 0
+        "count": 1,
+        "total": 42
       },
       "by_category": {
         "Bills & utilities": 514.01,
-        "Kids": 280,
+        "Kids": 571.2,
+        "Entertainment": 912.53,
         "Sent to India": 1000,
-        "Entertainment": 895.05
+        "Zelle to people": 16
       },
       "ai": {},
       "fees": [],
@@ -29210,6 +29222,33 @@
           "k": "7309"
         },
         {
+          "id": "DdowzmjkwDf6AJEEE0jEiexdQvDp9RsXqOwAa",
+          "d": "12-01",
+          "n": "Big Blue Swim School",
+          "a": 291.2,
+          "g": "Kids",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
+          "id": "10EapgV4axH3B6wwwz4wiepQ56PvxXsYq6nak",
+          "d": "12-01",
+          "n": "Regal Cinemas",
+          "a": 2.12,
+          "g": "Entertainment",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
+          "id": "PkoAzX7jAqCV9Mjjjw1jSL8OyzBZwAtO7bopy",
+          "d": "12-01",
+          "n": "Regal Cinemas",
+          "a": 15.36,
+          "g": "Entertainment",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
           "id": "K7KyXPmNBgCRMgyXyMzyF7QZNenZ75Tmoj67d",
           "d": "12-01",
           "n": "Kumon",
@@ -29235,10 +29274,19 @@
           "g": "Entertainment",
           "b": "BofA",
           "k": "9715"
+        },
+        {
+          "id": "ZYroVXRaZgTP54oKo5Q5tXx5g8YkZefbeJdgA",
+          "d": "12-02",
+          "n": "Zelle payment to Pratimaparlorzelle Conf# wjacn3or",
+          "a": 16,
+          "g": "Zelle to people",
+          "b": "BofA",
+          "k": "9715"
         }
       ],
       "tx_moved": [],
-      "days": 2,
+      "days": 3,
       "days_in_month": 31
     }
   },
@@ -29296,9 +29344,9 @@
       "due_date": "2026-12-04",
       "due_basis": "late fee on 2026-03-05 (posted the day after the due date)",
       "due_estimated": true,
-      "statement_date": "2026-11-03",
+      "statement_date": "2026-12-03",
       "statement_date_estimated": true,
-      "paid_since_statement": 1002.14,
+      "paid_since_statement": 0,
       "remaining_due": 150.65
     },
     {
@@ -29466,7 +29514,7 @@
       "nickname": "wf",
       "name": "WELLS FARGO ACTIVE CASH VISA CARD ...9762",
       "mask": "9762",
-      "balance": 996.95,
+      "balance": 1305.63,
       "limit": 3000,
       "payments": [
         {
@@ -29517,7 +29565,7 @@
       "statement_date": "2026-12-02",
       "statement_date_estimated": true,
       "paid_since_statement": 0,
-      "remaining_due": 996.95
+      "remaining_due": 1305.63
     },
     {
       "bank": "Discover",
@@ -29543,8 +29591,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-02T23:01:45.228Z",
-  "rebuilt_at": "2026-12-02T23:01:45.803Z",
+  "generated_at": "2026-12-03T11:01:45.833Z",
+  "rebuilt_at": "2026-12-03T11:01:46.415Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -29587,10 +29635,10 @@
           "8036",
           "9762"
         ],
-        "txns": 658,
+        "txns": 662,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-11-29"
+        "last_txn": "2026-12-03"
       },
       {
         "nickname": "pnc",
@@ -29607,16 +29655,10 @@
       },
       {
         "nickname": "td",
-        "ok": true,
-        "accounts": 1,
-        "source": "PLAID_TOKEN_TD",
-        "masks": [
-          "9222"
-        ],
-        "txns": 6,
-        "pages": 1,
-        "truncated": false,
-        "last_txn": "2026-11-23"
+        "ok": false,
+        "accounts": 0,
+        "error": "NO_ACCOUNTS",
+        "source": "PLAID_TOKEN_TD"
       },
       {
         "nickname": "wifebofa",
@@ -29629,10 +29671,10 @@
           "5677",
           "9715"
         ],
-        "txns": 406,
+        "txns": 407,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-12-02"
+        "last_txn": "2026-12-03"
       },
       {
         "nickname": "zillow",
@@ -29677,20 +29719,23 @@
         "last_txn": "2026-11-26"
       }
     ],
-    "failed": [],
+    "failed": [
+      "td (NO_ACCOUNTS)"
+    ],
     "forced_refresh": [
       "pnc",
       "discover",
       "zillow",
-      "robin",
-      "td",
-      "bofa",
       "wifebofa",
+      "robin",
+      "bofa",
       "wf"
     ],
-    "refresh_errors": {},
+    "refresh_errors": {
+      "td": "NO_ACCOUNTS"
+    },
     "cached_balances": [],
-    "txns_fetched": 1488,
+    "txns_fetched": 1487,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
