@@ -129,7 +129,7 @@
     {
       "bank": "Wells Fargo",
       "nickname": "wf",
-      "name": "WELLS FARGO REFLECT VISA�� CARD ...8036",
+      "name": "WELLS FARGO REFLECT VISA CARD ...8036",
       "mask": "8036",
       "type": "credit",
       "subtype": "credit card",
@@ -143,7 +143,7 @@
     {
       "bank": "Wells Fargo",
       "nickname": "wf",
-      "name": "WELLS FARGO ACTIVE CASH VISA�� CARD ...9762",
+      "name": "WELLS FARGO ACTIVE CASH VISA CARD ...9762",
       "mask": "9762",
       "type": "credit",
       "subtype": "credit card",
@@ -287,7 +287,7 @@
       "mask": "7397",
       "type": "investment",
       "subtype": "crypto exchange",
-      "balance": 12.26,
+      "balance": 11.1,
       "available": null,
       "is_credit": false,
       "is_loan": false,
@@ -301,7 +301,7 @@
       "mask": "7724",
       "type": "investment",
       "subtype": "brokerage",
-      "balance": 59401.64,
+      "balance": 57322.7,
       "available": 4703.7,
       "is_credit": false,
       "is_loan": false,
@@ -310,10 +310,10 @@
     }
   ],
   "net_worth": {
-    "total_checking": 75523.32,
+    "total_checking": 73444.38,
     "total_credit": 1874.8200000000002,
     "total_loans": 384584.29,
-    "net": -310935.79
+    "net": -313014.73
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -29618,8 +29618,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-04T11:01:44.466Z",
-  "rebuilt_at": "2026-12-04T11:01:45.058Z",
+  "generated_at": "2026-12-04T23:01:46.218Z",
+  "rebuilt_at": "2026-12-04T23:01:46.849Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -29753,9 +29753,9 @@
       "pnc",
       "discover",
       "zillow",
-      "robin",
       "wifebofa",
       "bofa",
+      "robin",
       "wf"
     ],
     "refresh_errors": {
