@@ -1,22 +1,22 @@
 {
   "kpis": {
-    "income": 500,
+    "income": 8326.38,
     "income_period": "December 2026",
-    "true_outflows": 2297.42,
+    "true_outflows": 2343.37,
     "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
   },
   "accounts": {
     "bofa": {
-      "balance": 15758.550000000001,
+      "balance": 15495.550000000001,
       "is_checking": true,
       "period_label": "Live",
       "payroll": 0,
       "outflows": 0
     },
     "wf": {
-      "balance": 1305.63,
+      "balance": 1216.75,
       "is_credit": true,
       "period_label": "Live",
       "wf_checking": 10.71
@@ -92,7 +92,7 @@
       "type": "depository",
       "subtype": "checking",
       "balance": 526.46,
-      "available": 526.46,
+      "available": 4877.27,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -147,8 +147,8 @@
       "mask": "9762",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 1305.63,
-      "available": 1649,
+      "balance": 1216.75,
+      "available": 1783,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -189,8 +189,8 @@
       "mask": "2776",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 150.65,
-      "available": 2049.35,
+      "balance": 176.67,
+      "available": 2023.33,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -217,8 +217,8 @@
       "mask": "9715",
       "type": "depository",
       "subtype": "checking",
-      "balance": 14983.94,
-      "available": 14720.94,
+      "balance": 14720.94,
+      "available": 18196.51,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -310,10 +310,10 @@
     }
   ],
   "net_worth": {
-    "total_checking": 75786.32,
-    "total_credit": 1937.6800000000003,
+    "total_checking": 75523.32,
+    "total_credit": 1874.8200000000002,
     "total_loans": 384584.29,
-    "net": -310735.64999999997
+    "net": -310935.79
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -331,7 +331,7 @@
     "Gas/Travel": 8669.449999999999,
     "Shopping": 27338.460000000003,
     "Groceries": 6251.499999999999,
-    "Restaurants": 5261.74,
+    "Restaurants": 5307.69,
     "Tax/Professional": 19427.67,
     "Insurance": 496.64
   },
@@ -591,22 +591,6 @@
   ],
   "pending_transactions": [
     {
-      "date": "12-02",
-      "desc": "ShopRite",
-      "amount": 26.02,
-      "category": "Groceries",
-      "bank": "BofA",
-      "pending": true
-    },
-    {
-      "date": "12-03",
-      "desc": "Best Brains",
-      "amount": 263,
-      "category": "Tech/Subs",
-      "bank": "BofA",
-      "pending": true
-    },
-    {
       "date": "12-03",
       "desc": "Deccan Halal Mart",
       "amount": 10.66,
@@ -777,6 +761,14 @@
       "last_amount": 125
     },
     {
+      "desc": "House of Biryani's and Kebabs",
+      "category": "Restaurants",
+      "count": 7,
+      "months": 6,
+      "avg_amount": 91.89,
+      "last_amount": 73.07
+    },
+    {
       "desc": "Optimum",
       "category": "Tech/Subs",
       "count": 7,
@@ -831,14 +823,6 @@
       "months": 5,
       "avg_amount": 143.89,
       "last_amount": 142.31
-    },
-    {
-      "desc": "House of Biryani's and Kebabs",
-      "category": "Restaurants",
-      "count": 6,
-      "months": 5,
-      "avg_amount": 99.55,
-      "last_amount": 73.07
     },
     {
       "desc": "Patidar Supermarket Nort",
@@ -1587,10 +1571,10 @@
     {
       "period": "2026-12",
       "period_label": "December 2026",
-      "income": 500,
-      "bofa_income": 500,
+      "income": 8326.380000000001,
+      "bofa_income": 8326.380000000001,
       "td_income": 0,
-      "outflows": 2297.42,
+      "outflows": 2343.37,
       "xoom": 0,
       "investments": 0
     }
@@ -10266,9 +10250,10 @@
         "Tech/Subs": 1057.01,
         "Healthcare": 291.2,
         "Entertainment": 912.53,
+        "Restaurants": 45.95,
         "Groceries": 36.68
       },
-      "total": 2297.42,
+      "total": 2343.37,
       "transactions": [
         {
           "id": "Mm41XXQDq0tj64Z9mPYpHVX0eB9AjZtpZ4vJE",
@@ -10369,6 +10354,20 @@
           "refund": false
         },
         {
+          "id": "gwMnLy4znKsadAbbb5nJFrvqNNQ64rf6prjdD",
+          "date": "12-03",
+          "desc": "House of Biryani's and Kebabs",
+          "amount": 45.95,
+          "category": "Restaurants",
+          "city": "Dayton",
+          "state": "NJ",
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
           "id": "K7KyXPmNBgCRMgyXyMzyF7QZNenZ75Tmoj67d",
           "date": "12-01",
           "desc": "Kumon",
@@ -10397,8 +10396,22 @@
           "refund": false
         },
         {
-          "id": "kYodeybpLkTmvd070vPQfebdJNjnPKcb36dJr",
-          "date": "12-02",
+          "id": "yyVve46pr1I08x1E18a8U69MdjBXE9IpE9Dew",
+          "date": "12-03",
+          "desc": "Deccan Halal Mart",
+          "amount": 10.66,
+          "category": "Groceries",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
+          "mask": "2776",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "rLBqer4pyaswRPrxrROoHJy671yXw3CrbnZVP",
+          "date": "12-03",
           "desc": "ShopRite",
           "amount": 26.02,
           "category": "Groceries",
@@ -10411,7 +10424,7 @@
           "refund": false
         },
         {
-          "id": "83zEvxkPmLhAbZm6mbLbiPAMane094IxoQnE6",
+          "id": "E8QDgdbR6ji9JZDpDJbqF64xM94eOQUdEN6Qp",
           "date": "12-03",
           "desc": "Best Brains",
           "amount": 263,
@@ -10421,20 +10434,6 @@
           "bank": "BofA",
           "account_id": "83zEvxkPmLhAbZm6mkZJHXRAvAaOKNUZZLpVY",
           "mask": "9715",
-          "pending": false,
-          "refund": false
-        },
-        {
-          "id": "yyVve46pr1I08x1E18a8U69MdjBXE9IpE9Dew",
-          "date": "12-03",
-          "desc": "Deccan Halal Mart",
-          "amount": 10.66,
-          "category": "Groceries",
-          "city": null,
-          "state": null,
-          "bank": "BofA",
-          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
-          "mask": "2776",
           "pending": false,
           "refund": false
         }
@@ -29135,8 +29134,8 @@
         "other_in": 40.71
       },
       "spent": {
-        "total": 3013.74,
-        "purchases": 1997.74,
+        "total": 3348.71,
+        "purchases": 2332.71,
         "refunds": 0,
         "loans": 0,
         "fees": 0,
@@ -29148,15 +29147,17 @@
         "invested": 0
       },
       "internal": {
-        "count": 1,
-        "total": 42
+        "count": 2,
+        "total": 176.83
       },
       "by_category": {
         "Bills & utilities": 514.01,
-        "Kids": 571.2,
+        "Kids": 834.2,
         "Entertainment": 912.53,
+        "Restaurants": 45.95,
         "Sent to India": 1000,
-        "Zelle to people": 16
+        "Zelle to people": 16,
+        "Groceries": 26.02
       },
       "ai": {},
       "fees": [],
@@ -29282,10 +29283,37 @@
           "g": "Zelle to people",
           "b": "BofA",
           "k": "9715"
+        },
+        {
+          "id": "gwMnLy4znKsadAbbb5nJFrvqNNQ64rf6prjdD",
+          "d": "12-03",
+          "n": "House of Biryani's and Kebabs",
+          "a": 45.95,
+          "g": "Restaurants",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
+          "id": "rLBqer4pyaswRPrxrROoHJy671yXw3CrbnZVP",
+          "d": "12-03",
+          "n": "ShopRite",
+          "a": 26.02,
+          "g": "Groceries",
+          "b": "BofA",
+          "k": "2776"
+        },
+        {
+          "id": "E8QDgdbR6ji9JZDpDJbqF64xM94eOQUdEN6Qp",
+          "d": "12-03",
+          "n": "Best Brains",
+          "a": 263,
+          "g": "Kids",
+          "b": "BofA",
+          "k": "9715"
         }
       ],
       "tx_moved": [],
-      "days": 3,
+      "days": 4,
       "days_in_month": 31
     }
   },
@@ -29295,7 +29323,7 @@
       "nickname": "wifebofa",
       "name": "Customized Cash Rewards Visa Signature",
       "mask": "2776",
-      "balance": 150.65,
+      "balance": 176.67,
       "limit": 2200,
       "payments": [
         {
@@ -29346,7 +29374,7 @@
       "statement_date": "2026-12-03",
       "statement_date_estimated": true,
       "paid_since_statement": 0,
-      "remaining_due": 150.65
+      "remaining_due": 176.67
     },
     {
       "bank": "Robinhood",
@@ -29513,7 +29541,7 @@
       "nickname": "wf",
       "name": "WELLS FARGO ACTIVE CASH VISA CARD ...9762",
       "mask": "9762",
-      "balance": 1305.63,
+      "balance": 1216.75,
       "limit": 3000,
       "payments": [
         {
@@ -29564,7 +29592,7 @@
       "statement_date": "2026-12-02",
       "statement_date_estimated": true,
       "paid_since_statement": 0,
-      "remaining_due": 1305.63
+      "remaining_due": 1216.75
     },
     {
       "bank": "Discover",
@@ -29590,8 +29618,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-03T23:01:47.733Z",
-  "rebuilt_at": "2026-12-03T23:01:48.362Z",
+  "generated_at": "2026-12-04T11:01:44.466Z",
+  "rebuilt_at": "2026-12-04T11:01:45.058Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -29619,10 +29647,10 @@
           "7309",
           "8206"
         ],
-        "txns": 262,
+        "txns": 263,
         "pages": 1,
         "truncated": false,
-        "last_txn": "2026-12-02"
+        "last_txn": "2026-12-04"
       },
       {
         "nickname": "wf",
@@ -29634,10 +29662,10 @@
           "8036",
           "9762"
         ],
-        "txns": 662,
+        "txns": 664,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-12-03"
+        "last_txn": "2026-12-04"
       },
       {
         "nickname": "pnc",
@@ -29670,10 +29698,10 @@
           "5677",
           "9715"
         ],
-        "txns": 408,
+        "txns": 409,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-12-03"
+        "last_txn": "2026-12-04"
       },
       {
         "nickname": "zillow",
@@ -29734,7 +29762,7 @@
       "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1487,
+    "txns_fetched": 1491,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
