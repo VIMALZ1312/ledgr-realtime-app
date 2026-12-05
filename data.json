@@ -148,7 +148,7 @@
       "type": "credit",
       "subtype": "credit card",
       "balance": 1216.75,
-      "available": 1761,
+      "available": 1713,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -326,7 +326,7 @@
   "spending": {
     "Entertainment": 4117.99,
     "Healthcare": 4918.129999999999,
-    "Tech/Subs": 17455.900000000005,
+    "Tech/Subs": 17199.510000000006,
     "Refund": -11835.699999999999,
     "Gas/Travel": 8669.449999999999,
     "Shopping": 27338.460000000003,
@@ -722,10 +722,10 @@
     {
       "desc": "Verizon",
       "category": "Tech/Subs",
-      "count": 7,
+      "count": 6,
       "months": 6,
-      "avg_amount": 374.12,
-      "last_amount": 256.39
+      "avg_amount": 393.74,
+      "last_amount": 392.15
     },
     {
       "desc": "Kumon North America Inc",
@@ -1555,7 +1555,7 @@
       "income": 17291.08,
       "bofa_income": 17291.08,
       "td_income": 0,
-      "outflows": 5821.26,
+      "outflows": 5564.87,
       "xoom": 0,
       "investments": 0
     },
@@ -9001,7 +9001,7 @@
       "label": "November 2026",
       "period": "2026-11",
       "categories": {
-        "Tech/Subs": 1978.0500000000002,
+        "Tech/Subs": 1721.66,
         "Entertainment": 181.86,
         "Healthcare": 211.25999999999996,
         "Insurance": 265.9,
@@ -9012,7 +9012,7 @@
         "Refund": -75.98,
         "Tax/Professional": 10.66
       },
-      "total": 5821.259999999999,
+      "total": 5564.869999999999,
       "transactions": [
         {
           "id": "YDE1KKBbaLt1rwnmzMa3hLnPR4A1mqCzNJDn8",
@@ -10182,20 +10182,6 @@
           "desc": "Wingstop",
           "amount": 5.32,
           "category": "Restaurants",
-          "city": null,
-          "state": null,
-          "bank": "Robinhood",
-          "account_id": "5MB5q7zqbKTgrg69ZA7muD1V9Od3wPU14MOok",
-          "mask": "1345",
-          "pending": false,
-          "refund": false
-        },
-        {
-          "id": "VkLyR15ReVukDkBqJgpAfm4eVEZwDnfax5kXV",
-          "date": "11-21",
-          "desc": "Verizon",
-          "amount": 256.39,
-          "category": "Tech/Subs",
           "city": null,
           "state": null,
           "bank": "Robinhood",
@@ -27994,8 +27980,8 @@
         "other_in": 0
       },
       "spent": {
-        "total": 13827.95,
-        "purchases": 5657.9,
+        "total": 13571.56,
+        "purchases": 5401.51,
         "refunds": 75.98,
         "loans": 4540.74,
         "fees": 88.25,
@@ -28011,7 +27997,7 @@
         "total": 19537.75
       },
       "by_category": {
-        "Bills & utilities": 1027.4,
+        "Bills & utilities": 771.01,
         "Sent to India": 2799.44,
         "Entertainment": 181.86,
         "Tech/Subs": 16.45,
@@ -28731,15 +28717,6 @@
           "g": "Healthcare",
           "b": "Wells Fargo",
           "k": "9762"
-        },
-        {
-          "id": "VkLyR15ReVukDkBqJgpAfm4eVEZwDnfax5kXV",
-          "d": "11-21",
-          "n": "Verizon",
-          "a": 256.39,
-          "g": "Bills & utilities",
-          "b": "Robinhood",
-          "k": "1345"
         },
         {
           "id": "O1R5ZaoZeVCgagwdvyRLFQxeE3LdazINR54VR",
@@ -29645,8 +29622,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-05T11:01:43.269Z",
-  "rebuilt_at": "2026-12-05T11:01:43.894Z",
+  "generated_at": "2026-12-05T23:01:41.953Z",
+  "rebuilt_at": "2026-12-05T23:01:42.567Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -29767,7 +29744,7 @@
           "7397",
           "7724"
         ],
-        "txns": 93,
+        "txns": 92,
         "pages": 1,
         "truncated": false,
         "last_txn": "2026-11-26"
@@ -29781,15 +29758,15 @@
       "discover",
       "zillow",
       "robin",
+      "wf",
       "bofa",
-      "wifebofa",
-      "wf"
+      "wifebofa"
     ],
     "refresh_errors": {
       "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1491,
+    "txns_fetched": 1490,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
