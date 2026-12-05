@@ -9,7 +9,7 @@
   },
   "accounts": {
     "bofa": {
-      "balance": 15495.550000000001,
+      "balance": 23321.93,
       "is_checking": true,
       "period_label": "Live",
       "payroll": 0,
@@ -19,7 +19,7 @@
       "balance": 1216.75,
       "is_credit": true,
       "period_label": "Live",
-      "wf_checking": 10.71
+      "wf_checking": 510.71
     },
     "td": {
       "balance": 0,
@@ -91,7 +91,7 @@
       "mask": "7309",
       "type": "depository",
       "subtype": "checking",
-      "balance": 526.46,
+      "balance": 4877.27,
       "available": 4877.27,
       "is_credit": false,
       "is_loan": false,
@@ -119,7 +119,7 @@
       "mask": "3068",
       "type": "depository",
       "subtype": "checking",
-      "balance": 10.71,
+      "balance": 510.71,
       "available": 510.71,
       "is_credit": false,
       "is_loan": false,
@@ -148,7 +148,7 @@
       "type": "credit",
       "subtype": "credit card",
       "balance": 1216.75,
-      "available": 1783,
+      "available": 1761,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -189,8 +189,8 @@
       "mask": "2776",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 176.67,
-      "available": 2023.33,
+      "balance": 187.33,
+      "available": 2012.67,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -217,7 +217,7 @@
       "mask": "9715",
       "type": "depository",
       "subtype": "checking",
-      "balance": 14720.94,
+      "balance": 18196.51,
       "available": 18196.51,
       "is_credit": false,
       "is_loan": false,
@@ -310,10 +310,10 @@
     }
   ],
   "net_worth": {
-    "total_checking": 73444.38,
-    "total_credit": 1874.8200000000002,
+    "total_checking": 81770.76,
+    "total_credit": 1885.48,
     "total_loans": 384584.29,
-    "net": -313014.73
+    "net": -304699.01
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -589,16 +589,7 @@
       "period_label": "October 2026"
     }
   ],
-  "pending_transactions": [
-    {
-      "date": "12-03",
-      "desc": "Deccan Halal Mart",
-      "amount": 10.66,
-      "category": "Groceries",
-      "bank": "BofA",
-      "pending": true
-    }
-  ],
+  "pending_transactions": [],
   "detected_recurring": [
     {
       "desc": "ShopRite",
@@ -10396,20 +10387,6 @@
           "refund": false
         },
         {
-          "id": "yyVve46pr1I08x1E18a8U69MdjBXE9IpE9Dew",
-          "date": "12-03",
-          "desc": "Deccan Halal Mart",
-          "amount": 10.66,
-          "category": "Groceries",
-          "city": null,
-          "state": null,
-          "bank": "BofA",
-          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
-          "mask": "2776",
-          "pending": false,
-          "refund": false
-        },
-        {
           "id": "rLBqer4pyaswRPrxrROoHJy671yXw3CrbnZVP",
           "date": "12-03",
           "desc": "ShopRite",
@@ -10434,6 +10411,20 @@
           "bank": "BofA",
           "account_id": "83zEvxkPmLhAbZm6mkZJHXRAvAaOKNUZZLpVY",
           "mask": "9715",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "x3ZAerwXjDhJPn1N1PoJCPL6QpwrQQFmZER00",
+          "date": "12-04",
+          "desc": "Deccan Halal Mart",
+          "amount": 10.66,
+          "category": "Groceries",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
+          "mask": "2776",
           "pending": false,
           "refund": false
         }
@@ -29127,15 +29118,15 @@
     },
     "2026-12": {
       "income": {
-        "total": 40.71,
-        "salary": 0,
+        "total": 8367.09,
+        "salary": 8326.38,
         "zelle_in": 0,
         "interest": 0,
         "other_in": 40.71
       },
       "spent": {
-        "total": 3348.71,
-        "purchases": 2332.71,
+        "total": 3359.37,
+        "purchases": 2343.37,
         "refunds": 0,
         "loans": 0,
         "fees": 0,
@@ -29157,7 +29148,7 @@
         "Restaurants": 45.95,
         "Sent to India": 1000,
         "Zelle to people": 16,
-        "Groceries": 26.02
+        "Groceries": 36.68
       },
       "ai": {},
       "fees": [],
@@ -29182,6 +29173,33 @@
           "g": "Other money in",
           "b": "PNC",
           "k": "5961"
+        },
+        {
+          "id": "4dabAA5zkOCQ0VdKkajksyAYJVqmd4SnpQLx3",
+          "d": "12-04",
+          "n": "VERIZON V3 DES:DIR DEP ID:NJ2551601 INDN:LOGANATHA",
+          "a": 4350.81,
+          "g": "Salary",
+          "b": "BofA",
+          "k": "7309"
+        },
+        {
+          "id": "3rVJpdMRJzIDyEaaadeQT6zAyJvqMVFAQ7DXp",
+          "d": "12-04",
+          "n": "VERIZON V3 DIR DEP 112826 NJ2551601 LOGANATHAN,VIM",
+          "a": 500,
+          "g": "Salary",
+          "b": "Wells Fargo",
+          "k": "3068"
+        },
+        {
+          "id": "JgZ3V1JRqMUzAY3d3A4zFKZOVNXoVVc0j19Zv",
+          "d": "12-04",
+          "n": "WIPRO LTD DES:PAYROLL ID:XXXXX5864078ZSL INDN:VIST",
+          "a": 3475.57,
+          "g": "Salary",
+          "b": "BofA",
+          "k": "9715"
         }
       ],
       "tx_out": [
@@ -29310,72 +29328,23 @@
           "g": "Kids",
           "b": "BofA",
           "k": "9715"
+        },
+        {
+          "id": "x3ZAerwXjDhJPn1N1PoJCPL6QpwrQQFmZER00",
+          "d": "12-04",
+          "n": "Deccan Halal Mart",
+          "a": 10.66,
+          "g": "Groceries",
+          "b": "BofA",
+          "k": "2776"
         }
       ],
       "tx_moved": [],
-      "days": 4,
+      "days": 5,
       "days_in_month": 31
     }
   },
   "cards": [
-    {
-      "bank": "BofA",
-      "nickname": "wifebofa",
-      "name": "Customized Cash Rewards Visa Signature",
-      "mask": "2776",
-      "balance": 176.67,
-      "limit": 2200,
-      "payments": [
-        {
-          "date": "2026-11-30",
-          "amount": 464.08,
-          "pending": false
-        },
-        {
-          "date": "2026-11-10",
-          "amount": 538.06,
-          "pending": false
-        },
-        {
-          "date": "2026-10-26",
-          "amount": 711.03,
-          "pending": false
-        },
-        {
-          "date": "2026-10-01",
-          "amount": 920.96,
-          "pending": false
-        },
-        {
-          "date": "2026-09-14",
-          "amount": 1110.28,
-          "pending": false
-        },
-        {
-          "date": "2026-07-22",
-          "amount": 738.16,
-          "pending": false
-        },
-        {
-          "date": "2026-06-29",
-          "amount": 316.96,
-          "pending": false
-        },
-        {
-          "date": "2026-06-10",
-          "amount": 685.34,
-          "pending": false
-        }
-      ],
-      "source": "estimated",
-      "due_date": "2026-12-04",
-      "due_basis": "late fee on 2026-03-05 (posted the day after the due date)",
-      "due_estimated": true,
-      "statement_date": "2026-12-03",
-      "statement_date_estimated": true,
-      "paid_since_statement": 0,
-      "remaining_due": 176.67
-    },
     {
       "bank": "Robinhood",
       "nickname": "robin",
@@ -29595,6 +29564,64 @@
       "remaining_due": 1216.75
     },
     {
+      "bank": "BofA",
+      "nickname": "wifebofa",
+      "name": "Customized Cash Rewards Visa Signature",
+      "mask": "2776",
+      "balance": 187.33,
+      "limit": 2200,
+      "payments": [
+        {
+          "date": "2026-11-30",
+          "amount": 464.08,
+          "pending": false
+        },
+        {
+          "date": "2026-11-10",
+          "amount": 538.06,
+          "pending": false
+        },
+        {
+          "date": "2026-10-26",
+          "amount": 711.03,
+          "pending": false
+        },
+        {
+          "date": "2026-10-01",
+          "amount": 920.96,
+          "pending": false
+        },
+        {
+          "date": "2026-09-14",
+          "amount": 1110.28,
+          "pending": false
+        },
+        {
+          "date": "2026-07-22",
+          "amount": 738.16,
+          "pending": false
+        },
+        {
+          "date": "2026-06-29",
+          "amount": 316.96,
+          "pending": false
+        },
+        {
+          "date": "2026-06-10",
+          "amount": 685.34,
+          "pending": false
+        }
+      ],
+      "source": "estimated",
+      "due_date": "2027-01-04",
+      "due_basis": "late fee on 2026-03-05 (posted the day after the due date)",
+      "due_estimated": true,
+      "statement_date": "2026-12-03",
+      "statement_date_estimated": true,
+      "paid_since_statement": 0,
+      "remaining_due": 187.33
+    },
+    {
       "bank": "Discover",
       "nickname": "discover",
       "name": "VentureOne",
@@ -29618,8 +29645,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-04T23:01:46.218Z",
-  "rebuilt_at": "2026-12-04T23:01:46.849Z",
+  "generated_at": "2026-12-05T11:01:43.269Z",
+  "rebuilt_at": "2026-12-05T11:01:43.894Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -29753,9 +29780,9 @@
       "pnc",
       "discover",
       "zillow",
-      "wifebofa",
-      "bofa",
       "robin",
+      "bofa",
+      "wifebofa",
       "wf"
     ],
     "refresh_errors": {
