@@ -148,7 +148,7 @@
       "type": "credit",
       "subtype": "credit card",
       "balance": 1216.75,
-      "available": 1713,
+      "available": 1607,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -29317,7 +29317,7 @@
         }
       ],
       "tx_moved": [],
-      "days": 5,
+      "days": 6,
       "days_in_month": 31
     }
   },
@@ -29622,8 +29622,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-05T23:01:41.953Z",
-  "rebuilt_at": "2026-12-05T23:01:42.567Z",
+  "generated_at": "2026-12-06T11:01:43.926Z",
+  "rebuilt_at": "2026-12-06T11:01:44.557Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -29758,9 +29758,9 @@
       "discover",
       "zillow",
       "robin",
-      "wf",
+      "wifebofa",
       "bofa",
-      "wifebofa"
+      "wf"
     ],
     "refresh_errors": {
       "td": "NO_ACCOUNTS"
