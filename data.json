@@ -2,7 +2,7 @@
   "kpis": {
     "income": 8326.38,
     "income_period": "December 2026",
-    "true_outflows": 2343.37,
+    "true_outflows": 2541.16,
     "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
@@ -274,7 +274,7 @@
       "type": "credit",
       "subtype": "credit card",
       "balance": 481.4,
-      "available": 9518,
+      "available": 9321,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -331,7 +331,7 @@
     "Gas/Travel": 8669.449999999999,
     "Shopping": 27338.460000000003,
     "Groceries": 6251.499999999999,
-    "Restaurants": 5307.69,
+    "Restaurants": 5505.4800000000005,
     "Tax/Professional": 19427.67,
     "Insurance": 496.64
   },
@@ -589,7 +589,16 @@
       "period_label": "October 2026"
     }
   ],
-  "pending_transactions": [],
+  "pending_transactions": [
+    {
+      "date": "12-06",
+      "desc": "Hot Breads",
+      "amount": 197.79,
+      "category": "Restaurants",
+      "bank": "Robinhood",
+      "pending": true
+    }
+  ],
   "detected_recurring": [
     {
       "desc": "ShopRite",
@@ -1565,7 +1574,7 @@
       "income": 8326.380000000001,
       "bofa_income": 8326.380000000001,
       "td_income": 0,
-      "outflows": 2343.37,
+      "outflows": 2541.16,
       "xoom": 0,
       "investments": 0
     }
@@ -10227,10 +10236,10 @@
         "Tech/Subs": 1057.01,
         "Healthcare": 291.2,
         "Entertainment": 912.53,
-        "Restaurants": 45.95,
+        "Restaurants": 243.74,
         "Groceries": 36.68
       },
-      "total": 2343.37,
+      "total": 2541.16,
       "transactions": [
         {
           "id": "Mm41XXQDq0tj64Z9mPYpHVX0eB9AjZtpZ4vJE",
@@ -10411,6 +10420,20 @@
           "bank": "BofA",
           "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
           "mask": "2776",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "rmOx5015oeI3Q3qxrKyqhNAJrNkOYdCApdXqD",
+          "date": "12-06",
+          "desc": "Hot Breads",
+          "amount": 197.79,
+          "category": "Restaurants",
+          "city": null,
+          "state": null,
+          "bank": "Robinhood",
+          "account_id": "5MB5q7zqbKTgrg69ZA7muD1V9Od3wPU14MOok",
+          "mask": "1345",
           "pending": false,
           "refund": false
         }
@@ -29622,8 +29645,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-06T17:03:26.164Z",
-  "rebuilt_at": "2026-12-06T17:03:26.816Z",
+  "generated_at": "2026-12-06T23:01:42.697Z",
+  "rebuilt_at": "2026-12-06T23:01:43.332Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -29744,10 +29767,10 @@
           "7397",
           "7724"
         ],
-        "txns": 92,
+        "txns": 93,
         "pages": 1,
         "truncated": false,
-        "last_txn": "2026-11-26"
+        "last_txn": "2026-12-06"
       }
     ],
     "failed": [
@@ -29758,15 +29781,15 @@
       "discover",
       "zillow",
       "wifebofa",
+      "bofa",
       "robin",
-      "wf",
-      "bofa"
+      "wf"
     ],
     "refresh_errors": {
       "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1490,
+    "txns_fetched": 1491,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
