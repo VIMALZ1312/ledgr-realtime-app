@@ -29622,8 +29622,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-06T11:01:43.926Z",
-  "rebuilt_at": "2026-12-06T11:01:44.557Z",
+  "generated_at": "2026-12-06T17:03:26.164Z",
+  "rebuilt_at": "2026-12-06T17:03:26.816Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -29757,10 +29757,10 @@
       "pnc",
       "discover",
       "zillow",
-      "robin",
       "wifebofa",
-      "bofa",
-      "wf"
+      "robin",
+      "wf",
+      "bofa"
     ],
     "refresh_errors": {
       "td": "NO_ACCOUNTS"
