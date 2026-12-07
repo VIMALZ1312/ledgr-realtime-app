@@ -2,7 +2,7 @@
   "kpis": {
     "income": 8326.38,
     "income_period": "December 2026",
-    "true_outflows": 2541.16,
+    "true_outflows": 2672.48,
     "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
@@ -16,7 +16,7 @@
       "outflows": 0
     },
     "wf": {
-      "balance": 1216.75,
+      "balance": 1348.07,
       "is_credit": true,
       "period_label": "Live",
       "wf_checking": 510.71
@@ -50,7 +50,7 @@
       "type": "credit",
       "subtype": "credit card",
       "balance": 0,
-      "available": 21000,
+      "available": null,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -92,7 +92,7 @@
       "type": "depository",
       "subtype": "checking",
       "balance": 4877.27,
-      "available": 4877.27,
+      "available": 4104.28,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -147,8 +147,8 @@
       "mask": "9762",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 1216.75,
-      "available": 1607,
+      "balance": 1348.07,
+      "available": 1545,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -311,9 +311,9 @@
   ],
   "net_worth": {
     "total_checking": 81770.76,
-    "total_credit": 1885.48,
+    "total_credit": 2016.7999999999997,
     "total_loans": 384584.29,
-    "net": -304699.01
+    "net": -304830.32999999996
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -328,10 +328,10 @@
     "Healthcare": 4918.129999999999,
     "Tech/Subs": 17199.510000000006,
     "Refund": -11835.699999999999,
-    "Gas/Travel": 8669.449999999999,
-    "Shopping": 27338.460000000003,
+    "Gas/Travel": 8729.72,
+    "Shopping": 27361.29,
     "Groceries": 6251.499999999999,
-    "Restaurants": 5505.4800000000005,
+    "Restaurants": 5553.7,
     "Tax/Professional": 19427.67,
     "Insurance": 496.64
   },
@@ -609,6 +609,14 @@
       "last_amount": 58.97
     },
     {
+      "desc": "Amazon",
+      "category": "Shopping",
+      "count": 109,
+      "months": 12,
+      "avg_amount": 27.16,
+      "last_amount": 28.95
+    },
+    {
       "desc": "Regal Cinemas",
       "category": "Entertainment",
       "count": 24,
@@ -625,12 +633,12 @@
       "last_amount": 79.37
     },
     {
-      "desc": "Amazon",
-      "category": "Shopping",
-      "count": 108,
+      "desc": "BP",
+      "category": "Gas/Travel",
+      "count": 21,
       "months": 11,
-      "avg_amount": 27.33,
-      "last_amount": 28.95
+      "avg_amount": 57.5,
+      "last_amount": 20.09
     },
     {
       "desc": "Big Blue Swim School",
@@ -639,14 +647,6 @@
       "months": 10,
       "avg_amount": 239.05,
       "last_amount": 266
-    },
-    {
-      "desc": "BP",
-      "category": "Gas/Travel",
-      "count": 20,
-      "months": 10,
-      "avg_amount": 57.36,
-      "last_amount": 20.09
     },
     {
       "desc": "Simplisafe",
@@ -1065,6 +1065,14 @@
       "last_amount": 47.44
     },
     {
+      "desc": "Temu",
+      "category": "Shopping",
+      "count": 6,
+      "months": 3,
+      "avg_amount": 37.14,
+      "last_amount": 61.79
+    },
+    {
       "desc": "Apna Bazaar Cash & Carry",
       "category": "Shopping",
       "count": 5,
@@ -1321,14 +1329,6 @@
       "last_amount": 10.73
     },
     {
-      "desc": "Temu",
-      "category": "Shopping",
-      "count": 5,
-      "months": 2,
-      "avg_amount": 41.7,
-      "last_amount": 61.79
-    },
-    {
       "desc": "Thanjai Mess Fsr",
       "category": "Restaurants",
       "count": 2,
@@ -1574,7 +1574,7 @@
       "income": 8326.380000000001,
       "bofa_income": 8326.380000000001,
       "td_income": 0,
-      "outflows": 2541.16,
+      "outflows": 2672.48,
       "xoom": 0,
       "investments": 0
     }
@@ -10236,10 +10236,12 @@
         "Tech/Subs": 1057.01,
         "Healthcare": 291.2,
         "Entertainment": 912.53,
-        "Restaurants": 243.74,
+        "Restaurants": 291.96,
+        "Shopping": 22.83,
+        "Gas/Travel": 60.27,
         "Groceries": 36.68
       },
-      "total": 2541.16,
+      "total": 2672.48,
       "transactions": [
         {
           "id": "Mm41XXQDq0tj64Z9mPYpHVX0eB9AjZtpZ4vJE",
@@ -10347,6 +10349,62 @@
           "category": "Restaurants",
           "city": "Dayton",
           "state": "NJ",
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "Xx5JzwLjJkIB1Xggg3x5i4PrBNvqzafd17w8y",
+          "date": "12-05",
+          "desc": "Apna Bazar Cash & Carry",
+          "amount": 48.22,
+          "category": "Restaurants",
+          "city": "Edison",
+          "state": "NJ",
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "NyoKzMbvKZSa5M999Y6vHxnjp6NeXrHoMKJrd",
+          "date": "12-05",
+          "desc": "Amazon",
+          "amount": 8.52,
+          "category": "Shopping",
+          "city": null,
+          "state": null,
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "eEzRw3jxRoh73oEEE845HyB6EMjONdHnqjJ1N",
+          "date": "12-05",
+          "desc": "BP",
+          "amount": 60.27,
+          "category": "Gas/Travel",
+          "city": null,
+          "state": null,
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "YJQ8z6Dj8AH6mpeeeyBLUjmP6MOoaAfJ8rx3g",
+          "date": "12-04",
+          "desc": "Temu",
+          "amount": 14.31,
+          "category": "Shopping",
+          "city": null,
+          "state": "MA",
           "bank": "Wells Fargo",
           "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
           "mask": "9762",
@@ -16651,6 +16709,16 @@
       "category": "Entertainment",
       "city": null,
       "state": "TN",
+      "period": "2026-12",
+      "period_label": "December 2026"
+    },
+    {
+      "date": "12-04",
+      "desc": "Temu",
+      "amount": 14.31,
+      "category": "Shopping",
+      "city": null,
+      "state": "MA",
       "period": "2026-12",
       "period_label": "December 2026"
     },
@@ -29125,8 +29193,8 @@
         "other_in": 40.71
       },
       "spent": {
-        "total": 3359.37,
-        "purchases": 2343.37,
+        "total": 3490.69,
+        "purchases": 2474.69,
         "refunds": 0,
         "loans": 0,
         "fees": 0,
@@ -29145,7 +29213,9 @@
         "Bills & utilities": 514.01,
         "Kids": 834.2,
         "Entertainment": 912.53,
-        "Restaurants": 45.95,
+        "Restaurants": 94.17,
+        "Shopping": 22.83,
+        "Gas/Travel": 60.27,
         "Sent to India": 1000,
         "Zelle to people": 16,
         "Groceries": 36.68
@@ -29330,6 +29400,15 @@
           "k": "9715"
         },
         {
+          "id": "YJQ8z6Dj8AH6mpeeeyBLUjmP6MOoaAfJ8rx3g",
+          "d": "12-04",
+          "n": "Temu",
+          "a": 14.31,
+          "g": "Shopping",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
           "id": "x3ZAerwXjDhJPn1N1PoJCPL6QpwrQQFmZER00",
           "d": "12-04",
           "n": "Deccan Halal Mart",
@@ -29337,10 +29416,37 @@
           "g": "Groceries",
           "b": "BofA",
           "k": "2776"
+        },
+        {
+          "id": "Xx5JzwLjJkIB1Xggg3x5i4PrBNvqzafd17w8y",
+          "d": "12-05",
+          "n": "Apna Bazar Cash & Carry",
+          "a": 48.22,
+          "g": "Restaurants",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
+          "id": "NyoKzMbvKZSa5M999Y6vHxnjp6NeXrHoMKJrd",
+          "d": "12-05",
+          "n": "Amazon",
+          "a": 8.52,
+          "g": "Shopping",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
+          "id": "eEzRw3jxRoh73oEEE845HyB6EMjONdHnqjJ1N",
+          "d": "12-05",
+          "n": "BP",
+          "a": 60.27,
+          "g": "Gas/Travel",
+          "b": "Wells Fargo",
+          "k": "9762"
         }
       ],
       "tx_moved": [],
-      "days": 6,
+      "days": 7,
       "days_in_month": 31
     }
   },
@@ -29510,7 +29616,7 @@
       "nickname": "wf",
       "name": "WELLS FARGO ACTIVE CASH VISA CARD ...9762",
       "mask": "9762",
-      "balance": 1216.75,
+      "balance": 1348.07,
       "limit": 3000,
       "payments": [
         {
@@ -29561,7 +29667,7 @@
       "statement_date": "2026-12-02",
       "statement_date_estimated": true,
       "paid_since_statement": 0,
-      "remaining_due": 1216.75
+      "remaining_due": 1348.07
     },
     {
       "bank": "BofA",
@@ -29645,8 +29751,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-06T23:01:42.697Z",
-  "rebuilt_at": "2026-12-06T23:01:43.332Z",
+  "generated_at": "2026-12-07T11:02:18.378Z",
+  "rebuilt_at": "2026-12-07T11:02:19.027Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -29674,10 +29780,10 @@
           "7309",
           "8206"
         ],
-        "txns": 263,
+        "txns": 264,
         "pages": 1,
         "truncated": false,
-        "last_txn": "2026-12-04"
+        "last_txn": "2026-12-07"
       },
       {
         "nickname": "wf",
@@ -29689,10 +29795,10 @@
           "8036",
           "9762"
         ],
-        "txns": 664,
+        "txns": 668,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-12-04"
+        "last_txn": "2026-12-05"
       },
       {
         "nickname": "pnc",
@@ -29781,15 +29887,15 @@
       "discover",
       "zillow",
       "wifebofa",
+      "wf",
       "bofa",
-      "robin",
-      "wf"
+      "robin"
     ],
     "refresh_errors": {
       "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1491,
+    "txns_fetched": 1496,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
