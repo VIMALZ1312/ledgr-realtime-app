@@ -9,7 +9,7 @@
   },
   "accounts": {
     "bofa": {
-      "balance": 23321.93,
+      "balance": 22548.94,
       "is_checking": true,
       "period_label": "Live",
       "payroll": 0,
@@ -91,7 +91,7 @@
       "mask": "7309",
       "type": "depository",
       "subtype": "checking",
-      "balance": 4877.27,
+      "balance": 4104.28,
       "available": 4104.28,
       "is_credit": false,
       "is_loan": false,
@@ -148,7 +148,7 @@
       "type": "credit",
       "subtype": "credit card",
       "balance": 1454.9,
-      "available": 1383,
+      "available": 1373,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -287,7 +287,7 @@
       "mask": "7397",
       "type": "investment",
       "subtype": "crypto exchange",
-      "balance": 11.37,
+      "balance": 11.32,
       "available": null,
       "is_credit": false,
       "is_loan": false,
@@ -301,7 +301,7 @@
       "mask": "7724",
       "type": "investment",
       "subtype": "brokerage",
-      "balance": 56045.81,
+      "balance": 56072.66,
       "available": 4732.65,
       "is_credit": false,
       "is_loan": false,
@@ -310,10 +310,10 @@
     }
   ],
   "net_worth": {
-    "total_checking": 80493.87,
+    "total_checking": 79747.73000000001,
     "total_credit": 2123.63,
     "total_loans": 384584.29,
-    "net": -306214.05
+    "net": -306960.18999999994
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -29215,14 +29215,14 @@
         "other_in": 40.71
       },
       "spent": {
-        "total": 3597.52,
+        "total": 4370.51,
         "purchases": 2581.52,
         "refunds": 0,
         "loans": 0,
         "fees": 0,
         "zelle_out": 16,
         "other_out": 0,
-        "india": 1000
+        "india": 1772.99
       },
       "moved": {
         "invested": 0
@@ -29233,12 +29233,12 @@
       },
       "by_category": {
         "Bills & utilities": 514.01,
+        "Sent to India": 1772.99,
         "Kids": 834.2,
         "Entertainment": 912.53,
         "Restaurants": 201,
         "Shopping": 22.83,
         "Gas/Travel": 60.27,
-        "Sent to India": 1000,
         "Zelle to people": 16,
         "Groceries": 36.68
       },
@@ -29474,6 +29474,15 @@
           "g": "Restaurants",
           "b": "Wells Fargo",
           "k": "9762"
+        },
+        {
+          "id": "P7JB665My4cdQmo9rE6yUpXnJNe6RzF1KPLMp",
+          "d": "12-07",
+          "n": "XOOM DES:DEBIT O ID:XXXXXXXXXX76774 INDN:LOGANATHA",
+          "a": 772.99,
+          "g": "Sent to India",
+          "b": "BofA",
+          "k": "7309"
         }
       ],
       "tx_moved": [],
@@ -29782,8 +29791,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-08T11:01:55.661Z",
-  "rebuilt_at": "2026-12-08T11:01:56.288Z",
+  "generated_at": "2026-12-08T23:01:49.451Z",
+  "rebuilt_at": "2026-12-08T23:01:50.091Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -29914,11 +29923,11 @@
       "td (NO_ACCOUNTS)"
     ],
     "forced_refresh": [
-      "pnc",
       "discover",
+      "pnc",
       "zillow",
-      "robin",
       "wifebofa",
+      "robin",
       "bofa",
       "wf"
     ],
