@@ -2,7 +2,7 @@
   "kpis": {
     "income": 8326.38,
     "income_period": "December 2026",
-    "true_outflows": 2672.48,
+    "true_outflows": 2779.31,
     "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
@@ -16,7 +16,7 @@
       "outflows": 0
     },
     "wf": {
-      "balance": 1348.07,
+      "balance": 1454.9,
       "is_credit": true,
       "period_label": "Live",
       "wf_checking": 510.71
@@ -147,8 +147,8 @@
       "mask": "9762",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 1348.07,
-      "available": 1545,
+      "balance": 1454.9,
+      "available": 1383,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -311,9 +311,9 @@
   ],
   "net_worth": {
     "total_checking": 80493.87,
-    "total_credit": 2016.7999999999997,
+    "total_credit": 2123.63,
     "total_loans": 384584.29,
-    "net": -306107.22
+    "net": -306214.05
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -331,7 +331,7 @@
     "Gas/Travel": 8729.72,
     "Shopping": 27361.29,
     "Groceries": 6251.499999999999,
-    "Restaurants": 5553.7,
+    "Restaurants": 5660.53,
     "Tax/Professional": 19427.67,
     "Insurance": 496.64
   },
@@ -1273,6 +1273,14 @@
       "last_amount": 71.77
     },
     {
+      "desc": "Saravana Bhavan",
+      "category": "Restaurants",
+      "count": 3,
+      "months": 2,
+      "avg_amount": 60.13,
+      "last_amount": 19.19
+    },
+    {
       "desc": "Simplytrawell",
       "category": "Gas/Travel",
       "count": 3,
@@ -1574,7 +1582,7 @@
       "income": 8326.380000000001,
       "bofa_income": 8326.380000000001,
       "td_income": 0,
-      "outflows": 2672.48,
+      "outflows": 2779.31,
       "xoom": 0,
       "investments": 0
     }
@@ -10236,12 +10244,12 @@
         "Tech/Subs": 1057.01,
         "Healthcare": 291.2,
         "Entertainment": 912.53,
-        "Restaurants": 291.96,
+        "Restaurants": 398.78999999999996,
         "Shopping": 22.83,
         "Gas/Travel": 60.27,
         "Groceries": 36.68
       },
-      "total": 2672.48,
+      "total": 2779.31,
       "transactions": [
         {
           "id": "Mm41XXQDq0tj64Z9mPYpHVX0eB9AjZtpZ4vJE",
@@ -10405,6 +10413,20 @@
           "category": "Shopping",
           "city": null,
           "state": "MA",
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "dM5Ed30xEot9Ap000JXeh99B6JYXg1FK5nz3Q",
+          "date": "12-05",
+          "desc": "Saravana Bhavan",
+          "amount": 106.83,
+          "category": "Restaurants",
+          "city": "Edison",
+          "state": "NJ",
           "bank": "Wells Fargo",
           "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
           "mask": "9762",
@@ -29193,8 +29215,8 @@
         "other_in": 40.71
       },
       "spent": {
-        "total": 3490.69,
-        "purchases": 2474.69,
+        "total": 3597.52,
+        "purchases": 2581.52,
         "refunds": 0,
         "loans": 0,
         "fees": 0,
@@ -29213,7 +29235,7 @@
         "Bills & utilities": 514.01,
         "Kids": 834.2,
         "Entertainment": 912.53,
-        "Restaurants": 94.17,
+        "Restaurants": 201,
         "Shopping": 22.83,
         "Gas/Travel": 60.27,
         "Sent to India": 1000,
@@ -29443,10 +29465,19 @@
           "g": "Gas/Travel",
           "b": "Wells Fargo",
           "k": "9762"
+        },
+        {
+          "id": "dM5Ed30xEot9Ap000JXeh99B6JYXg1FK5nz3Q",
+          "d": "12-05",
+          "n": "Saravana Bhavan",
+          "a": 106.83,
+          "g": "Restaurants",
+          "b": "Wells Fargo",
+          "k": "9762"
         }
       ],
       "tx_moved": [],
-      "days": 7,
+      "days": 8,
       "days_in_month": 31
     }
   },
@@ -29616,7 +29647,7 @@
       "nickname": "wf",
       "name": "WELLS FARGO ACTIVE CASH VISA CARD ...9762",
       "mask": "9762",
-      "balance": 1348.07,
+      "balance": 1454.9,
       "limit": 3000,
       "payments": [
         {
@@ -29667,7 +29698,7 @@
       "statement_date": "2026-12-02",
       "statement_date_estimated": true,
       "paid_since_statement": 0,
-      "remaining_due": 1348.07
+      "remaining_due": 1454.9
     },
     {
       "bank": "BofA",
@@ -29751,8 +29782,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-07T23:01:47.521Z",
-  "rebuilt_at": "2026-12-07T23:01:48.166Z",
+  "generated_at": "2026-12-08T11:01:55.661Z",
+  "rebuilt_at": "2026-12-08T11:01:56.288Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -29795,7 +29826,7 @@
           "8036",
           "9762"
         ],
-        "txns": 668,
+        "txns": 669,
         "pages": 2,
         "truncated": false,
         "last_txn": "2026-12-05"
@@ -29887,15 +29918,15 @@
       "discover",
       "zillow",
       "robin",
-      "wf",
       "wifebofa",
-      "bofa"
+      "bofa",
+      "wf"
     ],
     "refresh_errors": {
       "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1496,
+    "txns_fetched": 1497,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
