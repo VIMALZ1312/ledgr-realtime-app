@@ -2,7 +2,7 @@
   "kpis": {
     "income": 8326.38,
     "income_period": "December 2026",
-    "true_outflows": 2779.31,
+    "true_outflows": 2800.62,
     "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
@@ -92,7 +92,7 @@
       "type": "depository",
       "subtype": "checking",
       "balance": 4104.28,
-      "available": 4104.28,
+      "available": 4082.97,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -148,7 +148,7 @@
       "type": "credit",
       "subtype": "credit card",
       "balance": 1454.9,
-      "available": 1373,
+      "available": 1372,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -329,7 +329,7 @@
     "Tech/Subs": 17199.510000000006,
     "Refund": -11835.699999999999,
     "Gas/Travel": 8729.72,
-    "Shopping": 27361.29,
+    "Shopping": 27382.600000000002,
     "Groceries": 6251.499999999999,
     "Restaurants": 5660.53,
     "Tax/Professional": 19427.67,
@@ -590,6 +590,14 @@
     }
   ],
   "pending_transactions": [
+    {
+      "date": "12-09",
+      "desc": "ACH HOLD PAYPAL PURCHASE ON 12/09",
+      "amount": 21.31,
+      "category": "Shopping",
+      "bank": "BofA",
+      "pending": true
+    },
     {
       "date": "12-06",
       "desc": "Hot Breads",
@@ -1582,7 +1590,7 @@
       "income": 8326.380000000001,
       "bofa_income": 8326.380000000001,
       "td_income": 0,
-      "outflows": 2779.31,
+      "outflows": 2800.62,
       "xoom": 0,
       "investments": 0
     }
@@ -10242,14 +10250,14 @@
       "period": "2026-12",
       "categories": {
         "Tech/Subs": 1057.01,
+        "Shopping": 44.14,
         "Healthcare": 291.2,
         "Entertainment": 912.53,
         "Restaurants": 398.78999999999996,
-        "Shopping": 22.83,
         "Gas/Travel": 60.27,
         "Groceries": 36.68
       },
-      "total": 2779.31,
+      "total": 2800.6199999999994,
       "transactions": [
         {
           "id": "Mm41XXQDq0tj64Z9mPYpHVX0eB9AjZtpZ4vJE",
@@ -10299,6 +10307,20 @@
           "desc": "Pse&g",
           "amount": 187.04,
           "category": "Tech/Subs",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "jJEy77qLQxHNznaqxjJAhmEBM05B06iRRwaZd",
+          "mask": "7309",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "8DZarr6Ojotkp0JwjB77TKZMZ73Z0mUv367KD",
+          "date": "12-09",
+          "desc": "ACH HOLD PAYPAL PURCHASE ON 12/09",
+          "amount": 21.31,
+          "category": "Shopping",
           "city": null,
           "state": null,
           "bank": "BofA",
@@ -29486,7 +29508,7 @@
         }
       ],
       "tx_moved": [],
-      "days": 8,
+      "days": 9,
       "days_in_month": 31
     }
   },
@@ -29791,8 +29813,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-08T23:01:49.451Z",
-  "rebuilt_at": "2026-12-08T23:01:50.091Z",
+  "generated_at": "2026-12-09T11:01:46.973Z",
+  "rebuilt_at": "2026-12-09T11:01:47.592Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -29820,10 +29842,10 @@
           "7309",
           "8206"
         ],
-        "txns": 264,
+        "txns": 265,
         "pages": 1,
         "truncated": false,
-        "last_txn": "2026-12-07"
+        "last_txn": "2026-12-09"
       },
       {
         "nickname": "wf",
@@ -29923,19 +29945,19 @@
       "td (NO_ACCOUNTS)"
     ],
     "forced_refresh": [
-      "discover",
       "pnc",
+      "discover",
       "zillow",
       "wifebofa",
-      "robin",
       "bofa",
+      "robin",
       "wf"
     ],
     "refresh_errors": {
       "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1497,
+    "txns_fetched": 1498,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
