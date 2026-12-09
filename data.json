@@ -148,7 +148,7 @@
       "type": "credit",
       "subtype": "credit card",
       "balance": 1454.9,
-      "available": 1372,
+      "available": 1344,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -273,8 +273,8 @@
       "mask": "1345",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 481.4,
-      "available": 9321,
+      "balance": 679.19,
+      "available": 9320,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -287,7 +287,7 @@
       "mask": "7397",
       "type": "investment",
       "subtype": "crypto exchange",
-      "balance": 11.32,
+      "balance": 11.66,
       "available": null,
       "is_credit": false,
       "is_loan": false,
@@ -301,8 +301,8 @@
       "mask": "7724",
       "type": "investment",
       "subtype": "brokerage",
-      "balance": 56072.66,
-      "available": 4732.65,
+      "balance": 56431.43,
+      "available": 4698.6,
       "is_credit": false,
       "is_loan": false,
       "is_checking": false,
@@ -310,10 +310,10 @@
     }
   ],
   "net_worth": {
-    "total_checking": 79747.73000000001,
-    "total_credit": 2123.63,
+    "total_checking": 80106.5,
+    "total_credit": 2321.42,
     "total_loans": 384584.29,
-    "net": -306960.18999999994
+    "net": -306799.20999999996
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -596,14 +596,6 @@
       "amount": 21.31,
       "category": "Shopping",
       "bank": "BofA",
-      "pending": true
-    },
-    {
-      "date": "12-06",
-      "desc": "Hot Breads",
-      "amount": 197.79,
-      "category": "Restaurants",
-      "bank": "Robinhood",
       "pending": true
     }
   ],
@@ -10526,7 +10518,7 @@
           "refund": false
         },
         {
-          "id": "rmOx5015oeI3Q3qxrKyqhNAJrNkOYdCApdXqD",
+          "id": "RBp67wo7eEtByBDLrnvkCEqyAKdwrkHePe0Q5",
           "date": "12-06",
           "desc": "Hot Breads",
           "amount": 197.79,
@@ -29237,8 +29229,8 @@
         "other_in": 40.71
       },
       "spent": {
-        "total": 4370.51,
-        "purchases": 2581.52,
+        "total": 4568.3,
+        "purchases": 2779.31,
         "refunds": 0,
         "loans": 0,
         "fees": 0,
@@ -29258,7 +29250,7 @@
         "Sent to India": 1772.99,
         "Kids": 834.2,
         "Entertainment": 912.53,
-        "Restaurants": 201,
+        "Restaurants": 398.79,
         "Shopping": 22.83,
         "Gas/Travel": 60.27,
         "Zelle to people": 16,
@@ -29498,6 +29490,15 @@
           "k": "9762"
         },
         {
+          "id": "RBp67wo7eEtByBDLrnvkCEqyAKdwrkHePe0Q5",
+          "d": "12-06",
+          "n": "Hot Breads",
+          "a": 197.79,
+          "g": "Restaurants",
+          "b": "Robinhood",
+          "k": "1345"
+        },
+        {
           "id": "P7JB665My4cdQmo9rE6yUpXnJNe6RzF1KPLMp",
           "d": "12-07",
           "n": "XOOM DES:DEBIT O ID:XXXXXXXXXX76774 INDN:LOGANATHA",
@@ -29518,7 +29519,7 @@
       "nickname": "robin",
       "name": "Robinhood Credit Card",
       "mask": "1345",
-      "balance": 481.4,
+      "balance": 679.19,
       "limit": 10000,
       "payments": [
         {
@@ -29564,7 +29565,7 @@
       "statement_date": "2026-11-19",
       "statement_date_estimated": true,
       "paid_since_statement": 25,
-      "remaining_due": 481.4
+      "remaining_due": 679.19
     },
     {
       "bank": "BofA",
@@ -29813,8 +29814,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-09T11:01:46.973Z",
-  "rebuilt_at": "2026-12-09T11:01:47.592Z",
+  "generated_at": "2026-12-09T23:01:47.613Z",
+  "rebuilt_at": "2026-12-09T23:01:48.275Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -29949,8 +29950,8 @@
       "discover",
       "zillow",
       "wifebofa",
-      "bofa",
       "robin",
+      "bofa",
       "wf"
     ],
     "refresh_errors": {
