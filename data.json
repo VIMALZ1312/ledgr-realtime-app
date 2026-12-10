@@ -2,7 +2,7 @@
   "kpis": {
     "income": 8326.38,
     "income_period": "December 2026",
-    "true_outflows": 2974.05,
+    "true_outflows": 3019.8,
     "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
@@ -148,7 +148,7 @@
       "type": "credit",
       "subtype": "credit card",
       "balance": 1628.33,
-      "available": 1343,
+      "available": 1323,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -231,7 +231,7 @@
       "mask": "4351",
       "type": "loan",
       "subtype": "mortgage",
-      "balance": 384584.29,
+      "balance": 384060.32,
       "available": null,
       "is_credit": false,
       "is_loan": true,
@@ -287,7 +287,7 @@
       "mask": "7397",
       "type": "investment",
       "subtype": "crypto exchange",
-      "balance": 11.66,
+      "balance": 11.3,
       "available": null,
       "is_credit": false,
       "is_loan": false,
@@ -301,8 +301,8 @@
       "mask": "7724",
       "type": "investment",
       "subtype": "brokerage",
-      "balance": 56431.43,
-      "available": 4698.6,
+      "balance": 54780.76,
+      "available": 14236.24,
       "is_credit": false,
       "is_loan": false,
       "is_checking": false,
@@ -310,10 +310,10 @@
     }
   ],
   "net_worth": {
-    "total_checking": 80078.19,
+    "total_checking": 78427.52,
     "total_credit": 2494.85,
-    "total_loans": 384584.29,
-    "net": -307000.94999999995
+    "total_loans": 384060.32,
+    "net": -308127.65
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -330,7 +330,7 @@
     "Refund": -11835.699999999999,
     "Gas/Travel": 8729.72,
     "Shopping": 27534.72,
-    "Groceries": 6251.499999999999,
+    "Groceries": 6297.249999999999,
     "Restaurants": 5660.53,
     "Tax/Professional": 19427.67,
     "Insurance": 496.64
@@ -589,7 +589,16 @@
       "period_label": "October 2026"
     }
   ],
-  "pending_transactions": [],
+  "pending_transactions": [
+    {
+      "date": "12-10",
+      "desc": "Deccan Halal Mart",
+      "amount": 45.75,
+      "category": "Groceries",
+      "bank": "BofA",
+      "pending": true
+    }
+  ],
   "detected_recurring": [
     {
       "desc": "ShopRite",
@@ -778,10 +787,10 @@
     {
       "desc": "Deccan Halal Mart",
       "category": "Groceries",
-      "count": 22,
+      "count": 23,
       "months": 6,
-      "avg_amount": 27.16,
-      "last_amount": 10.66
+      "avg_amount": 27.96,
+      "last_amount": 45.75
     },
     {
       "desc": "Planet Fitness",
@@ -1573,7 +1582,7 @@
       "income": 8326.380000000001,
       "bofa_income": 8326.380000000001,
       "td_income": 0,
-      "outflows": 2974.05,
+      "outflows": 3019.8,
       "xoom": 0,
       "investments": 0
     }
@@ -10224,9 +10233,9 @@
         "Restaurants": 398.78999999999996,
         "Shopping": 196.26000000000002,
         "Gas/Travel": 60.27,
-        "Groceries": 36.68
+        "Groceries": 82.43
       },
-      "total": 2974.0499999999997,
+      "total": 3019.7999999999997,
       "transactions": [
         {
           "id": "Mm41XXQDq0tj64Z9mPYpHVX0eB9AjZtpZ4vJE",
@@ -10523,13 +10532,27 @@
           "refund": false
         },
         {
+          "id": "MVjkYBJRygcMbvkqkbxnhowDKQAJ4ZS0AvBB0",
+          "date": "12-10",
+          "desc": "Deccan Halal Mart",
+          "amount": 45.75,
+          "category": "Groceries",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
+          "mask": "2776",
+          "pending": false,
+          "refund": false
+        },
+        {
           "id": "RBp67wo7eEtByBDLrnvkCEqyAKdwrkHePe0Q5",
           "date": "12-06",
           "desc": "Hot Breads",
           "amount": 197.79,
           "category": "Restaurants",
-          "city": null,
-          "state": null,
+          "city": "Franklin Park",
+          "state": "NJ",
           "bank": "Robinhood",
           "account_id": "5MB5q7zqbKTgrg69ZA7muD1V9Od3wPU14MOok",
           "mask": "1345",
@@ -29853,8 +29876,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-10T11:01:47.820Z",
-  "rebuilt_at": "2026-12-10T11:01:48.436Z",
+  "generated_at": "2026-12-10T23:01:47.458Z",
+  "rebuilt_at": "2026-12-10T23:01:48.109Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -29933,10 +29956,10 @@
           "5677",
           "9715"
         ],
-        "txns": 409,
+        "txns": 410,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-12-04"
+        "last_txn": "2026-12-10"
       },
       {
         "nickname": "zillow",
@@ -29946,10 +29969,10 @@
         "masks": [
           "4351"
         ],
-        "txns": 9,
+        "txns": 10,
         "pages": 1,
         "truncated": false,
-        "last_txn": "2026-11-10"
+        "last_txn": "2026-12-10"
       },
       {
         "nickname": "discover",
@@ -29985,19 +30008,19 @@
       "td (NO_ACCOUNTS)"
     ],
     "forced_refresh": [
-      "pnc",
       "discover",
       "zillow",
+      "pnc",
       "robin",
-      "wifebofa",
       "wf",
+      "wifebofa",
       "bofa"
     ],
     "refresh_errors": {
       "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1500,
+    "txns_fetched": 1502,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
