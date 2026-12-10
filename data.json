@@ -2,21 +2,21 @@
   "kpis": {
     "income": 8326.38,
     "income_period": "December 2026",
-    "true_outflows": 2800.62,
+    "true_outflows": 2974.05,
     "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
   },
   "accounts": {
     "bofa": {
-      "balance": 22548.94,
+      "balance": 22527.629999999997,
       "is_checking": true,
       "period_label": "Live",
       "payroll": 0,
       "outflows": 0
     },
     "wf": {
-      "balance": 1454.9,
+      "balance": 1628.33,
       "is_credit": true,
       "period_label": "Live",
       "wf_checking": 510.71
@@ -91,7 +91,7 @@
       "mask": "7309",
       "type": "depository",
       "subtype": "checking",
-      "balance": 4104.28,
+      "balance": 4082.97,
       "available": 4082.97,
       "is_credit": false,
       "is_loan": false,
@@ -147,8 +147,8 @@
       "mask": "9762",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 1454.9,
-      "available": 1344,
+      "balance": 1628.33,
+      "available": 1343,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -161,8 +161,8 @@
       "mask": "5961",
       "type": "depository",
       "subtype": "checking",
-      "balance": 615.42,
-      "available": 615.42,
+      "balance": 608.42,
+      "available": 608.42,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -310,10 +310,10 @@
     }
   ],
   "net_worth": {
-    "total_checking": 80106.5,
-    "total_credit": 2321.42,
+    "total_checking": 80078.19,
+    "total_credit": 2494.85,
     "total_loans": 384584.29,
-    "net": -306799.20999999996
+    "net": -307000.94999999995
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -324,12 +324,12 @@
     "by_month": []
   },
   "spending": {
-    "Entertainment": 4117.99,
+    "Entertainment": 4125.3,
     "Healthcare": 4918.129999999999,
     "Tech/Subs": 17199.510000000006,
     "Refund": -11835.699999999999,
     "Gas/Travel": 8729.72,
-    "Shopping": 27382.600000000002,
+    "Shopping": 27534.72,
     "Groceries": 6251.499999999999,
     "Restaurants": 5660.53,
     "Tax/Professional": 19427.67,
@@ -589,16 +589,7 @@
       "period_label": "October 2026"
     }
   ],
-  "pending_transactions": [
-    {
-      "date": "12-09",
-      "desc": "ACH HOLD PAYPAL PURCHASE ON 12/09",
-      "amount": 21.31,
-      "category": "Shopping",
-      "bank": "BofA",
-      "pending": true
-    }
-  ],
+  "pending_transactions": [],
   "detected_recurring": [
     {
       "desc": "ShopRite",
@@ -611,9 +602,9 @@
     {
       "desc": "Amazon",
       "category": "Shopping",
-      "count": 109,
+      "count": 111,
       "months": 12,
-      "avg_amount": 27.16,
+      "avg_amount": 28.23,
       "last_amount": 28.95
     },
     {
@@ -721,6 +712,14 @@
       "last_amount": 25
     },
     {
+      "desc": "Netflix",
+      "category": "Entertainment",
+      "count": 7,
+      "months": 7,
+      "avg_amount": 21.31,
+      "last_amount": 21.31
+    },
+    {
       "desc": "Dunkin'",
       "category": "Restaurants",
       "count": 10,
@@ -783,14 +782,6 @@
       "months": 6,
       "avg_amount": 27.16,
       "last_amount": 10.66
-    },
-    {
-      "desc": "Netflix",
-      "category": "Entertainment",
-      "count": 6,
-      "months": 6,
-      "avg_amount": 21.31,
-      "last_amount": 21.31
     },
     {
       "desc": "Planet Fitness",
@@ -1572,7 +1563,7 @@
       "income": 17291.08,
       "bofa_income": 17291.08,
       "td_income": 0,
-      "outflows": 5564.87,
+      "outflows": 5550.87,
       "xoom": 0,
       "investments": 0
     },
@@ -1582,7 +1573,7 @@
       "income": 8326.380000000001,
       "bofa_income": 8326.380000000001,
       "td_income": 0,
-      "outflows": 2800.62,
+      "outflows": 2974.05,
       "xoom": 0,
       "investments": 0
     }
@@ -9019,7 +9010,7 @@
       "period": "2026-11",
       "categories": {
         "Tech/Subs": 1721.66,
-        "Entertainment": 181.86,
+        "Entertainment": 167.86,
         "Healthcare": 211.25999999999996,
         "Insurance": 265.9,
         "Gas/Travel": 657.76,
@@ -9029,7 +9020,7 @@
         "Refund": -75.98,
         "Tax/Professional": 10.66
       },
-      "total": 5564.869999999999,
+      "total": 5550.869999999999,
       "transactions": [
         {
           "id": "YDE1KKBbaLt1rwnmzMa3hLnPR4A1mqCzNJDn8",
@@ -10220,20 +10211,6 @@
           "mask": "1345",
           "pending": false,
           "refund": false
-        },
-        {
-          "id": "rmOx5015oeI3Q3qxrKybcnOqYJRVgBHV01XEO",
-          "date": "11-26",
-          "desc": "Openart Ai",
-          "amount": 14,
-          "category": "Entertainment",
-          "city": null,
-          "state": null,
-          "bank": "Robinhood",
-          "account_id": "5MB5q7zqbKTgrg69ZA7muD1V9Od3wPU14MOok",
-          "mask": "1345",
-          "pending": false,
-          "refund": false
         }
       ]
     },
@@ -10242,14 +10219,14 @@
       "period": "2026-12",
       "categories": {
         "Tech/Subs": 1057.01,
-        "Shopping": 44.14,
+        "Entertainment": 933.8399999999999,
         "Healthcare": 291.2,
-        "Entertainment": 912.53,
         "Restaurants": 398.78999999999996,
+        "Shopping": 196.26000000000002,
         "Gas/Travel": 60.27,
         "Groceries": 36.68
       },
-      "total": 2800.6199999999994,
+      "total": 2974.0499999999997,
       "transactions": [
         {
           "id": "Mm41XXQDq0tj64Z9mPYpHVX0eB9AjZtpZ4vJE",
@@ -10308,11 +10285,11 @@
           "refund": false
         },
         {
-          "id": "8DZarr6Ojotkp0JwjB77TKZMZ73Z0mUv367KD",
+          "id": "g4EqooDdQrFEj7zdY9oLU0zkmpj8JDU8Yrv4d",
           "date": "12-09",
-          "desc": "ACH HOLD PAYPAL PURCHASE ON 12/09",
+          "desc": "Netflix",
           "amount": 21.31,
-          "category": "Shopping",
+          "category": "Entertainment",
           "city": null,
           "state": null,
           "bank": "BofA",
@@ -10441,6 +10418,34 @@
           "category": "Restaurants",
           "city": "Edison",
           "state": "NJ",
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "KqoBzxZvBKHo6DMMMXbbIzPk09g1LeF1J5rBq",
+          "date": "12-08",
+          "desc": "Amazon",
+          "amount": 162.78,
+          "category": "Shopping",
+          "city": null,
+          "state": null,
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "k1XLqN8xLosOjDvvv7rrF0K4LM8BJVH31dQAA",
+          "date": "12-08",
+          "desc": "Amazon",
+          "amount": 10.65,
+          "category": "Shopping",
+          "city": null,
+          "state": null,
           "bank": "Wells Fargo",
           "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
           "mask": "9762",
@@ -28107,8 +28112,8 @@
         "other_in": 0
       },
       "spent": {
-        "total": 13571.56,
-        "purchases": 5401.51,
+        "total": 13557.56,
+        "purchases": 5387.51,
         "refunds": 75.98,
         "loans": 4540.74,
         "fees": 88.25,
@@ -28126,7 +28131,7 @@
       "by_category": {
         "Bills & utilities": 771.01,
         "Sent to India": 2799.44,
-        "Entertainment": 181.86,
+        "Entertainment": 167.86,
         "Tech/Subs": 16.45,
         "Healthcare": 211.26,
         "Insurance": 265.9,
@@ -28990,15 +28995,6 @@
           "k": "9762"
         },
         {
-          "id": "rmOx5015oeI3Q3qxrKybcnOqYJRVgBHV01XEO",
-          "d": "11-26",
-          "n": "Openart Ai",
-          "a": 14,
-          "g": "Entertainment",
-          "b": "Robinhood",
-          "k": "1345"
-        },
-        {
           "id": "m5EAOOyXQZtYzNBAmw6AU04aMYny8ntBwRDrY",
           "d": "11-27",
           "n": "Tropicana Atlantic City",
@@ -29229,11 +29225,11 @@
         "other_in": 40.71
       },
       "spent": {
-        "total": 4568.3,
-        "purchases": 2779.31,
+        "total": 4770.04,
+        "purchases": 2974.05,
         "refunds": 0,
         "loans": 0,
-        "fees": 0,
+        "fees": 7,
         "zelle_out": 16,
         "other_out": 0,
         "india": 1772.99
@@ -29248,16 +29244,23 @@
       "by_category": {
         "Bills & utilities": 514.01,
         "Sent to India": 1772.99,
+        "Entertainment": 933.84,
         "Kids": 834.2,
-        "Entertainment": 912.53,
         "Restaurants": 398.79,
-        "Shopping": 22.83,
+        "Shopping": 196.26,
         "Gas/Travel": 60.27,
         "Zelle to people": 16,
         "Groceries": 36.68
       },
       "ai": {},
-      "fees": [],
+      "fees": [
+        {
+          "date": "2026-12-10",
+          "desc": "MONTHLY SERVICE CHARGE VR",
+          "amount": 7,
+          "label": "maintenance"
+        }
+      ],
       "big": [],
       "unmatched": [
         {
@@ -29506,10 +29509,46 @@
           "g": "Sent to India",
           "b": "BofA",
           "k": "7309"
+        },
+        {
+          "id": "KqoBzxZvBKHo6DMMMXbbIzPk09g1LeF1J5rBq",
+          "d": "12-08",
+          "n": "Amazon",
+          "a": 162.78,
+          "g": "Shopping",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
+          "id": "k1XLqN8xLosOjDvvv7rrF0K4LM8BJVH31dQAA",
+          "d": "12-08",
+          "n": "Amazon",
+          "a": 10.65,
+          "g": "Shopping",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
+          "id": "g4EqooDdQrFEj7zdY9oLU0zkmpj8JDU8Yrv4d",
+          "d": "12-09",
+          "n": "Netflix",
+          "a": 21.31,
+          "g": "Entertainment",
+          "b": "BofA",
+          "k": "7309"
+        },
+        {
+          "id": "YVbM970XpqCg98ErkQPgfQNoPnQObAszpXLBn",
+          "d": "12-10",
+          "n": "MONTHLY SERVICE CHARGE VR",
+          "a": 7,
+          "g": "Bank & card fees",
+          "b": "PNC",
+          "k": "5961"
         }
       ],
       "tx_moved": [],
-      "days": 9,
+      "days": 10,
       "days_in_month": 31
     }
   },
@@ -29679,7 +29718,7 @@
       "nickname": "wf",
       "name": "WELLS FARGO ACTIVE CASH VISA CARD ...9762",
       "mask": "9762",
-      "balance": 1454.9,
+      "balance": 1628.33,
       "limit": 3000,
       "payments": [
         {
@@ -29730,7 +29769,7 @@
       "statement_date": "2026-12-02",
       "statement_date_estimated": true,
       "paid_since_statement": 0,
-      "remaining_due": 1454.9
+      "remaining_due": 1628.33
     },
     {
       "bank": "BofA",
@@ -29814,8 +29853,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-09T23:01:47.613Z",
-  "rebuilt_at": "2026-12-09T23:01:48.275Z",
+  "generated_at": "2026-12-10T11:01:47.820Z",
+  "rebuilt_at": "2026-12-10T11:01:48.436Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -29858,10 +29897,10 @@
           "8036",
           "9762"
         ],
-        "txns": 669,
+        "txns": 671,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-12-05"
+        "last_txn": "2026-12-08"
       },
       {
         "nickname": "pnc",
@@ -29871,10 +29910,10 @@
         "masks": [
           "5961"
         ],
-        "txns": 17,
+        "txns": 18,
         "pages": 1,
         "truncated": false,
-        "last_txn": "2026-12-01"
+        "last_txn": "2026-12-10"
       },
       {
         "nickname": "td",
@@ -29936,7 +29975,7 @@
           "7397",
           "7724"
         ],
-        "txns": 93,
+        "txns": 92,
         "pages": 1,
         "truncated": false,
         "last_txn": "2026-12-06"
@@ -29949,16 +29988,16 @@
       "pnc",
       "discover",
       "zillow",
-      "wifebofa",
       "robin",
-      "bofa",
-      "wf"
+      "wifebofa",
+      "wf",
+      "bofa"
     ],
     "refresh_errors": {
       "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1498,
+    "txns_fetched": 1500,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
