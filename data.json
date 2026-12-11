@@ -2,7 +2,7 @@
   "kpis": {
     "income": 8326.38,
     "income_period": "December 2026",
-    "true_outflows": 3048.1,
+    "true_outflows": 3238.03,
     "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
@@ -148,7 +148,7 @@
       "type": "credit",
       "subtype": "credit card",
       "balance": 1656.63,
-      "available": 1322,
+      "available": 1279,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -287,7 +287,7 @@
       "mask": "7397",
       "type": "investment",
       "subtype": "crypto exchange",
-      "balance": 11.3,
+      "balance": 11.01,
       "available": null,
       "is_credit": false,
       "is_loan": false,
@@ -301,8 +301,8 @@
       "mask": "7724",
       "type": "investment",
       "subtype": "brokerage",
-      "balance": 54780.76,
-      "available": 14236.24,
+      "balance": 55470.48,
+      "available": 6706.48,
       "is_credit": false,
       "is_loan": false,
       "is_checking": false,
@@ -310,10 +310,10 @@
     }
   ],
   "net_worth": {
-    "total_checking": 78427.52,
+    "total_checking": 79117.24,
     "total_credit": 2523.15,
     "total_loans": 384060.32,
-    "net": -308155.95
+    "net": -307466.23
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -326,11 +326,11 @@
   "spending": {
     "Entertainment": 4125.3,
     "Healthcare": 4918.429999999999,
-    "Tech/Subs": 17227.510000000006,
+    "Tech/Subs": 17310.260000000006,
     "Refund": -11835.699999999999,
     "Gas/Travel": 8729.72,
     "Shopping": 27534.72,
-    "Groceries": 6297.249999999999,
+    "Groceries": 6404.429999999999,
     "Restaurants": 5660.53,
     "Tax/Professional": 19427.67,
     "Insurance": 496.64
@@ -597,6 +597,22 @@
       "category": "Groceries",
       "bank": "BofA",
       "pending": true
+    },
+    {
+      "date": "12-11",
+      "desc": "Patel Brothers",
+      "amount": 107.18,
+      "category": "Groceries",
+      "bank": "BofA",
+      "pending": true
+    },
+    {
+      "date": "12-11",
+      "desc": "Oil Xpress",
+      "amount": 82.75,
+      "category": "Tech/Subs",
+      "bank": "BofA",
+      "pending": true
     }
   ],
   "detected_recurring": [
@@ -699,9 +715,9 @@
     {
       "desc": "Patel Brothers",
       "category": "Groceries",
-      "count": 10,
-      "months": 7,
-      "avg_amount": 111.82,
+      "count": 11,
+      "months": 8,
+      "avg_amount": 111.4,
       "last_amount": 82.65
     },
     {
@@ -1582,7 +1598,7 @@
       "income": 8326.380000000001,
       "bofa_income": 8326.380000000001,
       "td_income": 0,
-      "outflows": 3048.1,
+      "outflows": 3238.03,
       "xoom": 0,
       "investments": 0
     }
@@ -10227,15 +10243,15 @@
       "label": "December 2026",
       "period": "2026-12",
       "categories": {
-        "Tech/Subs": 1085.01,
+        "Tech/Subs": 1167.76,
         "Entertainment": 933.8399999999999,
         "Healthcare": 291.5,
         "Restaurants": 398.78999999999996,
         "Shopping": 196.26000000000002,
         "Gas/Travel": 60.27,
-        "Groceries": 82.43
+        "Groceries": 189.61
       },
-      "total": 3048.1,
+      "total": 3238.0299999999997,
       "transactions": [
         {
           "id": "Mm41XXQDq0tj64Z9mPYpHVX0eB9AjZtpZ4vJE",
@@ -10565,6 +10581,34 @@
           "desc": "Deccan Halal Mart",
           "amount": 45.75,
           "category": "Groceries",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
+          "mask": "2776",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "jzaYm3op6KumdBLYLdvztLYR3V0egNIeZ4EVA",
+          "date": "12-11",
+          "desc": "Patel Brothers",
+          "amount": 107.18,
+          "category": "Groceries",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
+          "mask": "2776",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "rLBqer4pyaswRPrxrR19FvzZXqb6J5UVZyoJ1",
+          "date": "12-11",
+          "desc": "Oil Xpress",
+          "amount": 82.75,
+          "category": "Tech/Subs",
           "city": null,
           "state": null,
           "bank": "BofA",
@@ -29924,8 +29968,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-11T11:01:50.610Z",
-  "rebuilt_at": "2026-12-11T11:01:51.225Z",
+  "generated_at": "2026-12-11T23:01:48.865Z",
+  "rebuilt_at": "2026-12-11T23:01:49.547Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -30004,10 +30048,10 @@
           "5677",
           "9715"
         ],
-        "txns": 410,
+        "txns": 412,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-12-10"
+        "last_txn": "2026-12-11"
       },
       {
         "nickname": "zillow",
@@ -30060,15 +30104,15 @@
       "discover",
       "zillow",
       "robin",
-      "bofa",
       "wifebofa",
+      "bofa",
       "wf"
     ],
     "refresh_errors": {
       "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1505,
+    "txns_fetched": 1507,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
