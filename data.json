@@ -2,7 +2,7 @@
   "kpis": {
     "income": 8326.38,
     "income_period": "December 2026",
-    "true_outflows": 3019.8,
+    "true_outflows": 3048.1,
     "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
@@ -16,7 +16,7 @@
       "outflows": 0
     },
     "wf": {
-      "balance": 1628.33,
+      "balance": 1656.63,
       "is_credit": true,
       "period_label": "Live",
       "wf_checking": 510.71
@@ -92,7 +92,7 @@
       "type": "depository",
       "subtype": "checking",
       "balance": 4082.97,
-      "available": 4082.97,
+      "available": 3982.97,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -147,8 +147,8 @@
       "mask": "9762",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 1628.33,
-      "available": 1323,
+      "balance": 1656.63,
+      "available": 1322,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -311,9 +311,9 @@
   ],
   "net_worth": {
     "total_checking": 78427.52,
-    "total_credit": 2494.85,
+    "total_credit": 2523.15,
     "total_loans": 384060.32,
-    "net": -308127.65
+    "net": -308155.95
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -325,8 +325,8 @@
   },
   "spending": {
     "Entertainment": 4125.3,
-    "Healthcare": 4918.129999999999,
-    "Tech/Subs": 17199.510000000006,
+    "Healthcare": 4918.429999999999,
+    "Tech/Subs": 17227.510000000006,
     "Refund": -11835.699999999999,
     "Gas/Travel": 8729.72,
     "Shopping": 27534.72,
@@ -641,6 +641,14 @@
       "last_amount": 20.09
     },
     {
+      "desc": "Walgreens",
+      "category": "Healthcare",
+      "count": 26,
+      "months": 11,
+      "avg_amount": 30.02,
+      "last_amount": 3.26
+    },
+    {
       "desc": "Big Blue Swim School",
       "category": "Tech/Subs",
       "count": 12,
@@ -655,14 +663,6 @@
       "months": 10,
       "avg_amount": 35.18,
       "last_amount": 35.18
-    },
-    {
-      "desc": "Walgreens",
-      "category": "Healthcare",
-      "count": 25,
-      "months": 10,
-      "avg_amount": 31.21,
-      "last_amount": 3.26
     },
     {
       "desc": "Google One",
@@ -1582,7 +1582,7 @@
       "income": 8326.380000000001,
       "bofa_income": 8326.380000000001,
       "td_income": 0,
-      "outflows": 3019.8,
+      "outflows": 3048.1,
       "xoom": 0,
       "investments": 0
     }
@@ -10227,15 +10227,15 @@
       "label": "December 2026",
       "period": "2026-12",
       "categories": {
-        "Tech/Subs": 1057.01,
+        "Tech/Subs": 1085.01,
         "Entertainment": 933.8399999999999,
-        "Healthcare": 291.2,
+        "Healthcare": 291.5,
         "Restaurants": 398.78999999999996,
         "Shopping": 196.26000000000002,
         "Gas/Travel": 60.27,
         "Groceries": 82.43
       },
-      "total": 3019.7999999999997,
+      "total": 3048.1,
       "transactions": [
         {
           "id": "Mm41XXQDq0tj64Z9mPYpHVX0eB9AjZtpZ4vJE",
@@ -10455,6 +10455,34 @@
           "category": "Shopping",
           "city": null,
           "state": null,
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "QAovzx95vrSN31kkk6zOfPzYAyJwzPH9VMB10",
+          "date": "12-09",
+          "desc": "KDS Consulting",
+          "amount": 28,
+          "category": "Tech/Subs",
+          "city": null,
+          "state": "NJ",
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "nBwPy9o6PqH86KZZZO9BF80EMnBR08FjKNPZd",
+          "date": "12-09",
+          "desc": "Walgreens",
+          "amount": 0.3,
+          "category": "Healthcare",
+          "city": "North Brunswick",
+          "state": "NJ",
           "bank": "Wells Fargo",
           "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
           "mask": "9762",
@@ -29248,8 +29276,8 @@
         "other_in": 40.71
       },
       "spent": {
-        "total": 4770.04,
-        "purchases": 2974.05,
+        "total": 4798.34,
+        "purchases": 3002.35,
         "refunds": 0,
         "loans": 0,
         "fees": 7,
@@ -29272,6 +29300,8 @@
         "Restaurants": 398.79,
         "Shopping": 196.26,
         "Gas/Travel": 60.27,
+        "Tech/Subs": 28,
+        "Healthcare": 0.3,
         "Zelle to people": 16,
         "Groceries": 36.68
       },
@@ -29561,6 +29591,24 @@
           "k": "7309"
         },
         {
+          "id": "QAovzx95vrSN31kkk6zOfPzYAyJwzPH9VMB10",
+          "d": "12-09",
+          "n": "KDS Consulting",
+          "a": 28,
+          "g": "Tech/Subs",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
+          "id": "nBwPy9o6PqH86KZZZO9BF80EMnBR08FjKNPZd",
+          "d": "12-09",
+          "n": "Walgreens",
+          "a": 0.3,
+          "g": "Healthcare",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
           "id": "YVbM970XpqCg98ErkQPgfQNoPnQObAszpXLBn",
           "d": "12-10",
           "n": "MONTHLY SERVICE CHARGE VR",
@@ -29571,7 +29619,7 @@
         }
       ],
       "tx_moved": [],
-      "days": 10,
+      "days": 11,
       "days_in_month": 31
     }
   },
@@ -29741,7 +29789,7 @@
       "nickname": "wf",
       "name": "WELLS FARGO ACTIVE CASH VISA CARD ...9762",
       "mask": "9762",
-      "balance": 1628.33,
+      "balance": 1656.63,
       "limit": 3000,
       "payments": [
         {
@@ -29792,7 +29840,7 @@
       "statement_date": "2026-12-02",
       "statement_date_estimated": true,
       "paid_since_statement": 0,
-      "remaining_due": 1628.33
+      "remaining_due": 1656.63
     },
     {
       "bank": "BofA",
@@ -29876,8 +29924,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-10T23:01:47.458Z",
-  "rebuilt_at": "2026-12-10T23:01:48.109Z",
+  "generated_at": "2026-12-11T11:01:50.610Z",
+  "rebuilt_at": "2026-12-11T11:01:51.225Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -29905,10 +29953,10 @@
           "7309",
           "8206"
         ],
-        "txns": 265,
+        "txns": 266,
         "pages": 1,
         "truncated": false,
-        "last_txn": "2026-12-09"
+        "last_txn": "2026-12-11"
       },
       {
         "nickname": "wf",
@@ -29920,10 +29968,10 @@
           "8036",
           "9762"
         ],
-        "txns": 671,
+        "txns": 673,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-12-08"
+        "last_txn": "2026-12-09"
       },
       {
         "nickname": "pnc",
@@ -30008,19 +30056,19 @@
       "td (NO_ACCOUNTS)"
     ],
     "forced_refresh": [
+      "pnc",
       "discover",
       "zillow",
-      "pnc",
       "robin",
-      "wf",
+      "bofa",
       "wifebofa",
-      "bofa"
+      "wf"
     ],
     "refresh_errors": {
       "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1502,
+    "txns_fetched": 1505,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
