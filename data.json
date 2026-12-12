@@ -2,7 +2,7 @@
   "kpis": {
     "income": 8326.38,
     "income_period": "December 2026",
-    "true_outflows": 3240.16,
+    "true_outflows": 3333.99,
     "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
@@ -64,7 +64,7 @@
       "type": "depository",
       "subtype": "checking",
       "balance": 22.63,
-      "available": 22.63,
+      "available": 1022.63,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -134,7 +134,7 @@
       "type": "credit",
       "subtype": "credit card",
       "balance": 0,
-      "available": 1000,
+      "available": 999,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -148,7 +148,7 @@
       "type": "credit",
       "subtype": "credit card",
       "balance": 1658.76,
-      "available": 1191,
+      "available": 151,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -176,7 +176,7 @@
       "type": "depository",
       "subtype": "checking",
       "balance": 22.63,
-      "available": 22.63,
+      "available": 1022.63,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -218,7 +218,7 @@
       "type": "depository",
       "subtype": "checking",
       "balance": 18196.51,
-      "available": 18196.51,
+      "available": 17196.51,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -274,7 +274,7 @@
       "type": "credit",
       "subtype": "credit card",
       "balance": 679.19,
-      "available": 9320,
+      "available": 9227,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -324,7 +324,7 @@
     "by_month": []
   },
   "spending": {
-    "Entertainment": 4125.3,
+    "Entertainment": 4219.129999999999,
     "Healthcare": 4918.429999999999,
     "Tech/Subs": 17310.260000000006,
     "Refund": -11835.699999999999,
@@ -604,6 +604,14 @@
       "amount": 82.75,
       "category": "Tech/Subs",
       "bank": "BofA",
+      "pending": true
+    },
+    {
+      "date": "12-12",
+      "desc": "Rock N Air Adventure Park",
+      "amount": 93.83,
+      "category": "Entertainment",
+      "bank": "Robinhood",
       "pending": true
     }
   ],
@@ -1590,7 +1598,7 @@
       "income": 8326.380000000001,
       "bofa_income": 8326.380000000001,
       "td_income": 0,
-      "outflows": 3240.16,
+      "outflows": 3333.99,
       "xoom": 0,
       "investments": 0
     }
@@ -10236,14 +10244,14 @@
       "period": "2026-12",
       "categories": {
         "Tech/Subs": 1167.76,
-        "Entertainment": 933.8399999999999,
+        "Entertainment": 1027.6699999999998,
         "Healthcare": 291.5,
         "Restaurants": 400.91999999999996,
         "Shopping": 196.26000000000002,
         "Gas/Travel": 60.27,
         "Groceries": 189.61
       },
-      "total": 3240.16,
+      "total": 3333.99,
       "transactions": [
         {
           "id": "Mm41XXQDq0tj64Z9mPYpHVX0eB9AjZtpZ4vJE",
@@ -10630,6 +10638,20 @@
           "amount": 197.79,
           "category": "Restaurants",
           "city": "Franklin Park",
+          "state": "NJ",
+          "bank": "Robinhood",
+          "account_id": "5MB5q7zqbKTgrg69ZA7muD1V9Od3wPU14MOok",
+          "mask": "1345",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "O1R5ZaoZeVCgagwdvyRqiB65m0bmazFpA68ry",
+          "date": "12-12",
+          "desc": "Rock N Air Adventure Park",
+          "amount": 93.83,
+          "category": "Entertainment",
+          "city": "East Brunswick",
           "state": "NJ",
           "bank": "Robinhood",
           "account_id": "5MB5q7zqbKTgrg69ZA7muD1V9Od3wPU14MOok",
@@ -30012,8 +30034,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-12T11:01:47.883Z",
-  "rebuilt_at": "2026-12-12T11:01:48.567Z",
+  "generated_at": "2026-12-12T23:01:46.492Z",
+  "rebuilt_at": "2026-12-12T23:01:47.155Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -30041,10 +30063,10 @@
           "7309",
           "8206"
         ],
-        "txns": 266,
+        "txns": 267,
         "pages": 1,
         "truncated": false,
-        "last_txn": "2026-12-11"
+        "last_txn": "2026-12-12"
       },
       {
         "nickname": "wf",
@@ -30092,10 +30114,10 @@
           "5677",
           "9715"
         ],
-        "txns": 412,
+        "txns": 414,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-12-11"
+        "last_txn": "2026-12-12"
       },
       {
         "nickname": "zillow",
@@ -30134,10 +30156,10 @@
           "7397",
           "7724"
         ],
-        "txns": 92,
+        "txns": 93,
         "pages": 1,
         "truncated": false,
-        "last_txn": "2026-12-06"
+        "last_txn": "2026-12-12"
       }
     ],
     "failed": [
@@ -30147,16 +30169,16 @@
       "pnc",
       "discover",
       "zillow",
+      "wifebofa",
       "robin",
       "bofa",
-      "wifebofa",
       "wf"
     ],
     "refresh_errors": {
       "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1508,
+    "txns_fetched": 1512,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
@@ -30165,7 +30187,7 @@
       "discover": "ADDITIONAL_CONSENT_REQUIRED",
       "robin": "ADDITIONAL_CONSENT_REQUIRED"
     },
-    "duplicates_removed": 29,
+    "duplicates_removed": 30,
     "duplicate_sample": [
       {
         "mask": "1739",
