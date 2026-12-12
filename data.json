@@ -2,21 +2,21 @@
   "kpis": {
     "income": 8326.38,
     "income_period": "December 2026",
-    "true_outflows": 3238.03,
+    "true_outflows": 3240.16,
     "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
   },
   "accounts": {
     "bofa": {
-      "balance": 22527.629999999997,
+      "balance": 22427.629999999997,
       "is_checking": true,
       "period_label": "Live",
       "payroll": 0,
       "outflows": 0
     },
     "wf": {
-      "balance": 1656.63,
+      "balance": 1658.76,
       "is_credit": true,
       "period_label": "Live",
       "wf_checking": 510.71
@@ -91,7 +91,7 @@
       "mask": "7309",
       "type": "depository",
       "subtype": "checking",
-      "balance": 4082.97,
+      "balance": 3982.97,
       "available": 3982.97,
       "is_credit": false,
       "is_loan": false,
@@ -147,8 +147,8 @@
       "mask": "9762",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 1656.63,
-      "available": 1279,
+      "balance": 1658.76,
+      "available": 1191,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -189,8 +189,8 @@
       "mask": "2776",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 187.33,
-      "available": 2012.67,
+      "balance": 233.08,
+      "available": 1966.92,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -310,10 +310,10 @@
     }
   ],
   "net_worth": {
-    "total_checking": 79117.24,
-    "total_credit": 2523.15,
+    "total_checking": 79017.24,
+    "total_credit": 2571.0299999999997,
     "total_loans": 384060.32,
-    "net": -307466.23
+    "net": -307614.11
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -331,7 +331,7 @@
     "Gas/Travel": 8729.72,
     "Shopping": 27534.72,
     "Groceries": 6404.429999999999,
-    "Restaurants": 5660.53,
+    "Restaurants": 5662.66,
     "Tax/Professional": 19427.67,
     "Insurance": 496.64
   },
@@ -590,14 +590,6 @@
     }
   ],
   "pending_transactions": [
-    {
-      "date": "12-10",
-      "desc": "Deccan Halal Mart",
-      "amount": 45.75,
-      "category": "Groceries",
-      "bank": "BofA",
-      "pending": true
-    },
     {
       "date": "12-11",
       "desc": "Patel Brothers",
@@ -1598,7 +1590,7 @@
       "income": 8326.380000000001,
       "bofa_income": 8326.380000000001,
       "td_income": 0,
-      "outflows": 3238.03,
+      "outflows": 3240.16,
       "xoom": 0,
       "investments": 0
     }
@@ -10246,12 +10238,12 @@
         "Tech/Subs": 1167.76,
         "Entertainment": 933.8399999999999,
         "Healthcare": 291.5,
-        "Restaurants": 398.78999999999996,
+        "Restaurants": 400.91999999999996,
         "Shopping": 196.26000000000002,
         "Gas/Travel": 60.27,
         "Groceries": 189.61
       },
-      "total": 3238.0299999999997,
+      "total": 3240.16,
       "transactions": [
         {
           "id": "Mm41XXQDq0tj64Z9mPYpHVX0eB9AjZtpZ4vJE",
@@ -10506,6 +10498,20 @@
           "refund": false
         },
         {
+          "id": "gwMnLy4znKsadAbbb5zqi5NRaxX8Kqc60QR68",
+          "date": "12-10",
+          "desc": "365 Retail Markets",
+          "amount": 2.13,
+          "category": "Restaurants",
+          "city": "Troy",
+          "state": "MI",
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
           "id": "K7KyXPmNBgCRMgyXyMzyF7QZNenZ75Tmoj67d",
           "date": "12-01",
           "desc": "Kumon",
@@ -10576,20 +10582,6 @@
           "refund": false
         },
         {
-          "id": "MVjkYBJRygcMbvkqkbxnhowDKQAJ4ZS0AvBB0",
-          "date": "12-10",
-          "desc": "Deccan Halal Mart",
-          "amount": 45.75,
-          "category": "Groceries",
-          "city": null,
-          "state": null,
-          "bank": "BofA",
-          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
-          "mask": "2776",
-          "pending": false,
-          "refund": false
-        },
-        {
           "id": "jzaYm3op6KumdBLYLdvztLYR3V0egNIeZ4EVA",
           "date": "12-11",
           "desc": "Patel Brothers",
@@ -10609,6 +10601,20 @@
           "desc": "Oil Xpress",
           "amount": 82.75,
           "category": "Tech/Subs",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
+          "mask": "2776",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "yyVve46pr1I08x1E18XahYwyJ9pVwLfR39QEJ",
+          "date": "12-11",
+          "desc": "Deccan Halal Mart",
+          "amount": 45.75,
+          "category": "Groceries",
           "city": null,
           "state": null,
           "bank": "BofA",
@@ -16855,6 +16861,16 @@
       "category": "Shopping",
       "city": null,
       "state": "MA",
+      "period": "2026-12",
+      "period_label": "December 2026"
+    },
+    {
+      "date": "12-10",
+      "desc": "365 Retail Markets",
+      "amount": 2.13,
+      "category": "Restaurants",
+      "city": "Troy",
+      "state": "MI",
       "period": "2026-12",
       "period_label": "December 2026"
     },
@@ -29320,8 +29336,8 @@
         "other_in": 40.71
       },
       "spent": {
-        "total": 4798.34,
-        "purchases": 3002.35,
+        "total": 4846.22,
+        "purchases": 3050.23,
         "refunds": 0,
         "loans": 0,
         "fees": 7,
@@ -29330,7 +29346,7 @@
         "india": 1772.99
       },
       "moved": {
-        "invested": 0
+        "invested": 100
       },
       "internal": {
         "count": 2,
@@ -29341,13 +29357,13 @@
         "Sent to India": 1772.99,
         "Entertainment": 933.84,
         "Kids": 834.2,
-        "Restaurants": 398.79,
+        "Restaurants": 400.92,
         "Shopping": 196.26,
         "Gas/Travel": 60.27,
         "Tech/Subs": 28,
         "Healthcare": 0.3,
         "Zelle to people": 16,
-        "Groceries": 36.68
+        "Groceries": 82.43
       },
       "ai": {},
       "fees": [
@@ -29653,6 +29669,15 @@
           "k": "9762"
         },
         {
+          "id": "gwMnLy4znKsadAbbb5zqi5NRaxX8Kqc60QR68",
+          "d": "12-10",
+          "n": "365 Retail Markets",
+          "a": 2.13,
+          "g": "Restaurants",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
           "id": "YVbM970XpqCg98ErkQPgfQNoPnQObAszpXLBn",
           "d": "12-10",
           "n": "MONTHLY SERVICE CHARGE VR",
@@ -29660,10 +29685,29 @@
           "g": "Bank & card fees",
           "b": "PNC",
           "k": "5961"
+        },
+        {
+          "id": "yyVve46pr1I08x1E18XahYwyJ9pVwLfR39QEJ",
+          "d": "12-11",
+          "n": "Deccan Halal Mart",
+          "a": 45.75,
+          "g": "Groceries",
+          "b": "BofA",
+          "k": "2776"
         }
       ],
-      "tx_moved": [],
-      "days": 11,
+      "tx_moved": [
+        {
+          "id": "XLEmyyqb46U9RdY16DyBSMwXade48xHzaokPx",
+          "d": "12-11",
+          "n": "Robinhood",
+          "a": 100,
+          "g": "To Robinhood",
+          "b": "BofA",
+          "k": "7309"
+        }
+      ],
+      "days": 12,
       "days_in_month": 31
     }
   },
@@ -29833,7 +29877,7 @@
       "nickname": "wf",
       "name": "WELLS FARGO ACTIVE CASH VISA CARD ...9762",
       "mask": "9762",
-      "balance": 1656.63,
+      "balance": 1658.76,
       "limit": 3000,
       "payments": [
         {
@@ -29884,14 +29928,14 @@
       "statement_date": "2026-12-02",
       "statement_date_estimated": true,
       "paid_since_statement": 0,
-      "remaining_due": 1656.63
+      "remaining_due": 1658.76
     },
     {
       "bank": "BofA",
       "nickname": "wifebofa",
       "name": "Customized Cash Rewards Visa Signature",
       "mask": "2776",
-      "balance": 187.33,
+      "balance": 233.08,
       "limit": 2200,
       "payments": [
         {
@@ -29942,7 +29986,7 @@
       "statement_date": "2026-12-03",
       "statement_date_estimated": true,
       "paid_since_statement": 0,
-      "remaining_due": 187.33
+      "remaining_due": 233.08
     },
     {
       "bank": "Discover",
@@ -29968,8 +30012,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-11T23:01:48.865Z",
-  "rebuilt_at": "2026-12-11T23:01:49.547Z",
+  "generated_at": "2026-12-12T11:01:47.883Z",
+  "rebuilt_at": "2026-12-12T11:01:48.567Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -30012,10 +30056,10 @@
           "8036",
           "9762"
         ],
-        "txns": 673,
+        "txns": 674,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-12-09"
+        "last_txn": "2026-12-10"
       },
       {
         "nickname": "pnc",
@@ -30104,15 +30148,15 @@
       "discover",
       "zillow",
       "robin",
-      "wifebofa",
       "bofa",
+      "wifebofa",
       "wf"
     ],
     "refresh_errors": {
       "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1507,
+    "txns_fetched": 1508,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
