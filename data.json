@@ -189,8 +189,8 @@
       "mask": "2776",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 233.08,
-      "available": 1966.92,
+      "balance": 315.83,
+      "available": 1884.17,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -311,9 +311,9 @@
   ],
   "net_worth": {
     "total_checking": 79017.24,
-    "total_credit": 2571.0299999999997,
+    "total_credit": 2653.7799999999997,
     "total_loans": 384060.32,
-    "net": -307614.11
+    "net": -307696.86
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -595,14 +595,6 @@
       "desc": "Patel Brothers",
       "amount": 107.18,
       "category": "Groceries",
-      "bank": "BofA",
-      "pending": true
-    },
-    {
-      "date": "12-11",
-      "desc": "Oil Xpress",
-      "amount": 82.75,
-      "category": "Tech/Subs",
       "bank": "BofA",
       "pending": true
     },
@@ -10604,11 +10596,11 @@
           "refund": false
         },
         {
-          "id": "rLBqer4pyaswRPrxrR19FvzZXqb6J5UVZyoJ1",
+          "id": "yyVve46pr1I08x1E18XahYwyJ9pVwLfR39QEJ",
           "date": "12-11",
-          "desc": "Oil Xpress",
-          "amount": 82.75,
-          "category": "Tech/Subs",
+          "desc": "Deccan Halal Mart",
+          "amount": 45.75,
+          "category": "Groceries",
           "city": null,
           "state": null,
           "bank": "BofA",
@@ -10618,11 +10610,11 @@
           "refund": false
         },
         {
-          "id": "yyVve46pr1I08x1E18XahYwyJ9pVwLfR39QEJ",
-          "date": "12-11",
-          "desc": "Deccan Halal Mart",
-          "amount": 45.75,
-          "category": "Groceries",
+          "id": "9yER0xAqgDIqM0g8gMjjtppZEL4oZoIgvX7BQ",
+          "date": "12-12",
+          "desc": "Oil Xpress",
+          "amount": 82.75,
+          "category": "Tech/Subs",
           "city": null,
           "state": null,
           "bank": "BofA",
@@ -29358,8 +29350,8 @@
         "other_in": 40.71
       },
       "spent": {
-        "total": 4846.22,
-        "purchases": 3050.23,
+        "total": 4928.97,
+        "purchases": 3132.98,
         "refunds": 0,
         "loans": 0,
         "fees": 7,
@@ -29382,7 +29374,7 @@
         "Restaurants": 400.92,
         "Shopping": 196.26,
         "Gas/Travel": 60.27,
-        "Tech/Subs": 28,
+        "Tech/Subs": 110.75,
         "Healthcare": 0.3,
         "Zelle to people": 16,
         "Groceries": 82.43
@@ -29716,6 +29708,15 @@
           "g": "Groceries",
           "b": "BofA",
           "k": "2776"
+        },
+        {
+          "id": "9yER0xAqgDIqM0g8gMjjtppZEL4oZoIgvX7BQ",
+          "d": "12-12",
+          "n": "Oil Xpress",
+          "a": 82.75,
+          "g": "Tech/Subs",
+          "b": "BofA",
+          "k": "2776"
         }
       ],
       "tx_moved": [
@@ -29729,64 +29730,11 @@
           "k": "7309"
         }
       ],
-      "days": 12,
+      "days": 13,
       "days_in_month": 31
     }
   },
   "cards": [
-    {
-      "bank": "Robinhood",
-      "nickname": "robin",
-      "name": "Robinhood Credit Card",
-      "mask": "1345",
-      "balance": 679.19,
-      "limit": 10000,
-      "payments": [
-        {
-          "date": "2026-11-22",
-          "amount": 25,
-          "pending": false
-        },
-        {
-          "date": "2026-10-27",
-          "amount": 1032.66,
-          "pending": false
-        },
-        {
-          "date": "2026-10-23",
-          "amount": 48,
-          "pending": false
-        },
-        {
-          "date": "2026-10-18",
-          "amount": 1030.41,
-          "pending": false
-        },
-        {
-          "date": "2026-10-14",
-          "amount": 36,
-          "pending": false
-        },
-        {
-          "date": "2026-08-29",
-          "amount": 2780.84,
-          "pending": false
-        },
-        {
-          "date": "2026-08-17",
-          "amount": 146.05,
-          "pending": false
-        }
-      ],
-      "source": "estimated",
-      "due_date": "2026-12-12",
-      "due_basis": "late fee on 2026-10-13 (posted the day after the due date)",
-      "due_estimated": true,
-      "statement_date": "2026-11-19",
-      "statement_date_estimated": true,
-      "paid_since_statement": 25,
-      "remaining_due": 679.19
-    },
     {
       "bank": "BofA",
       "nickname": "bofa",
@@ -29957,7 +29905,7 @@
       "nickname": "wifebofa",
       "name": "Customized Cash Rewards Visa Signature",
       "mask": "2776",
-      "balance": 233.08,
+      "balance": 315.83,
       "limit": 2200,
       "payments": [
         {
@@ -30008,7 +29956,60 @@
       "statement_date": "2026-12-03",
       "statement_date_estimated": true,
       "paid_since_statement": 0,
-      "remaining_due": 233.08
+      "remaining_due": 315.83
+    },
+    {
+      "bank": "Robinhood",
+      "nickname": "robin",
+      "name": "Robinhood Credit Card",
+      "mask": "1345",
+      "balance": 679.19,
+      "limit": 10000,
+      "payments": [
+        {
+          "date": "2026-11-22",
+          "amount": 25,
+          "pending": false
+        },
+        {
+          "date": "2026-10-27",
+          "amount": 1032.66,
+          "pending": false
+        },
+        {
+          "date": "2026-10-23",
+          "amount": 48,
+          "pending": false
+        },
+        {
+          "date": "2026-10-18",
+          "amount": 1030.41,
+          "pending": false
+        },
+        {
+          "date": "2026-10-14",
+          "amount": 36,
+          "pending": false
+        },
+        {
+          "date": "2026-08-29",
+          "amount": 2780.84,
+          "pending": false
+        },
+        {
+          "date": "2026-08-17",
+          "amount": 146.05,
+          "pending": false
+        }
+      ],
+      "source": "estimated",
+      "due_date": "2027-01-12",
+      "due_basis": "late fee on 2026-10-13 (posted the day after the due date)",
+      "due_estimated": true,
+      "statement_date": "2026-11-19",
+      "statement_date_estimated": true,
+      "paid_since_statement": 25,
+      "remaining_due": 679.19
     },
     {
       "bank": "Discover",
@@ -30034,8 +30035,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-12T23:01:46.492Z",
-  "rebuilt_at": "2026-12-12T23:01:47.155Z",
+  "generated_at": "2026-12-13T11:01:48.028Z",
+  "rebuilt_at": "2026-12-13T11:01:48.685Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -30169,8 +30170,8 @@
       "pnc",
       "discover",
       "zillow",
-      "wifebofa",
       "robin",
+      "wifebofa",
       "bofa",
       "wf"
     ],
