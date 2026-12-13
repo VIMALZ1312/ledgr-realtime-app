@@ -148,7 +148,7 @@
       "type": "credit",
       "subtype": "credit card",
       "balance": 1658.76,
-      "available": 151,
+      "available": 124,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -30035,8 +30035,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-13T11:01:48.028Z",
-  "rebuilt_at": "2026-12-13T11:01:48.685Z",
+  "generated_at": "2026-12-13T23:01:48.982Z",
+  "rebuilt_at": "2026-12-13T23:01:49.621Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
