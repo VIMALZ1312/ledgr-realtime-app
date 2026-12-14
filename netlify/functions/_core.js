@@ -360,17 +360,69 @@ function feeKind(n) {
 }
 const TRANSFERISH_RE =/TRANSFER|XFER|ZELLE|PAYMENT|PMT|AUTOPAY|DEPOSIT|ROBINHOOD|ONLINE BANKING|FUNDS/i;
 
-// Sharper buckets than categorize() for the things the insights talk about.
-function flowCategory(t) {
-  const n = (t.merchant_name || t.name || '').toUpperCase();
-  if (AI_RE.test(n)) return 'AI tools';
-  if (/KUMON|BEST BRAINS|BIG BLUE|SWIM SCHOOL|SCHOLASTIC|BRIGHTCHAMP|TUTOR|KIDS EVENT/.test(n)) return 'Kids';
-  if (/VERIZON|PSE&G|PSEG|PUBLIC SERVICE|OPTIMUM|TWP OF|TOWNSHIP OF|COMCAST|XFINITY|NJ NATURAL|T-MOBILE|AT&T|WATER|ELECTRIC/.test(n)) return 'Bills & utilities';
-  if ((t.personal_finance_category || {}).primary === 'RENT_AND_UTILITIES') return 'Bills & utilities';
-  if (/DOORDASH|UBER ?EATS|GRUBHUB|INSTACART|POSTMATES/.test(n)) return 'Food delivery';
-  if (/COVERED EXTERIOR|HOME DEPOT|LOWE'?S|CONTRACTOR|ROOFING|LIGHT INSTALLATION/.test(n)) return 'Home projects';
-  if (/FRAGOMEN|LAW |ATTORNEY|LEGAL|USCIS/.test(n)) return 'Legal/immigration';
-  return categorize(t) || 'Other';
+// ── SPENDING GROUPS (owner's scheme, Dec 2026) ───────────────────────────────
+// Amazon · TV & streaming · Groceries · Restaurants & food · Recurring (home
+// bills and subscriptions, never kids) · Kids · Mortgage · then smart groups
+// for the rest. Order matters: kids and TV are checked before Recurring so a
+// monthly Kumon or Netflix charge stays in its own group. The same regexes are
+// mirrored in index.html (flowCat) — keep the two in step.
+const KIDS_RE = /KUMON|BEST BRAINS|BIG BLUE|SWIM SCHOOL|SCHOLASTIC|BRIGHT ?CHAMPS?|TUTOR|KIDS EVENT|PRASAD|KAVI MUSIC|THE MUSIC SHOP|MARTIAL ARTS|DOJANG|ARTGHARAN|PUBLIC SCHOOLS|SCHOOLS ADMIN|COMMUNITYPASS/;
+const TV_RE = /NETFLIX|HULU|PRIME VIDEO|AMAZON PRIME|PRIMEVIDEO|DISNEY|HBO|MAX\.COM|PEACOCK|PARAMOUNT|SLING|YOUTUBE|SPOTIFY|ZEE5|SUN ?NXT|HOTSTAR|APPLE ?TV|\bKDS? CONSULT/;
+// Home bills and subscriptions the owner named, plus the steady ones seen in
+// the data. Anything else that charges every month is caught by the
+// repeated-charge pass at the end of buildCashflow.
+const HOME_RECURRING_RE = /VERIZON|VZWRLSS|PSE&G|PSEG|PUBLIC SERVICE|OPTIMUM|^RENAISSANCE( GREE.*)?$|HOA\b|TWP OF NORTH BRU|NORTH BRUNSWICK WATER|WATER (BILL|UTIL|DEPT)|KIA (MOTORS )?FIN|NETLI(FY)?\b|SIMPLISAFE|PLANET FITNESS|GOOGLE ONE|EVERWASH|^POLAR$|NOKIA|PROGRESSIVE|GEICO|ALLSTATE|MERCURY.*INS|COMCAST|XFINITY|NJ NATURAL|T-MOBILE|AT&T/;
+const GROCERY_RE = /SHOPRITE|PATIDAR|PATEL BROTHERS|COSTCO|TRADER JOE|WHOLE FOOD|ALDI|STOP & SHOP|FOOD BAZAAR|GARDEN FARM|APNA BAZA+R|BIG BAZAR|HALAL MART|H ?MART|WEGMANS|ACME|LIDL|INSTACART/;
+const FOOD_RE = /DOORDASH|UBER ?EATS|GRUBHUB|POSTMATES|RESTAURANT|ESMERALDA|TGI\s*FRIDAY|MCDONALD|BURGER|PIZZA|SUSHI|DINER|GRILL|KITCHEN|BISTRO|CAFE|TACO|BIRYANI|SPICE|BAKERY|BAKE SHOP|SWEETS|DUNKIN|STARBUCKS|CHIPOTLE|WINGSTOP|DOMINO|HOOTERS|BUBBLE ?TEA|BUNDT|BHAVAN|BIKANERVALA|CHOWPATTY|MESS\b|BREWING|BUY RITE|LIQUOR|WINE|VENDING|CONCESSI|HOT BREADS/;
+const GAS_CAR_RE = /MIRABITO|SHELL|\bBP\b|EXXON|GULF|SUNOCO|WAWA|LUKOIL|RACEWAY|VP RACING|GAS N GO|QUICKCHEK|FUEL|E-?ZPASS|EZPASS|DRIVEEZ|PARKING|PARKWHIZ|AUTO CENTER|OIL XPRESS|JIFFY|CAR WASH|MOTOR VEHICLE|NJ MVC/;
+const TRAVEL_FUN_RE = /EXPEDIA|HOTEL|MARRIOTT|HILTON|AIRBNB|AIRLINE|DELTA|UNITED AIR|JETBLUE|AVIS|HERTZ|ENTERPRISE RENT|UBER|LYFT|LIMOUSINE|FANTASY RIDE|TRAVEL|MUSEUM|STATE PARK|ADVENTURE|GREAT ADVENTURE|GREEK ?PEAK|WATKINS GLEN|HOPE LAKE|TAUGHANNOCK|CORNING|TROPICANA|CINEMA|THEATRE|THEATER|REGAL|AMC\b|BOWL|ARCADE/;
+const HEALTH_RE = /WALGREEN|CVS|RITE AID|PHARMACY|DRUGS|MEDICAL|URGENT CARE|PEDIATRIC|DENTAL|DENTIST|EYE CENTER|VISION|OPTOM|DOCTOR|HOSPITAL|SALON|BARBER|BEAUTY|PARLOR|YOGA|SPA\b/;
+const HOME_HELP_RE = /COVERED EXTERIOR|HOME DEPOT|LOWE'?S|CONTRACTOR|ROOFING|LIGHT INST|CLEANING|GUILLERMO|PLUMB|ELECTRICIAN|HANDYMAN|LANDSCAP/;
+const TEMPLE_GIFT_RE = /TEMPLE|DIWALI|POOJA|PUJA|FLOWERS|CHURCH|DONATION/;
+const LEGAL_RE = /FRAGOMEN|LAW |ATTORNEY|LEGAL|USCIS|VFS SERVICES/;
+
+// One transaction's group. zelle=true is a person-to-person payment: only
+// name-based groups apply there, the rest are "Zelle to people".
+function spendGroup(t, zelle = false) {
+  const n = (t.merchant_name || t.name || '').toUpperCase().trim();
+  const raw = (t.name || '').toUpperCase();
+  const both = n + ' | ' + raw;
+  const pfc = t.personal_finance_category || {};
+  const prim = pfc.primary || '', det = pfc.detailed || '';
+  if (KIDS_RE.test(both)) return 'Kids';
+  if (TV_RE.test(both)) return 'TV & streaming';
+  if (/ROCKET MORTGAGE|MORTGAGE/.test(both)) return 'Mortgage';
+  if (AI_RE.test(both) || HOME_RECURRING_RE.test(n) || HOME_RECURRING_RE.test(raw)) return 'Recurring';
+  if (LEGAL_RE.test(both)) return 'Legal & immigration';
+  if (HOME_HELP_RE.test(both)) return 'Home & help';
+  if (TEMPLE_GIFT_RE.test(both)) return 'Temple & gifts';
+  if (zelle) return 'Zelle to people';
+  if (/AMAZON|AMZN/.test(both)) return 'Amazon';
+  if (GROCERY_RE.test(both) || det.includes('GROCERIES') || det.includes('SUPERMARKET')) return 'Groceries';
+  if (FOOD_RE.test(both) || prim === 'FOOD_AND_DRINK') return 'Restaurants & food';
+  if (GAS_CAR_RE.test(both) || det.includes('GAS') && prim !== 'RENT_AND_UTILITIES' || det.includes('PARKING') || det.includes('TOLLS')) return 'Gas & car';
+  if (HEALTH_RE.test(both) || prim === 'MEDICAL' || prim === 'PERSONAL_CARE') return 'Health & personal care';
+  if (TRAVEL_FUN_RE.test(both) || prim === 'TRAVEL' || prim === 'ENTERTAINMENT' || det.includes('TAXIS') || det.includes('RIDE_SHARE')) return 'Travel & fun';
+  if (prim === 'RENT_AND_UTILITIES') return 'Recurring';
+  if (/TWP OF|TOWNSHIP OF|BOROUGH OF|COUNTY OF|STATE OF NJ|IRS|INTERNAL REVENUE|TURBO ?TAX|H&R BLOCK/.test(both) || prim === 'GOVERNMENT_AND_NON_PROFIT') return 'Taxes & govt';
+  if (prim === 'GENERAL_MERCHANDISE' || prim === 'HOME_IMPROVEMENT' || /TARGET|WALMART|MARSHALLS|TJ ?MAXX|ROSS|DOLLAR|BEST BUY|MACY|H&M|ZARA|SHEIN|TEMU|PETSMART|JEWEL/.test(both)) return 'Shopping';
+  const c = categorize(t);
+  if (c === 'Insurance') return 'Recurring';
+  if (c === 'Shopping' || c === 'Tech/Subs') return 'Shopping';
+  return 'Other';
+}
+// Kept under its old name: buildCashflow and the Zelle path call it.
+function flowCategory(t) { return spendGroup(t); }
+
+// Groups a steady monthly charge can be moved out of into "Recurring". Food,
+// groceries, Amazon, kids, TV, loans and money sent home never are.
+const CAN_RECUR = new Set(['Shopping', 'Health & personal care', 'Gas & car', 'Travel & fun', 'Other', 'Taxes & govt', 'Home & help', 'Zelle to people']);
+// Same merchant key as merchKey() in index.html: strip conf#/ids/digits.
+function merchantKey(name) {
+  return String(name || '').toLowerCase()
+    .replace(/conf#.*|des:.*|id:.*|indn:.*|web id.*/g, '')
+    .replace(/\d{3,}/g, '').replace(/[^a-z& ]/g, ' ').trim()
+    .split(/\s+/).slice(0, 5).join(' ');
 }
 
 const BANK_OF_NICK = {
@@ -430,6 +482,8 @@ function buildCashflow(accounts, transactions, months = 13) {
   // Every transaction behind a total, for the Insights tap-to-see-why popups:
   // d=MM-DD, n=name, a=amount (negative = reduces that total), g=group shown.
   const maskById = {}; accounts.forEach(a => { maskById[a.account_id] = a.mask || ''; });
+  // Loan payments keep their place in spent.loans; only the label differs.
+  const loanGroup = t => { const s = nameOf(t) + ' ' + (t.merchant_name || ''); return /KIA/i.test(s) ? 'Recurring' : /MORTGAGE|ROCKET/i.test(s) ? 'Mortgage' : 'Loans'; };
   const item = (m, list, t, g, sign = 1) => m[list].push({
     id: t.transaction_id, d: t.date.slice(5), n: (t.merchant_name || nameOf(t)).slice(0, 50), a: r2(sign * Math.abs(t.amount)), g,
     b: BANK_OF_NICK[t._nickname] || t._nickname || '', k: maskById[t.account_id] || '',
@@ -453,7 +507,7 @@ function buildCashflow(accounts, transactions, months = 13) {
 
     if (pair) {
       const otherKind = kindOf(pair);
-      if (t.amount > 0 && otherKind === 'loan') { m.spent.loans += amt; note(m, 'loan_items', t); item(m, 'tx_out', t, 'Home & car loans'); return; } // mortgage / car loan paid to a linked loan
+      if (t.amount > 0 && otherKind === 'loan') { m.spent.loans += amt; note(m, 'loan_items', t); item(m, 'tx_out', t, loanGroup(t)); return; } // mortgage / car loan paid to a linked loan
       if (t.amount > 0 && otherKind === 'investment') { m.moved.invested += amt; item(m, 'tx_moved', t, 'To Robinhood'); return; } // to Robinhood
       if (t.amount < 0 && otherKind === 'investment') { internal(); return; }              // cash back out of brokerage
       internal(); return;                                                                   // checking↔checking, card payments
@@ -481,7 +535,7 @@ function buildCashflow(accounts, transactions, months = 13) {
     // ── money leaving (checking or card) ──
     if (det.includes('CREDIT_CARD_PAYMENT') || (kind === 'depository' && CARD_PAY_RE.test(n) && !/ZELLE/.test(n))) { internal(); return; }
     if (prim === 'BANK_FEES' || det.includes('INTEREST_CHARGE') || FEE_RE.test(n)) { m.spent.fees += amt; note(m, 'fees', t, feeKind(n)); item(m, 'tx_out', t, 'Bank & card fees'); return; }
-    if (prim === 'LOAN_PAYMENTS') { m.spent.loans += amt; note(m, 'loan_items', t); item(m, 'tx_out', t, 'Home & car loans'); return; }
+    if (prim === 'LOAN_PAYMENTS') { m.spent.loans += amt; note(m, 'loan_items', t); item(m, 'tx_out', t, loanGroup(t)); return; }
     if (/ZELLE/.test(n) && SELF_NAME_RE.test(n)) { internal(); return; }
     if (OWN_XFER_RE.test(n)) { internal(); return; }
     // Money sent home to India counts as spending: it leaves the US budget for good.
@@ -489,9 +543,8 @@ function buildCashflow(accounts, transactions, months = 13) {
     if (det.includes('INVESTMENT') || /ROBINHOOD/.test(n)) { m.moved.invested += amt; item(m, 'tx_moved', t, 'To Robinhood'); return; }
     if (/ZELLE/.test(n)) {
       m.spent.zelle_out += amt;
-      // Keep a sharp bucket (Kids event, Home projects); otherwise "Zelle to people".
-      let c = flowCategory(t);
-      if (['Other', 'Tech/Subs', 'Shopping', 'Refund'].includes(c)) c = 'Zelle to people';
+      // Kids (cricket, music), home help, gifts keep their group; otherwise "Zelle to people".
+      const c = spendGroup(t, true);
       m.by_category[c] = (m.by_category[c] || 0) + amt;
       item(m, 'tx_out', t, c);
       if (amt >= 1000) note(m, 'big', t);
@@ -503,11 +556,12 @@ function buildCashflow(accounts, transactions, months = 13) {
     const cat = flowCategory(t);
     m.by_category[cat] = (m.by_category[cat] || 0) + amt;
     item(m, 'tx_out', t, cat);
-    if (cat === 'AI tools') { const k = (t.merchant_name || t.name || 'AI').trim(); m.ai[k] = (m.ai[k] || 0) + amt; }
+    if (AI_RE.test(n)) { const k = (t.merchant_name || t.name || 'AI').trim(); m.ai[k] = (m.ai[k] || 0) + amt; }
     if (amt >= 1000) note(m, 'big', t);
   });
 
   const todayStr = now.toISOString().slice(0, 10);
+  markRepeatedAsRecurring(out, periods, todayStr.slice(0, 7));
   periods.forEach(p => {
     const m = out[p];
     // A bounced payment undoes the loan payment of the same size. Any other
@@ -515,7 +569,7 @@ function buildCashflow(accounts, transactions, months = 13) {
     // so it stays internal rather than posing as a refund.
     m.bounced.forEach(b => {
       const i = m.loan_items.findIndex(l => !l.reversed && Math.abs(l.amount - b.amount) < 0.01);
-      if (i >= 0) { m.loan_items[i].reversed = true; m.spent.loans -= b.amount; m.tx_out.push({ d: b.date.slice(5), n: 'Bounced — returned by bank', a: -b.amount, g: 'Home & car loans' }); }
+      if (i >= 0) { m.loan_items[i].reversed = true; m.spent.loans -= b.amount; m.tx_out.push({ d: b.date.slice(5), n: 'Bounced — returned by bank', a: -b.amount, g: 'Mortgage' }); }
       else { m.internal.count++; m.internal.total += b.amount; }
     });
     m.income.total =m.income.salary + m.income.zelle_in + m.income.interest + m.income.other_in;
@@ -766,6 +820,41 @@ function applyHidden(accounts, transactions, hidden) {
   return { transactions: kept, removed: transactions.length - kept.length };
 }
 // Only the fields the build reads — the full Plaid objects are ~10x larger.
+// "Recurring" also takes anything charged in at least 3 of the last 4 full
+// months, at most twice a month, at a steady amount (each month within 25% of
+// the median) — Planet Fitness, iCloud, a cleaning service — as long as its
+// group could be a bill (see CAN_RECUR). Moves every charge of that merchant,
+// in every month, so the group's history is comparable month to month.
+function markRepeatedAsRecurring(out, periods, curPeriod) {
+  const last4 = periods.filter(p => p < curPeriod).slice(-4);
+  const seen = {};
+  last4.forEach(p => {
+    const per = {};
+    out[p].tx_out.forEach(x => {
+      if (x.a <= 0 || !CAN_RECUR.has(x.g)) return;
+      const k = merchantKey(x.n); if (!k) return;
+      const e = per[k] = per[k] || { amt: 0, n: 0 }; e.amt += x.a; e.n++;
+    });
+    Object.keys(per).forEach(k => { (seen[k] = seen[k] || []).push(per[k]); });
+  });
+  const keys = new Set();
+  Object.keys(seen).forEach(k => {
+    const h = seen[k]; if (h.length < 3 || h.some(e => e.n > 2)) return;
+    const s = h.map(e => e.amt).sort((a, b) => a - b), med = s[s.length >> 1];
+    if (h.filter(e => e.amt >= med * 0.75 && e.amt <= med * 1.25).length >= 3) keys.add(k);
+  });
+  if (!keys.size) return;
+  periods.forEach(p => out[p].tx_out.forEach(x => {
+    if (!CAN_RECUR.has(x.g) || !keys.has(merchantKey(x.n))) return;
+    const m = out[p];
+    if (m.by_category[x.g] != null) {
+      m.by_category[x.g] -= x.a; if (Math.abs(m.by_category[x.g]) < 0.005) delete m.by_category[x.g];
+      m.by_category.Recurring = (m.by_category.Recurring || 0) + x.a;
+    }
+    x.g = 'Recurring';
+  }));
+}
+
 function slimTxn(t) {
   return {
     transaction_id: t.transaction_id, pending_transaction_id: t.pending_transaction_id || null, account_id: t.account_id,
@@ -785,6 +874,7 @@ async function publishFromRaw(raw, hiddenNow) {
   const data = buildStructuredData(raw.accounts, deduped.transactions);
   try { data.cashflow = buildCashflow(raw.accounts, deduped.transactions); }
   catch (e) { console.error('cashflow build failed:', e); data.cashflow = null; } // never let insights break a sync
+  try { regroupMonthlySpending(data); } catch (e) { console.error('regroup failed:', e); }
   try { data.cards = buildCards(raw.accounts, deduped.transactions, raw.liabilities); }
   catch (e) { console.error('cards build failed:', e); data.cards = []; }
   data.hidden = hidden.map(h => ({ id: h.id, date: h.date, desc: h.desc, amount: h.amount, bank: h.bank, mask: h.mask, hidden_at: h.hidden_at }));
@@ -800,6 +890,26 @@ async function publishFromRaw(raw, hiddenNow) {
   await pushToGitHub(data);
   try { await dataStore().set('data.json', JSON.stringify(data)); } catch (e) { console.warn('Blobs data cache skipped:', e.message); }
   return data;
+}
+
+// monthly_spending (the Monthly Spend table, Search) used the old categorize()
+// names. Give each of its transactions the group the cashflow gave the same
+// Plaid id, or spendGroup() for ones the cashflow skipped, then re-total.
+function regroupMonthlySpending(data) {
+  const byId = {};
+  Object.values(data.cashflow || {}).forEach(m => (m.tx_out || []).forEach(x => { if (x.id) byId[x.id] = x.g; }));
+  const all = {};
+  Object.values(data.monthly_spending || {}).forEach(v => {
+    v.categories = {}; v.total = 0;
+    (v.transactions || []).forEach(t => {
+      if (t.amount < 0) t.category = 'Refund';
+      else t.category = byId[t.id] && byId[t.id] !== 'Refunds & cashback' ? byId[t.id] : spendGroup({ name: t.desc, merchant_name: t.desc });
+      if (t.amount > 0) { v.categories[t.category] = (v.categories[t.category] || 0) + t.amount; v.total += t.amount; }
+    });
+    Object.keys(v.categories).forEach(c => { v.categories[c] = Math.round(v.categories[c] * 100) / 100; all[c] = (all[c] || 0) + v.categories[c]; });
+    v.total = Math.round(v.total * 100) / 100;
+  });
+  data.spending = all;
 }
 
 async function loadRaw() {
@@ -966,4 +1076,4 @@ async function buildDataJson() {
   return { alerts, accounts_synced: allAccounts.length, transactions_synced: allTransactions.length, generated_at: data.generated_at };
 }
 
-module.exports = { requireKey, connectBlobs, plaid, Products, CountryCode, getTokens, saveToken, buildDataJson, dataStore, dedupeCrossItemTxns, buildCashflow, applyHidden, txnFingerprint, slimTxn, rebuildFromCache, setHidden, buildCards, sendAlerts, ntfy };
+module.exports = { spendGroup, regroupMonthlySpending, requireKey, connectBlobs, plaid, Products, CountryCode, getTokens, saveToken, buildDataJson, dataStore, dedupeCrossItemTxns, buildCashflow, applyHidden, txnFingerprint, slimTxn, rebuildFromCache, setHidden, buildCards, sendAlerts, ntfy };

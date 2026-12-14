@@ -46,6 +46,8 @@ body{background:var(--bg);color:var(--text);font-family:'IBM Plex Sans',sans-ser
 .relink-sub{display:block;color:var(--muted);font-size:10.5px;margin-top:2px;}
 .relink-btn{flex:0 0 auto;background:var(--red);color:#fff;border:none;border-radius:5px;padding:8px 12px;font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:600;cursor:pointer;white-space:nowrap;}
 .relink-btn:active{opacity:.75;}
+.relink-x{flex:0 0 auto;background:none;border:none;color:var(--muted);font-size:18px;line-height:1;padding:4px 6px;cursor:pointer;}
+.relink-x:hover{color:var(--text);}
 .topbar{display:none;position:sticky;top:0;z-index:200;height:52px;background:var(--surface);border-bottom:1px solid var(--border);align-items:center;padding:0 14px;gap:10px;}
 .t-logo{font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:17px;letter-spacing:2px;flex:1;}
 .t-logo span{color:var(--green);}
@@ -477,16 +479,22 @@ try {
     if(!localStorage.getItem('lgr_cat_overrides')) localStorage.setItem('lgr_cat_overrides', saved);
   }
 } catch(e) { console.warn('[LEDGR] Failed to load overrides:', e); }
-var ALL_CATS = ['Restaurants','Groceries','Amazon','Shopping','Gas/Travel','Kids','Entertainment','Subscription','Pharmacy','Healthcare','Insurance','Tax/Professional','Home Security','Religious','Other'];
+var ALL_CATS = ['Amazon','TV & streaming','Groceries','Restaurants & food','Recurring','Kids','Mortgage','Shopping','Gas & car','Travel & fun','Health & personal care','Home & help','Temple & gifts','Legal & immigration','Taxes & govt','Zelle to people','Other'];
+// Old category names (from before the Dec 2026 regroup) → new ones, for saved
+// edits and any data.json written by the old server code.
+var OLD_CAT_NAMES = { 'Restaurants':'Restaurants & food', 'Food delivery':'Restaurants & food', 'Gas/Travel':'Gas & car', 'Entertainment':'Travel & fun',
+  'Subscription':'Recurring', 'Tech/Subs':'Recurring', 'AI tools':'Recurring', 'Bills & utilities':'Recurring', 'Insurance':'Recurring', 'Home Security':'Recurring',
+  'Pharmacy':'Health & personal care', 'Healthcare':'Health & personal care', 'Tax/Professional':'Taxes & govt', 'Religious':'Temple & gifts',
+  'Home projects':'Home & help', 'Legal/immigration':'Legal & immigration', 'Home & car loans':'Mortgage' };
 var HOME_ST = ['NJ','NY','CT','PA','MA','MD','DE'];
 var BILLING = ['APPLE','AMAZON','AMZN','VZWRLSS','VERIZON','SIMPLISAFE','PAYPAL','NETFLIX','SPOTIFY','HULU','ZEE5','ANTHROPIC','CLAUDE','NORD','TURBOTAX','GOOGLE','COMCAST'];
 var BANK_SHORT = {'BofA':'BOA','Wells Fargo':'WF','TD Bank':'TD','Discover':'DISC','Robinhood':'RH','wifebofa':'BOA','myrobin':'RH'};
 var CAT_COLORS = {
   'Refund':'#00d084',
-  'Restaurants':'#ff8c42','Groceries':'#c8f060','Amazon':'#4da8ff','Shopping':'#a78bfa',
-  'Gas/Travel':'#67e8f9','Kids':'#60d0ff','Entertainment':'#c084fc','Subscription':'#818cf8','Subscription':'#818cf8',
-  'Pharmacy':'#34d399','Healthcare':'#10b981','Insurance':'#f5c518','Tax/Professional':'#f87171',
-  'Home Security':'#fb923c','Religious':'#e879f9','Other':'#6b6b80'
+  'Amazon':'#4da8ff','TV & streaming':'#c084fc','Groceries':'#c8f060','Restaurants & food':'#ff8c42',
+  'Recurring':'#818cf8','Kids':'#60d0ff','Mortgage':'#94a3b8','Shopping':'#a78bfa','Gas & car':'#67e8f9',
+  'Travel & fun':'#f472b6','Health & personal care':'#10b981','Home & help':'#fb923c','Temple & gifts':'#e879f9',
+  'Legal & immigration':'#f87171','Taxes & govt':'#f5c518','Zelle to people':'#fbbf24','Other':'#6b6b80'
 };
 var PAGES = [
   {id:'overview',  label:'Overview',  icon:'&#9672;'},
@@ -546,6 +554,7 @@ function applyOverrides(data) {
     (v.transactions || []).forEach(function(t) {
       // Key is desc only — applies GLOBALLY across all months and amounts
       var override = CAT_OVERRIDES[t.desc];
+      if(override && OLD_CAT_NAMES[override]) override = OLD_CAT_NAMES[override];
       if(override && override !== t.category) {
         v.categories[t.category] = (v.categories[t.category] || 0) - t.amount;
         if(v.categories[t.category] <= 0) delete v.categories[t.category];
@@ -783,23 +792,34 @@ function banksNeedingRelink() {
   });
   return out;
 }
+// Banks the owner closed the warning for (nickname → error code). Keyed by the
+// code too, so a different problem with the same bank shows up again.
+var RELINK_DISMISSED = {};
+try { RELINK_DISMISSED = JSON.parse(localStorage.getItem('lgr_relink_dismissed') || '{}'); } catch(e) {}
+function dismissRelink(nick, code) {
+  RELINK_DISMISSED[nick] = code;
+  try { localStorage.setItem('lgr_relink_dismissed', JSON.stringify(RELINK_DISMISSED)); } catch(e) {}
+  renderRelinkBanner();
+}
 function renderRelinkBanner() {
   var el = $('relink-banner');
   if (!el) return;
-  var broken = banksNeedingRelink();
+  var broken = banksNeedingRelink().filter(function(b){ return RELINK_DISMISSED[b.nickname] !== b.code; });
   if (!broken.length) { el.hidden = true; el.innerHTML = ''; return; }
   var html = '';
   broken.forEach(function(b) {
     var why = /LOGIN_REQUIRED|LOCKED|ACCESS_NOT_GRANTED|INVALID_ACCESS_TOKEN|ITEM_NOT_FOUND/i.test(b.code)
       ? 'needs you to log in again'
       : /PENDING/i.test(b.code) ? 'will stop updating unless you log in again'
+      : /NO_ACCOUNTS/i.test(b.code) ? 'has no open accounts (closed?)'
       : 'is not syncing (' + b.code + ')';
     var note = b.dead
       ? 'No balances or transactions from this bank until it is re-linked.'
       : 'Balances still load, but its transactions are going stale.';
     html += '<div class="relink-row"><div class="relink-txt"><b>&#9888; ' + bankLabelOf(b.nickname, b.nickname) + '</b> ' + why
       + '<span class="relink-sub">' + note + '</span></div>'
-      + '<button class="relink-btn" onclick="goRelink(\'' + b.nickname + '\')">Re-link now &rarr;</button></div>';
+      + '<button class="relink-btn" onclick="goRelink(\'' + b.nickname + '\')">Re-link now &rarr;</button>'
+      + '<button class="relink-x" title="Don\'t need it — hide this" aria-label="Dismiss" onclick="dismissRelink(\'' + b.nickname + '\',\'' + esc(b.code) + '\')">&times;</button></div>';
   });
   el.innerHTML = html;
   el.hidden = false;
@@ -961,10 +981,12 @@ function cleanDesc(d){
 // Same buckets as flowCategory() in _core.js, to tie a big charge to its category.
 function flowCat(desc){
   var n = String(desc||'').toUpperCase();
-  if(/OPENAI|CHATGPT|ANTHROPIC|CLAUDE|MIDJOURNEY|PERPLEXITY|CURSOR\b|COPILOT|GEMINI|AITUBO|ELEVENLABS|RUNWAYML|REPLIT|LOVABLE|SUNO\b|GROK|POE\.COM|CHARACTER\.AI|JASPER/.test(n)) return 'AI tools';
-  if(/KUMON|BEST BRAINS|BIG BLUE|SWIM SCHOOL|SCHOLASTIC|BRIGHTCHAMP|TUTOR|KIDS EVENT/.test(n)) return 'Kids';
-  if(/COVERED EXTERIOR|HOME DEPOT|LOWE'?S|CONTRACTOR|ROOFING|LIGHT INSTALLATION/.test(n)) return 'Home projects';
-  if(/FRAGOMEN|LAW |ATTORNEY|LEGAL|USCIS/.test(n)) return 'Legal/immigration';
+  if(/KUMON|BEST BRAINS|BIG BLUE|SWIM SCHOOL|SCHOLASTIC|BRIGHT ?CHAMPS?|TUTOR|KIDS EVENT|PRASAD|KAVI MUSIC|THE MUSIC SHOP|MARTIAL ARTS|DOJANG|ARTGHARAN/.test(n)) return 'Kids';
+  if(/NETFLIX|HULU|PRIME VIDEO|AMAZON PRIME|DISNEY|HBO|PEACOCK|PARAMOUNT|SLING|YOUTUBE|SPOTIFY|ZEE5|HOTSTAR|\bKDS? CONSULT/.test(n)) return 'TV & streaming';
+  if(/ROCKET MORTGAGE|MORTGAGE/.test(n)) return 'Mortgage';
+  if(/OPENAI|CHATGPT|ANTHROPIC|CLAUDE|MIDJOURNEY|PERPLEXITY|CURSOR\b|COPILOT|GEMINI|AITUBO|REPLIT|LOVABLE|VERIZON|PSE&G|PSEG|PUBLIC SERVICE|OPTIMUM|TWP OF NORTH BRU|KIA (MOTORS )?FIN|NETLIFY|SIMPLISAFE/.test(n)) return 'Recurring';
+  if(/COVERED EXTERIOR|HOME DEPOT|LOWE'?S|CONTRACTOR|ROOFING|LIGHT INST|CLEANING/.test(n)) return 'Home & help';
+  if(/FRAGOMEN|LAW |ATTORNEY|LEGAL|USCIS|VFS SERVICES/.test(n)) return 'Legal & immigration';
   return '';
 }
 
@@ -1006,8 +1028,9 @@ function setNotRecurring(key, on){
   try { localStorage.setItem('lgr_not_recurring', JSON.stringify(NOT_RECURRING)); } catch(e) {}
   render();
 }
-var LOOSE_RECURRING_GROUPS = { 'Bills & utilities':1, 'Kids':1, 'Bank & card fees':1 };
-var NOT_RECURRING_GROUPS = { 'Groceries':1, 'Restaurants':1, 'Food delivery':1, 'Gas/Travel':1, 'Shopping':1, 'Amazon':1, 'Sent to India':1, 'Refunds & cashback':1, 'Home projects':1 };
+var LOOSE_RECURRING_GROUPS = { 'Recurring':1, 'Kids':1, 'Bank & card fees':1 };
+var NOT_RECURRING_GROUPS = { 'Groceries':1, 'Restaurants & food':1, 'Gas & car':1, 'Shopping':1, 'Amazon':1, 'Sent to India':1, 'Refunds & cashback':1, 'Home & help':1, 'Travel & fun':1 };
+var LOAN_GROUPS = { 'Mortgage':1, 'Loans':1, 'Home & car loans':1 };
 function findRecurring(cf, hist){
   var seen = {};
   hist.forEach(function(p){
@@ -1015,7 +1038,7 @@ function findRecurring(cf, hist){
     (cf[p].tx_out||[]).forEach(function(x){
       if(x.a <= 0 || NOT_RECURRING_GROUPS[x.g]) return;
       var k = merchKey(x);
-      var e = byKey[k] = byKey[k] || { amt:0, n:0, day:+String(x.d).slice(3,5), loan: x.g === 'Home & car loans', bill: !!LOOSE_RECURRING_GROUPS[x.g] };
+      var e = byKey[k] = byKey[k] || { amt:0, n:0, day:+String(x.d).slice(3,5), loan: !!LOAN_GROUPS[x.g] || /KIA (MOTORS )?FIN/i.test(x.n || ''), bill: !!LOOSE_RECURRING_GROUPS[x.g] };
       e.amt += x.a; e.n++;
       e.name = x.n; e.b = x.b; e.k = x.k; e.g = x.g;   // latest name/account, for the by-date schedule
     });
@@ -1285,8 +1308,8 @@ function rcJump(d){
 // Whatever is left is unusual: a merchant never seen in the 5 months before,
 // or a known merchant charging far more than it ever has. Casinos, hotels,
 // flights and betting are always unusual the first time, whatever the size.
-var OBLIGATION_GROUPS = { 'Home & car loans':1, 'Bills & utilities':1, 'Sent to India':1, 'Insurance':1, 'Bank & card fees':1 };
-var EVERYDAY_GROUPS = { 'Groceries':1, 'Restaurants':1, 'Food delivery':1, 'Shopping':1, 'Amazon':1, 'Gas/Travel':1, 'Healthcare':1, 'Kids':1, 'Tech/Subs':1, 'AI tools':1, 'Entertainment':1 };
+var OBLIGATION_GROUPS = { 'Mortgage':1, 'Loans':1, 'Recurring':1, 'Sent to India':1, 'Legal & immigration':1, 'Bank & card fees':1 };
+var EVERYDAY_GROUPS = { 'Groceries':1, 'Restaurants & food':1, 'Shopping':1, 'Amazon':1, 'Gas & car':1, 'Health & personal care':1, 'Kids':1, 'TV & streaming':1, 'Travel & fun':1, 'Temple & gifts':1 };
 var LEISURE_RE = /CASINO|TROPICANA|BORGATA|HARRAH|CAESARS|BALLY'?S|HARD ROCK|GOLDEN NUGGET|RESORTS? (WORLD|CASINO)|ATLANTIC CITY|LAS VEGAS|DRAFTKINGS|FANDUEL|BETMGM|BET365|POKER|HOTEL|MARRIOTT|HILTON|HYATT|SHERATON|WESTIN|HOLIDAY INN|AIRBNB|VRBO|EXPEDIA|BOOKING\.COM|AIRLINE|DELTA AIR|UNITED AIR|AMERICAN AIR|JETBLUE|SPIRIT AIR|FRONTIER AIR|TICKETMASTER|STUBHUB|SEATGEEK/i;
 var GENERIC_WORDS = { zelle:1, payment:1, purchase:1, online:1, transfer:1, debit:1, card:1, checkcard:1, recurring:1, the:1 };
 function isZelleTx(x){ return x.g === 'Zelle to people' || /ZELLE/i.test(x.n || ''); }
@@ -2185,7 +2208,7 @@ function dayOf(x){ return parseInt(String(x.d).slice(3), 10) || 0; }
 // and names the merchant behind each big move: a one-off (never seen in the
 // previous 6 months), more orders/visits, or a bill that hasn't come yet.
 // A month still in progress is compared with the same days of last month.
-var FREQ_GROUPS = { 'Amazon':'orders', 'Shopping':'orders', 'Restaurants':'visits', 'Groceries':'trips', 'Food delivery':'orders', 'Gas/Travel':'fill-ups', 'Entertainment':'charges', 'Zelle to people':'payments', 'Sent to India':'transfers' };
+var FREQ_GROUPS = { 'Amazon':'orders', 'Shopping':'orders', 'Restaurants & food':'visits', 'Groceries':'trips', 'Gas & car':'fill-ups', 'Travel & fun':'charges', 'Zelle to people':'payments', 'Sent to India':'transfers' };
 function explainMonth(p){
   var cf = D.cashflow || {}, keys = Object.keys(cf).sort(), i = keys.indexOf(p);
   if(i < 1) return null;
@@ -2216,7 +2239,7 @@ function explainMonth(p){
       var nm = niceName(top.name), md = top.c - top.p;
       if(d > 0 && !top.pn && !seen[topK] && top.c >= 250) why = nm+' '+fmt(top.c)+(later[topK] ? ' · new, keeps coming' : ' · one-off');
       else if(d > 0 && !top.pn) why = nm+' '+fmt(top.c)+(top.cn > 1 ? ' ('+top.cn+'×)' : '');
-      else if(d < 0 && !top.cn) why = partial && g === 'Home & car loans' ? nm+' not paid yet' : 'no '+nm+' this month';
+      else if(d < 0 && !top.cn) why = partial && LOAN_GROUPS[g] ? nm+' not paid yet' : 'no '+nm+' this month';
       else if(FREQ_GROUPS[g] && Math.abs(a.length - b.length) >= 3 && Math.abs(md) < Math.abs(d) * 0.6) why = a.length+' '+FREQ_GROUPS[g]+' vs '+b.length+(Math.abs(md) >= 100 ? ' · '+nm+' '+(md > 0 ? '+' : '−')+fmtK(Math.abs(md)) : '');
       else why = nm+' '+(md > 0 ? '+' : '−')+fmt(Math.abs(md));
       if(Math.abs(md) < Math.abs(d) * 0.4 && FREQ_GROUPS[g] && a.length !== b.length) why = a.length+' '+FREQ_GROUPS[g]+' vs '+b.length+(Math.abs(md) >= 100 ? ' · '+nm+' '+(md > 0 ? '+' : '−')+fmtK(Math.abs(md)) : '');
@@ -2757,7 +2780,7 @@ function deduplicateData(data) {
       if(!seen[key]) { seen[key] = true; deduped.push(t); }
     });
     // Step 1b: Rename legacy categories
-  var CAT_RENAMES = {'Tech/Subs':'Subscription'};
+  var CAT_RENAMES = OLD_CAT_NAMES;
   deduped.forEach(function(t) {
     if(CAT_RENAMES[t.category]) t.category = CAT_RENAMES[t.category];
   });
