@@ -64,7 +64,7 @@
       "type": "depository",
       "subtype": "checking",
       "balance": 22.63,
-      "available": 1022.63,
+      "available": 22.63,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -92,7 +92,7 @@
       "type": "depository",
       "subtype": "checking",
       "balance": 3982.97,
-      "available": 3982.97,
+      "available": 5493.68,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -120,7 +120,7 @@
       "type": "depository",
       "subtype": "checking",
       "balance": 510.71,
-      "available": 510.71,
+      "available": null,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -176,7 +176,7 @@
       "type": "depository",
       "subtype": "checking",
       "balance": 22.63,
-      "available": 1022.63,
+      "available": 22.63,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -29730,7 +29730,7 @@
           "k": "7309"
         }
       ],
-      "days": 13,
+      "days": 14,
       "days_in_month": 31
     }
   },
@@ -30035,8 +30035,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-13T23:01:48.982Z",
-  "rebuilt_at": "2026-12-13T23:01:49.621Z",
+  "generated_at": "2026-12-14T01:49:25.662Z",
+  "rebuilt_at": "2026-12-14T01:49:26.293Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -30064,10 +30064,10 @@
           "7309",
           "8206"
         ],
-        "txns": 267,
+        "txns": 270,
         "pages": 1,
         "truncated": false,
-        "last_txn": "2026-12-12"
+        "last_txn": "2026-12-13"
       },
       {
         "nickname": "wf",
@@ -30079,10 +30079,10 @@
           "8036",
           "9762"
         ],
-        "txns": 674,
+        "txns": 675,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-12-10"
+        "last_txn": "2026-12-14"
       },
       {
         "nickname": "pnc",
@@ -30115,10 +30115,10 @@
           "5677",
           "9715"
         ],
-        "txns": 414,
+        "txns": 415,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-12-12"
+        "last_txn": "2026-12-13"
       },
       {
         "nickname": "zillow",
@@ -30179,7 +30179,7 @@
       "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1512,
+    "txns_fetched": 1517,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
@@ -30188,7 +30188,7 @@
       "discover": "ADDITIONAL_CONSENT_REQUIRED",
       "robin": "ADDITIONAL_CONSENT_REQUIRED"
     },
-    "duplicates_removed": 30,
+    "duplicates_removed": 31,
     "duplicate_sample": [
       {
         "mask": "1739",
