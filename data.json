@@ -30250,8 +30250,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-14T23:01:53.226Z",
-  "rebuilt_at": "2026-12-14T23:01:53.862Z",
+  "generated_at": "2026-12-14T23:32:07.957Z",
+  "rebuilt_at": "2026-12-14T23:32:08.580Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
