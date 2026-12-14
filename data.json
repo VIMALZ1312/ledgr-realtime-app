@@ -2,7 +2,7 @@
   "kpis": {
     "income": 8326.38,
     "income_period": "December 2026",
-    "true_outflows": 4476.01,
+    "true_outflows": 4532.3,
     "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
@@ -92,7 +92,7 @@
       "type": "depository",
       "subtype": "checking",
       "balance": 3982.97,
-      "available": 799.15,
+      "available": 779.15,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -273,8 +273,8 @@
       "mask": "1345",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 679.19,
-      "available": 9227,
+      "balance": 773.02,
+      "available": 9226,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -287,7 +287,7 @@
       "mask": "7397",
       "type": "investment",
       "subtype": "crypto exchange",
-      "balance": 11.01,
+      "balance": 10.88,
       "available": null,
       "is_credit": false,
       "is_loan": false,
@@ -301,7 +301,7 @@
       "mask": "7724",
       "type": "investment",
       "subtype": "brokerage",
-      "balance": 55470.48,
+      "balance": 54645.77,
       "available": 6706.48,
       "is_credit": false,
       "is_loan": false,
@@ -310,10 +310,10 @@
     }
   ],
   "net_worth": {
-    "total_checking": 79017.24,
-    "total_credit": 3845.91,
+    "total_checking": 78192.53,
+    "total_credit": 3939.74,
     "total_loans": 384060.32,
-    "net": -308888.99
+    "net": -309807.53
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -330,7 +330,7 @@
     "Refund": -11835.699999999999,
     "Gas/Travel": 8729.72,
     "Shopping": 27633.61,
-    "Groceries": 6404.429999999999,
+    "Groceries": 6460.719999999998,
     "Restaurants": 5728.7300000000005,
     "Tax/Professional": 19427.67,
     "Insurance": 496.64
@@ -607,11 +607,11 @@
       "pending": true
     },
     {
-      "date": "12-12",
-      "desc": "Rock N Air Adventure Park",
-      "amount": 93.83,
-      "category": "Entertainment",
-      "bank": "Robinhood",
+      "date": "12-14",
+      "desc": "ShopRite",
+      "amount": 56.29,
+      "category": "Groceries",
+      "bank": "BofA",
       "pending": true
     }
   ],
@@ -619,9 +619,9 @@
     {
       "desc": "ShopRite",
       "category": "Groceries",
-      "count": 31,
+      "count": 32,
       "months": 12,
-      "avg_amount": 31.61,
+      "avg_amount": 32.38,
       "last_amount": 58.97
     },
     {
@@ -1598,7 +1598,7 @@
       "income": 8326.380000000001,
       "bofa_income": 8326.380000000001,
       "td_income": 0,
-      "outflows": 4476.01,
+      "outflows": 4532.3,
       "xoom": 0,
       "investments": 0
     }
@@ -10249,9 +10249,9 @@
         "Healthcare": 291.5,
         "Restaurants": 466.99,
         "Gas/Travel": 60.27,
-        "Groceries": 189.61
+        "Groceries": 245.9
       },
-      "total": 4476.01,
+      "total": 4532.3,
       "transactions": [
         {
           "id": "Mm41XXQDq0tj64Z9mPYpHVX0eB9AjZtpZ4vJE",
@@ -10744,6 +10744,20 @@
           "refund": false
         },
         {
+          "id": "NOZAV3JRKmhZ9DAYA97RtZkXz0eBL6toKOgD8",
+          "date": "12-14",
+          "desc": "ShopRite",
+          "amount": 56.29,
+          "category": "Groceries",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
+          "mask": "2776",
+          "pending": false,
+          "refund": false
+        },
+        {
           "id": "RBp67wo7eEtByBDLrnvkCEqyAKdwrkHePe0Q5",
           "date": "12-06",
           "desc": "Hot Breads",
@@ -10758,7 +10772,7 @@
           "refund": false
         },
         {
-          "id": "O1R5ZaoZeVCgagwdvyRqiB65m0bmazFpA68ry",
+          "id": "BRJQYZpYe5UyqyP4w6dYH1n0PqZNVji3mMB73",
           "date": "12-12",
           "desc": "Rock N Air Adventure Park",
           "amount": 93.83,
@@ -29470,8 +29484,8 @@
         "other_in": 40.71
       },
       "spent": {
-        "total": 6121.1,
-        "purchases": 4261.15,
+        "total": 6214.93,
+        "purchases": 4354.98,
         "refunds": 0,
         "loans": 0,
         "fees": 7,
@@ -29489,7 +29503,7 @@
       "by_category": {
         "Bills & utilities": 514.01,
         "Sent to India": 1836.95,
-        "Entertainment": 1910.9,
+        "Entertainment": 2004.73,
         "Kids": 834.2,
         "Restaurants": 466.99,
         "Shopping": 281.3,
@@ -29909,6 +29923,15 @@
           "g": "Tech/Subs",
           "b": "BofA",
           "k": "2776"
+        },
+        {
+          "id": "BRJQYZpYe5UyqyP4w6dYH1n0PqZNVji3mMB73",
+          "d": "12-12",
+          "n": "Rock N Air Adventure Park",
+          "a": 93.83,
+          "g": "Entertainment",
+          "b": "Robinhood",
+          "k": "1345"
         }
       ],
       "tx_moved": [
@@ -30155,7 +30178,7 @@
       "nickname": "robin",
       "name": "Robinhood Credit Card",
       "mask": "1345",
-      "balance": 679.19,
+      "balance": 773.02,
       "limit": 10000,
       "payments": [
         {
@@ -30201,7 +30224,7 @@
       "statement_date": "2026-11-19",
       "statement_date_estimated": true,
       "paid_since_statement": 25,
-      "remaining_due": 679.19
+      "remaining_due": 773.02
     },
     {
       "bank": "Discover",
@@ -30227,8 +30250,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-14T11:01:49.927Z",
-  "rebuilt_at": "2026-12-14T11:01:50.574Z",
+  "generated_at": "2026-12-14T23:01:53.226Z",
+  "rebuilt_at": "2026-12-14T23:01:53.862Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -30256,7 +30279,7 @@
           "7309",
           "8206"
         ],
-        "txns": 274,
+        "txns": 275,
         "pages": 1,
         "truncated": false,
         "last_txn": "2026-12-14"
@@ -30307,10 +30330,10 @@
           "5677",
           "9715"
         ],
-        "txns": 415,
+        "txns": 416,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-12-13"
+        "last_txn": "2026-12-14"
       },
       {
         "nickname": "zillow",
@@ -30361,17 +30384,17 @@
     "forced_refresh": [
       "pnc",
       "discover",
-      "robin",
       "zillow",
+      "robin",
       "wifebofa",
-      "wf",
-      "bofa"
+      "bofa",
+      "wf"
     ],
     "refresh_errors": {
       "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1529,
+    "txns_fetched": 1531,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
