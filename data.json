@@ -287,7 +287,7 @@
       "mask": "7397",
       "type": "investment",
       "subtype": "crypto exchange",
-      "balance": 10.88,
+      "balance": 10.82,
       "available": null,
       "is_credit": false,
       "is_loan": false,
@@ -301,7 +301,7 @@
       "mask": "7724",
       "type": "investment",
       "subtype": "brokerage",
-      "balance": 54645.77,
+      "balance": 55016.93,
       "available": 6706.48,
       "is_credit": false,
       "is_loan": false,
@@ -310,10 +310,10 @@
     }
   ],
   "net_worth": {
-    "total_checking": 73478,
+    "total_checking": 73849.16,
     "total_credit": 4076.48,
     "total_loans": 384060.32,
-    "net": -314658.8
+    "net": -314287.64
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -30410,8 +30410,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-15T11:01:51.372Z",
-  "rebuilt_at": "2026-12-15T11:01:51.999Z",
+  "generated_at": "2026-12-15T23:01:51.546Z",
+  "rebuilt_at": "2026-12-15T23:01:52.217Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -30546,8 +30546,8 @@
       "discover",
       "zillow",
       "robin",
-      "wifebofa",
       "bofa",
+      "wifebofa",
       "wf"
     ],
     "refresh_errors": {
