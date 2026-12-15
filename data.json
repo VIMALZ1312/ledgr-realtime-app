@@ -2,24 +2,24 @@
   "kpis": {
     "income": 8326.38,
     "income_period": "December 2026",
-    "true_outflows": 4532.3,
+    "true_outflows": 4577.84,
     "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
   },
   "accounts": {
     "bofa": {
-      "balance": 22427.629999999997,
+      "balance": 18223.809999999998,
       "is_checking": true,
       "period_label": "Live",
       "payroll": 0,
       "outflows": 0
     },
     "wf": {
-      "balance": 2850.89,
+      "balance": 2880.45,
       "is_credit": true,
       "period_label": "Live",
-      "wf_checking": 510.71
+      "wf_checking": 0
     },
     "td": {
       "balance": 0,
@@ -91,8 +91,8 @@
       "mask": "7309",
       "type": "depository",
       "subtype": "checking",
-      "balance": 3982.97,
-      "available": 779.15,
+      "balance": 779.15,
+      "available": 763.17,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -119,7 +119,7 @@
       "mask": "3068",
       "type": "depository",
       "subtype": "checking",
-      "balance": 510.71,
+      "balance": 0,
       "available": null,
       "is_credit": false,
       "is_loan": false,
@@ -133,8 +133,8 @@
       "mask": "8036",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 0,
-      "available": 999,
+      "balance": 1.99,
+      "available": 998,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -147,8 +147,8 @@
       "mask": "9762",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 2850.89,
-      "available": 122,
+      "balance": 2878.46,
+      "available": 121,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -189,8 +189,8 @@
       "mask": "2776",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 315.83,
-      "available": 1884.17,
+      "balance": 423.01,
+      "available": 1776.99,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -217,7 +217,7 @@
       "mask": "9715",
       "type": "depository",
       "subtype": "checking",
-      "balance": 18196.51,
+      "balance": 17196.51,
       "available": 17196.51,
       "is_credit": false,
       "is_loan": false,
@@ -310,10 +310,10 @@
     }
   ],
   "net_worth": {
-    "total_checking": 78192.53,
-    "total_credit": 3939.74,
+    "total_checking": 73478,
+    "total_credit": 4076.48,
     "total_loans": 384060.32,
-    "net": -309807.53
+    "net": -314658.8
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -324,21 +324,21 @@
     "by_month": []
   },
   "spending": {
-    "TV & streaming": 498.71000000000004,
-    "Recurring": 9951.56,
+    "TV & streaming": 512.5600000000001,
+    "Recurring": 9953.55,
     "Gas & car": 3217.1800000000003,
     "Travel & fun": 9745,
     "Shopping": 17056.12,
     "Amazon": 3560.1400000000003,
     "Kids": 8453.71,
     "Groceries": 9343.79,
-    "Restaurants & food": 5635.51,
+    "Restaurants & food": 5663.08,
     "Health & personal care": 3304.8300000000004,
     "Temple & gifts": 343.76,
     "Home & help": 1671.1299999999999,
     "Legal & immigration": 5096.13,
     "Zelle to people": 101,
-    "Other": 13.85,
+    "Other": 15.98,
     "Taxes & govt": 17896.32,
     "Bank & card fees": 13.23
   },
@@ -390,6 +390,12 @@
       "amount": 63,
       "period": "2026-11",
       "period_label": "November 2026"
+    },
+    {
+      "from": "payment from VIMALRAJ LOGANATHAN Conf# T22ZXC77J",
+      "amount": 510.71,
+      "period": "2026-12",
+      "period_label": "December 2026"
     },
     {
       "from": "FROM AHMED MOHAMMED ON 07/24 REF # BACAN9A28MWZ PHONE BILL FOR APRILJUNE2026",
@@ -598,18 +604,10 @@
   ],
   "pending_transactions": [
     {
-      "date": "12-14",
-      "desc": "ACH HOLD PAYPAL PURCHASE ON 12/14",
-      "amount": 13.85,
+      "date": "12-15",
+      "desc": "ACH HOLD PAYPAL PURCHASE ON 12/15",
+      "amount": 15.98,
       "category": "Shopping",
-      "bank": "BofA",
-      "pending": true
-    },
-    {
-      "date": "12-11",
-      "desc": "Patel Brothers",
-      "amount": 107.18,
-      "category": "Groceries",
       "bank": "BofA",
       "pending": true
     },
@@ -672,6 +670,14 @@
       "last_amount": 3.26
     },
     {
+      "desc": "Google One",
+      "category": "Entertainment",
+      "count": 12,
+      "months": 11,
+      "avg_amount": 2.24,
+      "last_amount": 1.99
+    },
+    {
       "desc": "Big Blue Swim School",
       "category": "Tech/Subs",
       "count": 12,
@@ -686,14 +692,6 @@
       "months": 10,
       "avg_amount": 35.18,
       "last_amount": 35.18
-    },
-    {
-      "desc": "Google One",
-      "category": "Entertainment",
-      "count": 11,
-      "months": 10,
-      "avg_amount": 2.26,
-      "last_amount": 1.99
     },
     {
       "desc": "Delight Big Bazar",
@@ -952,6 +950,14 @@
       "last_amount": 15
     },
     {
+      "desc": "Hulu",
+      "category": "Entertainment",
+      "count": 4,
+      "months": 4,
+      "avg_amount": 13.05,
+      "last_amount": 13.85
+    },
+    {
       "desc": "Nokia Of America Corpo",
       "category": "Shopping",
       "count": 4,
@@ -1126,14 +1132,6 @@
       "months": 3,
       "avg_amount": 14.95,
       "last_amount": 10.94
-    },
-    {
-      "desc": "Hulu",
-      "category": "Entertainment",
-      "count": 3,
-      "months": 3,
-      "avg_amount": 12.78,
-      "last_amount": 12.78
     },
     {
       "desc": "Vzn Br Cafe",
@@ -1605,7 +1603,7 @@
       "income": 8326.380000000001,
       "bofa_income": 8326.380000000001,
       "td_income": 0,
-      "outflows": 4532.3,
+      "outflows": 4577.84,
       "xoom": 0,
       "investments": 0
     }
@@ -10267,19 +10265,19 @@
       "label": "December 2026",
       "period": "2026-12",
       "categories": {
-        "Recurring": 574.28,
-        "TV & streaming": 49.31,
-        "Other": 13.85,
+        "Recurring": 576.27,
+        "TV & streaming": 63.16,
+        "Other": 15.98,
         "Kids": 834.2,
         "Travel & fun": 1983.42,
-        "Restaurants & food": 418.77,
+        "Restaurants & food": 446.34,
         "Groceries": 294.12,
         "Amazon": 245.13,
         "Shopping": 36.17,
         "Health & personal care": 0.3,
         "Gas & car": 82.75
       },
-      "total": 4532.3,
+      "total": 4577.84,
       "transactions": [
         {
           "id": "Mm41XXQDq0tj64Z9mPYpHVX0eB9AjZtpZ4vJE",
@@ -10352,11 +10350,25 @@
           "refund": false
         },
         {
-          "id": "d0pD88wqzvH5wmbAv38ouvrqrxqQMYFKzKBV3",
-          "date": "12-14",
-          "desc": "ACH HOLD PAYPAL PURCHASE ON 12/14",
-          "amount": 13.85,
+          "id": "AAPabb7DoLFLkOwXorYzUyMnJQZEVpcMM0B7O",
+          "date": "12-15",
+          "desc": "ACH HOLD PAYPAL PURCHASE ON 12/15",
+          "amount": 15.98,
           "category": "Other",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "jJEy77qLQxHNznaqxjJAhmEBM05B06iRRwaZd",
+          "mask": "7309",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "vdMawwY7XBCO7dnrYAKgsq7m5adMw9IVVj7QD",
+          "date": "12-14",
+          "desc": "Hulu",
+          "amount": 13.85,
+          "category": "TV & streaming",
           "city": null,
           "state": null,
           "bank": "BofA",
@@ -10660,6 +10672,34 @@
           "refund": false
         },
         {
+          "id": "pyLBkagDBXSKJjoooPXRiwvK99za36S35zxjx",
+          "date": "12-12",
+          "desc": "Google One",
+          "amount": 1.99,
+          "category": "Recurring",
+          "city": null,
+          "state": null,
+          "bank": "Wells Fargo",
+          "account_id": "dM5Ed30xEot9Ap000VOXuYRQY0X87ASg8Zep8",
+          "mask": "8036",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "Xx5JzwLjJkIB1Xggg3Y0IgE033Dw6eFdZqL8N",
+          "date": "12-14",
+          "desc": "Gong Cha",
+          "amount": 27.57,
+          "category": "Restaurants & food",
+          "city": null,
+          "state": "CA",
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
           "id": "K7KyXPmNBgCRMgyXyMzyF7QZNenZ75Tmoj67d",
           "date": "12-01",
           "desc": "Kumon",
@@ -10730,20 +10770,6 @@
           "refund": false
         },
         {
-          "id": "jzaYm3op6KumdBLYLdvztLYR3V0egNIeZ4EVA",
-          "date": "12-11",
-          "desc": "Patel Brothers",
-          "amount": 107.18,
-          "category": "Groceries",
-          "city": null,
-          "state": null,
-          "bank": "BofA",
-          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
-          "mask": "2776",
-          "pending": false,
-          "refund": false
-        },
-        {
           "id": "yyVve46pr1I08x1E18XahYwyJ9pVwLfR39QEJ",
           "date": "12-11",
           "desc": "Deccan Halal Mart",
@@ -10776,6 +10802,20 @@
           "date": "12-14",
           "desc": "ShopRite",
           "amount": 56.29,
+          "category": "Groceries",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
+          "mask": "2776",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "83zEvxkPmLhAbZm6mb91TKYN66AVr3txqvjbe",
+          "date": "12-14",
+          "desc": "Patel Brothers",
+          "amount": 107.18,
           "category": "Groceries",
           "city": null,
           "state": null,
@@ -17058,6 +17098,16 @@
       "category": "Restaurants",
       "city": "Troy",
       "state": "MI",
+      "period": "2026-12",
+      "period_label": "December 2026"
+    },
+    {
+      "date": "12-14",
+      "desc": "Gong Cha",
+      "amount": 27.57,
+      "category": "Restaurants",
+      "city": null,
+      "state": "CA",
       "period": "2026-12",
       "period_label": "December 2026"
     },
@@ -29524,12 +29574,12 @@
         "other_in": 40.71
       },
       "spent": {
-        "total": 6214.93,
-        "purchases": 4354.98,
+        "total": 10906.2,
+        "purchases": 4505.57,
         "refunds": 0,
-        "loans": 0,
+        "loans": 4100.68,
         "fees": 7,
-        "zelle_out": 16,
+        "zelle_out": 456,
         "other_out": 0,
         "india": 1836.95
       },
@@ -29537,22 +29587,22 @@
         "invested": 100
       },
       "internal": {
-        "count": 2,
-        "total": 176.83
+        "count": 9,
+        "total": 5358.25
       },
       "by_category": {
-        "Recurring": 574.28,
+        "Recurring": 576.27,
         "Sent to India": 1836.95,
-        "TV & streaming": 49.31,
-        "Kids": 834.2,
+        "TV & streaming": 63.16,
+        "Zelle to people": 36,
+        "Kids": 1254.2,
         "Travel & fun": 1983.42,
-        "Restaurants & food": 418.77,
-        "Groceries": 130.65,
+        "Restaurants & food": 446.34,
+        "Groceries": 237.83,
         "Amazon": 245.13,
         "Gas & car": 82.75,
         "Shopping": 36.17,
-        "Health & personal care": 0.3,
-        "Zelle to people": 16
+        "Health & personal care": 0.3
       },
       "ai": {},
       "fees": [
@@ -29573,7 +29623,13 @@
         }
       ],
       "refunds_big": [],
-      "loan_items": [],
+      "loan_items": [
+        {
+          "date": "2026-12-14",
+          "desc": "Rocket Mortgage",
+          "amount": 4100.68
+        }
+      ],
       "bounced": [],
       "tx_in": [
         {
@@ -29957,6 +30013,15 @@
           "k": "9762"
         },
         {
+          "id": "pyLBkagDBXSKJjoooPXRiwvK99za36S35zxjx",
+          "d": "12-12",
+          "n": "Google One",
+          "a": 1.99,
+          "g": "Recurring",
+          "b": "Wells Fargo",
+          "k": "8036"
+        },
+        {
           "id": "9yER0xAqgDIqM0g8gMjjtppZEL4oZoIgvX7BQ",
           "d": "12-12",
           "n": "Oil Xpress",
@@ -29973,6 +30038,60 @@
           "g": "Travel & fun",
           "b": "Robinhood",
           "k": "1345"
+        },
+        {
+          "id": "vdMawwY7XBCO7dnrYAKgsq7m5adMw9IVVj7QD",
+          "d": "12-14",
+          "n": "Hulu",
+          "a": 13.85,
+          "g": "TV & streaming",
+          "b": "BofA",
+          "k": "7309"
+        },
+        {
+          "id": "jJEy77qLQxHNznaqxj7dukNDKE5jo7feeXYLX",
+          "d": "12-14",
+          "n": "Rocket Mortgage",
+          "a": 4100.68,
+          "g": "Mortgage",
+          "b": "BofA",
+          "k": "7309"
+        },
+        {
+          "id": "r9Mgnn0ZYDi69ke8XmqRFL5Bx91Mp7UVV8AvY",
+          "d": "12-14",
+          "n": "Zelle payment to ANDREW MARKS for \"Vimal for lauri",
+          "a": 20,
+          "g": "Zelle to people",
+          "b": "BofA",
+          "k": "7309"
+        },
+        {
+          "id": "4dabAA5zkOCQ0VdKkajXs7m4wYrOoptRRQEXd",
+          "d": "12-14",
+          "n": "Zelle payment to KAVI MUSIC LLC for \"Aryan class f",
+          "a": 420,
+          "g": "Kids",
+          "b": "BofA",
+          "k": "7309"
+        },
+        {
+          "id": "Xx5JzwLjJkIB1Xggg3Y0IgE033Dw6eFdZqL8N",
+          "d": "12-14",
+          "n": "Gong Cha",
+          "a": 27.57,
+          "g": "Restaurants & food",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
+          "id": "83zEvxkPmLhAbZm6mb91TKYN66AVr3txqvjbe",
+          "d": "12-14",
+          "n": "Patel Brothers",
+          "a": 107.18,
+          "g": "Groceries",
+          "b": "BofA",
+          "k": "2776"
         }
       ],
       "tx_moved": [
@@ -29986,32 +30105,11 @@
           "k": "7309"
         }
       ],
-      "days": 14,
+      "days": 15,
       "days_in_month": 31
     }
   },
   "cards": [
-    {
-      "bank": "BofA",
-      "nickname": "bofa",
-      "name": "Premium Rewards Visa Signature",
-      "mask": "0910",
-      "balance": 0,
-      "limit": 21000,
-      "payments": [
-        {
-          "date": "2026-08-14",
-          "amount": 95,
-          "pending": false
-        }
-      ],
-      "source": "estimated",
-      "due_date": "2026-12-14",
-      "due_basis": "the day you usually pay this card",
-      "due_estimated": true,
-      "paid_since_statement": 0,
-      "remaining_due": 0
-    },
     {
       "bank": "Discover",
       "nickname": "discover",
@@ -30055,7 +30153,7 @@
       "nickname": "wf",
       "name": "WELLS FARGO REFLECT VISA CARD ...8036",
       "mask": "8036",
-      "balance": 0,
+      "balance": 1.99,
       "limit": 1000,
       "payments": [
         {
@@ -30096,14 +30194,14 @@
       "statement_date": "2026-11-25",
       "statement_date_estimated": true,
       "paid_since_statement": 0,
-      "remaining_due": 0
+      "remaining_due": 1.99
     },
     {
       "bank": "Wells Fargo",
       "nickname": "wf",
       "name": "WELLS FARGO ACTIVE CASH VISA CARD ...9762",
       "mask": "9762",
-      "balance": 2850.89,
+      "balance": 2878.46,
       "limit": 3000,
       "payments": [
         {
@@ -30154,14 +30252,14 @@
       "statement_date": "2026-12-02",
       "statement_date_estimated": true,
       "paid_since_statement": 0,
-      "remaining_due": 2850.89
+      "remaining_due": 2878.46
     },
     {
       "bank": "BofA",
       "nickname": "wifebofa",
       "name": "Customized Cash Rewards Visa Signature",
       "mask": "2776",
-      "balance": 315.83,
+      "balance": 423.01,
       "limit": 2200,
       "payments": [
         {
@@ -30212,7 +30310,7 @@
       "statement_date": "2026-12-03",
       "statement_date_estimated": true,
       "paid_since_statement": 0,
-      "remaining_due": 315.83
+      "remaining_due": 423.01
     },
     {
       "bank": "Robinhood",
@@ -30268,6 +30366,27 @@
       "remaining_due": 773.02
     },
     {
+      "bank": "BofA",
+      "nickname": "bofa",
+      "name": "Premium Rewards Visa Signature",
+      "mask": "0910",
+      "balance": 0,
+      "limit": 21000,
+      "payments": [
+        {
+          "date": "2026-08-14",
+          "amount": 95,
+          "pending": false
+        }
+      ],
+      "source": "estimated",
+      "due_date": "2027-01-14",
+      "due_basis": "the day you usually pay this card",
+      "due_estimated": true,
+      "paid_since_statement": 0,
+      "remaining_due": 0
+    },
+    {
       "bank": "Discover",
       "nickname": "discover",
       "name": "VentureOne",
@@ -30291,8 +30410,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-14T23:55:39.324Z",
-  "rebuilt_at": "2026-12-14T23:55:39.981Z",
+  "generated_at": "2026-12-15T11:01:51.372Z",
+  "rebuilt_at": "2026-12-15T11:01:51.999Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -30320,10 +30439,10 @@
           "7309",
           "8206"
         ],
-        "txns": 275,
+        "txns": 276,
         "pages": 1,
         "truncated": false,
-        "last_txn": "2026-12-14"
+        "last_txn": "2026-12-15"
       },
       {
         "nickname": "wf",
@@ -30335,7 +30454,7 @@
           "8036",
           "9762"
         ],
-        "txns": 683,
+        "txns": 685,
         "pages": 2,
         "truncated": false,
         "last_txn": "2026-12-14"
@@ -30425,8 +30544,8 @@
     "forced_refresh": [
       "pnc",
       "discover",
-      "robin",
       "zillow",
+      "robin",
       "wifebofa",
       "bofa",
       "wf"
@@ -30435,7 +30554,7 @@
       "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1531,
+    "txns_fetched": 1534,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
