@@ -48,6 +48,52 @@ body{background:var(--bg);color:var(--text);font-family:'IBM Plex Sans',sans-ser
 .relink-btn:active{opacity:.75;}
 .relink-x{flex:0 0 auto;background:none;border:none;color:var(--muted);font-size:18px;line-height:1;padding:4px 6px;cursor:pointer;}
 .relink-x:hover{color:var(--text);}
+/* Monthly Spend table */
+.ms-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:14px;}
+.ms-sub{font-size:12px;color:var(--muted);margin-top:2px;}
+.ms-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:16px;}
+.ms-kpi{background:var(--s2);border-radius:12px;padding:12px 14px;min-width:0;}
+.ms-kpi-l{font-size:11px;color:var(--muted);font-weight:600;letter-spacing:.02em;}
+.ms-kpi-v{font-size:22px;font-weight:700;letter-spacing:-.02em;margin:3px 0 4px;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.ms-kpi-v.ms-kpi-cat{font-size:15px;margin:7px 0 6px;}
+.ms-kpi-n{font-size:11px;color:var(--muted);}
+.ms-pill{display:inline-block;font-size:10.5px;font-weight:700;border-radius:999px;padding:2px 7px;margin-top:3px;white-space:nowrap;}
+.ms-pill.up{background:color-mix(in srgb,var(--red) 20%,transparent);color:var(--red);}
+.ms-pill.down{background:color-mix(in srgb,var(--green) 22%,transparent);color:var(--green);}
+.ms-pill.flat{background:var(--s3,var(--s2));color:var(--muted);}
+[data-theme="light"] .ms-pill.up{color:#c2415d;} [data-theme="light"] .ms-pill.down{color:#1f8a5f;}
+.ms-scroll{overflow-x:auto;margin:0 -16px;padding:0 16px;-webkit-overflow-scrolling:touch;}
+.ms-table{width:100%;border-collapse:separate;border-spacing:0;font-size:13px;font-variant-numeric:tabular-nums;}
+.ms-table th{font-size:11px;font-weight:600;color:var(--muted);text-align:right;padding:8px 10px;border-bottom:1px solid var(--border);white-space:nowrap;}
+.ms-th-sub{display:block;font-size:9.5px;font-weight:500;color:var(--muted2);margin-top:1px;}
+.ms-table th.ms-cat-h{text-align:left;}
+.ms-table th.ms-trend-h{text-align:center;}
+.ms-table td{padding:6px 10px;border-bottom:1px solid var(--border2);text-align:right;white-space:nowrap;}
+.ms-table tbody tr:hover td{background:color-mix(in srgb,var(--accent) 6%,var(--card));}
+.ms-cat{position:sticky;left:0;z-index:1;background:var(--card);text-align:left !important;cursor:pointer;min-width:150px;}
+.ms-icon{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:9px;font-size:14px;margin-right:10px;vertical-align:middle;}
+.ms-name{font-weight:600;vertical-align:middle;}
+.ms-cell{cursor:pointer;}
+.ms-amt{display:inline-block;padding:4px 8px;border-radius:8px;font-weight:500;min-width:54px;}
+.ms-cell:hover .ms-amt{outline:1.5px solid var(--border);}
+.ms-empty{color:var(--muted2);cursor:default;}
+.ms-cur{background:color-mix(in srgb,var(--accent) 7%,transparent);}
+.ms-table th.ms-cur{color:var(--text);border-radius:10px 10px 0 0;}
+.ms-cur .ms-amt{font-weight:700;}
+.ms-cur .ms-pill{display:block;width:max-content;margin:3px 0 0 auto;}
+.ms-trend{text-align:center !important;}
+.ms-spark{display:block;margin:0 auto;}
+.ms-avg{color:var(--muted);font-weight:600;}
+.ms-table tfoot td{border-bottom:none;border-top:1px solid var(--border);padding-top:10px;}
+.ms-total-l{font-weight:700;cursor:default;}
+@media (max-width:640px){
+  .ms-kpis{grid-template-columns:1fr 1fr;}
+  .ms-kpi:last-child{grid-column:1/-1;}
+  .ms-kpi-v{font-size:19px;}
+  .ms-cat{min-width:0;}
+  .ms-name{display:inline-block;max-width:96px;overflow:hidden;text-overflow:ellipsis;}
+  .ms-icon{margin-right:7px;}
+}
 .topbar{display:none;position:sticky;top:0;z-index:200;height:52px;background:var(--surface);border-bottom:1px solid var(--border);align-items:center;padding:0 14px;gap:10px;}
 .t-logo{font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:17px;letter-spacing:2px;flex:1;}
 .t-logo span{color:var(--green);}
@@ -1676,81 +1722,108 @@ function testAlert(btn){
     .then(function(){ setTimeout(function(){ btn.disabled = false; btn.textContent = 'Send a test alert'; }, 4000); });
 }
 
-// Monthly Spend — table: categories (the spending groups) = rows, months =
-// columns, tap a cell for its transactions. Sits on the dashboard just above
-// the unusual-spending check.
+// Monthly Spend — the owner's main table. Rows are the spending groups, columns
+// the months (newest first, the month in progress highlighted with its change
+// vs the usual month), a trend sparkline and the average. A cell's shade grows
+// with its size within that row. Tap a name or amount for the transactions.
+var CAT_ICONS = { 'Amazon':'📦', 'TV & streaming':'📺', 'Groceries':'🛒', 'Restaurants & food':'🍽️', 'Recurring':'🔁', 'Kids':'🧒',
+  'Mortgage':'🏠', 'Shopping':'🛍️', 'Gas & car':'⛽', 'Travel & fun':'✈️', 'Health & personal care':'💊', 'Home & help':'🧰',
+  'Temple & gifts':'🪔', 'Legal & immigration':'⚖️', 'Taxes & govt':'🏛️', 'Zelle to people':'💸', 'Refund':'↩️', 'Other':'•' };
+function msRange(n){
+  window._msRange = n;
+  try { localStorage.setItem('lgr_ms_range', String(n)); } catch(e) {}
+  var el = $('ms-panel'); if(el) el.outerHTML = renderMonthlySpend();
+}
+function msSpark(vals, col){
+  var w = 64, h = 22, mx = Math.max.apply(null, vals.concat([1]));
+  var step = vals.length > 1 ? w / (vals.length - 1) : 0;
+  var pts = vals.map(function(v, i){ return (i*step).toFixed(1)+','+(h - 2 - v/mx*(h-4)).toFixed(1); });
+  var last = pts[pts.length-1].split(',');
+  return '<svg class="ms-spark" viewBox="0 0 '+w+' '+h+'" width="'+w+'" height="'+h+'" aria-hidden="true">'
+    + '<polyline points="'+pts.join(' ')+'" fill="none" stroke="'+col+'" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>'
+    + '<circle cx="'+last[0]+'" cy="'+last[1]+'" r="2.4" fill="'+col+'"/></svg>';
+}
 function renderMonthlySpend() {
   var ms = D.monthly_spending || {};
-  var periods = Object.keys(ms).sort();
-  var html = '';
-  // Monthly Spend — table: categories=rows, months=cols, tap cell=modal
-  var allCats2 = {};
-  periods.forEach(function(p) {
-    Object.keys(ms[p].categories||{}).forEach(function(cat){ allCats2[cat]=true; });
-  });
-  var catList = Object.keys(allCats2).sort(function(a,b){
-    return periods.reduce(function(s,p){return s+(ms[p].categories[b]||0);},0)
-         - periods.reduce(function(s,p){return s+(ms[p].categories[a]||0);},0);
-  });
-  var colPeriods = periods.slice().reverse();
-  var grandTotal = periods.reduce(function(s,p){return s+(ms[p].total||0);},0);
+  var all = Object.keys(ms).sort();
+  if(!all.length) return '';
+  if(!window._msRange){ var saved = 6; try { saved = +localStorage.getItem('lgr_ms_range') || 6; } catch(e) {} window._msRange = saved; }
+  var periods = all.slice(-window._msRange);           // oldest → newest
+  var cur = all[all.length-1];
+  var cfCur = (D.cashflow || {})[cur];
+  var partial = !!(cfCur && cfCur.days < cfCur.days_in_month);
+  var full = periods.filter(function(p){ return !(partial && p === cur); });   // months for "usual"
+  var cols = periods.slice().reverse();                  // newest first on screen
+  var amt = function(p, c){ var v = ((ms[p] || {}).categories || {})[c] || 0; return v >= 0.5 ? v : 0; };
+  // Mid-month, "usual" means usual by this day of the month, not a whole month.
+  var pace = partial ? cfCur.days / cfCur.days_in_month : 1;
 
-  // Store txns for modal - keyed by index to avoid quote issues in onclick
+  var cats = {};
+  periods.forEach(function(p){ Object.keys(ms[p].categories || {}).forEach(function(c){ if(c !== 'Refund') cats[c] = (cats[c] || 0) + amt(p, c); }); });
+  var catList = Object.keys(cats).filter(function(c){ return cats[c] >= 1; }).sort(function(a,b){ return cats[b] - cats[a]; });
+  var monthTotal = function(p){ return catList.reduce(function(t,c){ return t + amt(p, c); }, 0); };
+  var avgOf = function(f){ return full.length ? full.reduce(function(t,p){ return t + f(p); }, 0) / full.length : 0; };
+  var curTotal = monthTotal(cur), usual = avgOf(monthTotal);
+
   window._msTxns = {};
-  var _txnStore = window._msTxns;
+  var store = window._msTxns;
+  var q = function(s){ return String(s).replace(/\\/g,'\\\\').replace(/'/g,"\\'"); };
+  var pill = function(v, base){
+    if(!(base > 0)) return '';
+    var pct = Math.round((v - base) / base * 100);
+    if(Math.abs(pct) < 5) return '<span class="ms-pill flat">≈ usual</span>';
+    return '<span class="ms-pill '+(pct > 0 ? 'up' : 'down')+'">'+(pct > 0 ? '▲ ' : '▼ ')+Math.abs(pct)+'%</span>';
+  };
+  var curName = new Date(cur+'-15T00:00:00').toLocaleString('en-US',{month:'long'});
 
-  html += '<div class="panel" style="overflow-x:auto">';
-  html += '<div class="panel-head"><div class="panel-title">Monthly Spend</div>';
-  html += '<div class="panel-action">'+fmt(grandTotal)+' total</div></div>';
-  html += '<div style="font-size:10px;color:var(--muted);padding:0 0 6px">Tap any amount to see its transactions ↓</div>';
-  html += '<table style="width:100%;border-collapse:collapse;font-size:12px">';
-  html += '<thead><tr>';
-  html += '<th style="text-align:left;padding:6px 8px;font-size:10px;color:var(--muted);border-bottom:2px solid var(--border);font-weight:500;min-width:90px">Category</th>';
-  colPeriods.forEach(function(p){
-    html += '<th style="text-align:right;padding:6px 8px;font-size:10px;color:var(--muted);border-bottom:2px solid var(--border);font-weight:500;white-space:nowrap">'+short(ms[p].label)+'</th>';
+  var html = '<div class="panel ms-panel" id="ms-panel">';
+  html += '<div class="ms-head"><div><div class="panel-title">Monthly Spend</div>'
+    + '<div class="ms-sub">By category · tap any amount for its transactions</div></div>'
+    + '<div class="seg"><button class="seg-btn'+(window._msRange === 6 ? ' on' : '')+'" onclick="msRange(6)">6M</button>'
+    + '<button class="seg-btn'+(window._msRange === 12 ? ' on' : '')+'" onclick="msRange(12)">12M</button></div></div>';
+  html += '<div class="ms-kpis">'
+    + '<div class="ms-kpi"><div class="ms-kpi-l">'+curName+(partial ? ' so far' : '')+'</div><div class="ms-kpi-v">'+fmt(curTotal)+'</div>'+pill(curTotal, usual * pace)+(partial ? '<span class="ms-kpi-n"> vs usual by day '+cfCur.days+'</span>' : '')+'</div>'
+    + '<div class="ms-kpi"><div class="ms-kpi-l">Usual month</div><div class="ms-kpi-v">'+fmt(usual)+'</div><div class="ms-kpi-n">avg of '+full.length+' full month'+(full.length === 1 ? '' : 's')+'</div></div>'
+    + '<div class="ms-kpi"><div class="ms-kpi-l">Biggest category</div><div class="ms-kpi-v ms-kpi-cat">'+(catList[0] ? (CAT_ICONS[catList[0]] || '•')+' '+esc(catList[0]) : '—')+'</div>'
+    + (catList[0] ? '<div class="ms-kpi-n">'+fmt(avgOf(function(p){ return amt(p, catList[0]); }))+' a month</div>' : '')+'</div>'
+    + '</div>';
+
+  html += '<div class="ms-scroll"><table class="ms-table"><thead><tr><th class="ms-cat-h">Category</th>';
+  cols.forEach(function(p){
+    var isCur = p === cur;
+    html += '<th class="'+(isCur ? 'ms-cur' : '')+'">'+monShort(p)+(isCur && partial ? '<span class="ms-th-sub">so far</span>' : '<span class="ms-th-sub">'+p.slice(2,4)+'</span>')+'</th>';
   });
-  html += '<th style="text-align:right;padding:6px 8px;font-size:10px;color:var(--muted);border-bottom:2px solid var(--border);font-weight:500">Total</th>';
-  html += '</tr></thead><tbody>';
+  html += '<th class="ms-trend-h">Trend</th><th>Avg</th></tr></thead><tbody>';
 
-  catList.forEach(function(cat, ci) {
-    var col = CAT_COLORS[cat] || '#6b6b80';
-    var catEsc = String(cat).replace(/\\/g,'\\\\').replace(/'/g,"\\'");
-    var rowTotal = periods.reduce(function(s,p){return s+(ms[p].categories[cat]||0);},0);
-    if(!rowTotal) return;
-    var allCatTxns = [];
-    periods.forEach(function(p){
-      (ms[p].transactions||[]).filter(function(t){return t.category===cat;}).forEach(function(t){ allCatTxns.push(t); });
+  catList.forEach(function(cat, ci){
+    var col = CAT_COLORS[cat] || '#8b8aa0';
+    var rowMax = Math.max.apply(null, periods.map(function(p){ return amt(p, cat); }).concat([1]));
+    var avg = avgOf(function(p){ return amt(p, cat); });
+    var rowTx = [];
+    periods.forEach(function(p){ (ms[p].transactions || []).forEach(function(t){ if(t.category === cat) rowTx.push(t); }); });
+    rowTx.sort(function(a,b){ return b.date.localeCompare(a.date); });
+    store['r'+ci] = rowTx;
+    html += '<tr><td class="ms-cat" onclick="_showMs(\'r'+ci+'\',\''+col+'\',\''+q(cat)+'\')">'
+      + '<span class="ms-icon" style="background:color-mix(in srgb,'+col+' 22%,transparent)">'+(CAT_ICONS[cat] || '•')+'</span>'
+      + '<span class="ms-name">'+esc(cat)+'</span></td>';
+    cols.forEach(function(p, pi){
+      var a = amt(p, cat), isCur = p === cur;
+      if(!a){ html += '<td class="ms-cell ms-empty'+(isCur ? ' ms-cur' : '')+'">—</td>'; return; }
+      var key = 'r'+ci+'_'+pi;
+      store[key] = (ms[p].transactions || []).filter(function(t){ return t.category === cat; });
+      var shade = Math.round(6 + a / rowMax * 26);
+      html += '<td class="ms-cell'+(isCur ? ' ms-cur' : '')+'" onclick="_showMs(\''+key+'\',\''+col+'\',\''+q(cat+' · '+monShort(p)+' '+p.slice(0,4))+'\')">'
+        + '<span class="ms-amt" style="background:color-mix(in srgb,'+col+' '+shade+'%,transparent)">'+fmt(a)+'</span>'
+        + (isCur ? pill(a, avg * pace) : '') + '</td>';
     });
-    allCatTxns.sort(function(a,b){return b.date.localeCompare(a.date);});
-    _txnStore['r'+ci] = allCatTxns;
-
-    html += '<tr style="border-bottom:1px solid var(--border2)">';
-    html += '<td style="padding:7px 8px;font-weight:500;color:'+col+';cursor:pointer;white-space:nowrap" onclick="_showMs(\'r'+ci+'\',\''+col+'\',\''+catEsc+'\')">';
-    html += '<span style="display:inline-block;width:7px;height:7px;border-radius:50%;background:'+col+';margin-right:6px;vertical-align:middle"></span>'+cat+'</td>';
-
-    colPeriods.forEach(function(p, pi) {
-      var a = ms[p].categories[cat] || 0;
-      if(a) {
-        var key = 'r'+ci+'_'+pi;
-        _txnStore[key] = (ms[p].transactions||[]).filter(function(t){return t.category===cat;});
-        var lbl = cat+' '+short(ms[p].label);
-        var lblEsc = lbl.replace(/\\/g,'\\\\').replace(/'/g,"\\'");
-        html += '<td style="padding:7px 8px;text-align:right;font-family:IBM Plex Mono,monospace;color:'+col+';cursor:pointer;white-space:nowrap;text-decoration:underline;text-decoration-style:dotted;text-decoration-color:'+col+'88;text-underline-offset:3px" onclick="_showMs(\''+key+'\',\''+col+'\',\''+lblEsc+'\')">' + fmt(a) + '</td>';
-      } else {
-        html += '<td style="padding:7px 8px;text-align:right;color:var(--muted2)">—</td>';
-      }
-    });
-    html += '<td style="padding:7px 8px;text-align:right;font-family:IBM Plex Mono,monospace;font-weight:600;color:'+col+'">'+fmt(rowTotal)+'</td>';
-    html += '</tr>';
+    html += '<td class="ms-trend">'+msSpark(periods.map(function(p){ return amt(p, cat); }), col)+'</td>'
+      + '<td class="ms-avg">'+(avg ? fmt(avg) : '—')+'</td></tr>';
   });
 
-  html += '<tr style="background:var(--s2);border-top:2px solid var(--border)">';
-  html += '<td style="padding:7px 8px;font-weight:600;font-size:11px;color:var(--muted)">Total</td>';
-  colPeriods.forEach(function(p){
-    html += '<td style="padding:7px 8px;text-align:right;font-family:IBM Plex Mono,monospace;font-weight:600">'+fmt(ms[p].total||0)+'</td>';
-  });
-  html += '<td style="padding:7px 8px;text-align:right;font-family:IBM Plex Mono,monospace;font-weight:700">'+fmt(grandTotal)+'</td>';
-  html += '</tr></tbody></table></div>';
+  html += '</tbody><tfoot><tr><td class="ms-cat ms-total-l">Total</td>';
+  cols.forEach(function(p){ html += '<td class="ms-cell'+(p === cur ? ' ms-cur' : '')+'"><b>'+fmt(monthTotal(p))+'</b></td>'; });
+  html += '<td class="ms-trend">'+msSpark(periods.map(monthTotal), 'var(--accent)')+'</td><td class="ms-avg"><b>'+fmt(usual)+'</b></td></tr></tfoot></table></div>';
+  html += '</div>';
   return html;
 }
 
