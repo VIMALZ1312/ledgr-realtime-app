@@ -1141,6 +1141,7 @@ function renderDashboard(netBal, cashBal, cardBal){
   // 2b. Recurring grouped by date (how much leaves on each day), then the
   //     unusual-spending check against the previous 5 months.
   html += renderRecurringByDate(b);
+  html += renderMonthlySpend();
   html += renderUnusual(b);
 
   // 3. Categories, biggest spend first
@@ -1240,21 +1241,7 @@ function recurringBody(b, which){
   if(!s.days.length) return '<div style="color:var(--muted);font-size:13px">No recurring charges found for '+mon+'.</div>';
   // Big day = at least 4 charges, or a fifth of the month's recurring total.
   var heavyAt = Math.max(300, s.total * 0.2);
-  var mx = Math.max.apply(null, s.days.map(function(d){ return d.total; }));
-  var html = '<div class="rc-sum"><div><div class="kpi-label">'+mon+' recurring</div><div class="kpi-val">'+fmt(s.total)+'</div></div>'
-    + '<div><div class="kpi-label">Charges</div><div class="kpi-val">'+s.count+'</div></div>'
-    + (which === 'this' ? '<div><div class="kpi-label">Still to come</div><div class="kpi-val" style="color:var(--purple)">~'+fmt(s.left)+'</div></div>' : '')
-    + '</div>';
-  // Month strip: one bar per day, height = that day's total.
-  var byDay = {}; s.days.forEach(function(d){ byDay[d.day] = d; });
-  html += '<div class="rc-strip">';
-  for(var d = 1; d <= s.dim; d++){
-    var g = byDay[d], h = g ? Math.max(8, g.total / mx * 100) : 0;
-    var heavy = g && (g.items.length >= 4 || g.total >= heavyAt);
-    html += '<div class="rc-strip-col'+(d === today ? ' today' : '')+'" title="'+(g ? mon.slice(0,3)+' '+d+': '+fmt(g.total)+' · '+g.items.length+' charge'+(g.items.length>1?'s':'') : '')+'"'
-      + (g ? ' onclick="rcJump('+d+')"' : '') + '><div class="rc-strip-bar'+(heavy ? ' heavy' : '')+(g && g.paid && which === 'this' ? ' paid' : '')+'" style="height:'+h+'%"></div></div>';
-  }
-  html += '</div><div class="rc-strip-axis"><span>1</span><span>'+Math.ceil(s.dim/2)+'</span><span>'+s.dim+'</span></div>';
+  var html = '';
 
   s.days.forEach(function(g){
     var dt = new Date(s.p+'-'+('0'+g.day).slice(-2)+'T00:00:00');
@@ -1288,7 +1275,6 @@ function recurringBody(b, which){
   if(hidden.length) html += '<div class="rc-hidden">Not recurring (hidden): ' + hidden.map(function(k){
       return '<button class="rc-unhide" onclick="rcHide('+rcKeyIdx(k)+',false)">'+esc(k.replace(/\b\w/g,function(c){ return c.toUpperCase(); }))+' ↺</button>';
     }).join(' ') + '</div>';
-  html += '<div style="font-size:11px;color:var(--muted);margin-top:10px">Only charges seen in at least 3 of the last 4 months, plus loans; fees, interest and bank service charges are left out. Tap ✕ on a charge that isn’t really recurring to drop it. “From” is the account that paid it last time — keep at least that much there before the date. Card charges don’t need cash on the day. Amounts marked ~ are the usual amount from past months. Tap a date for each charge.</div>';
   return html;
 }
 function rcJump(d){
@@ -1690,68 +1676,13 @@ function testAlert(btn){
     .then(function(){ setTimeout(function(){ btn.disabled = false; btn.textContent = 'Send a test alert'; }, 4000); });
 }
 
-function renderOverview() {
+// Monthly Spend — table: categories (the spending groups) = rows, months =
+// columns, tap a cell for its transactions. Sits on the dashboard just above
+// the unusual-spending check.
+function renderMonthlySpend() {
   var ms = D.monthly_spending || {};
-  var mh = D.monthly_history || [];
   var periods = Object.keys(ms).sort();
-  var latest = periods[periods.length - 1] || '';
-  var latestV = ms[latest] || {transactions:[], categories:{}, total:0, label:''};
-  var nw = D.net_worth || {};
-  var allAccts = dedupAccts(D.all_accounts);
-  // Always compute from all_accounts — server value excludes wifebofa/myrobin
-  var checkingBal = allAccts.filter(function(a){return !a.is_credit && a.type!=='loan';}).reduce(function(s,a){return s+a.balance;},0);
-  var creditBal = allAccts.filter(function(a){return a.is_credit&&a.balance>0;}).reduce(function(s,a){return s+a.balance;},0);
-  var loanBal = allAccts.filter(function(a){return a.type==='loan';}).reduce(function(s,a){return s+a.balance;},0);
-  var netWorth = checkingBal - creditBal - loanBal + savingsTotal(); // assets − cards − loans + private savings
-
-  // Connected banks strip — on top so missing banks are obvious
-  var html = renderBanksStrip(allAccts);
-  // Dashboard per the owner's design: net balance (cash & investments minus
-  // card debt), this month vs usual, then categories. Net worth with the house,
-  // loans and private savings is one tap away (showNetWorth).
-  html += renderDashboard(checkingBal - creditBal, checkingBal, creditBal);
-
-  // Text insights — what moved net worth, MoM + last 7 days
-  html += renderInsights();
-
-  // Monthly cash flow from D.cashflow — the same money in / money out as the
-  // insights and the spending timeline: transfers between our own accounts,
-  // card payments and duplicates are already left out; mortgage, Zelle and
-  // money sent to India are counted. (It used to plot card purchases only.)
-  var cfAll = D.cashflow || {};
-  var cfKeys = Object.keys(cfAll).sort().filter(function(p){ return (cfAll[p].tx_in||[]).length || (cfAll[p].tx_out||[]).length; }).slice(-7);
-  window._cfKeys = cfKeys;
-  var cfSum = function(l){ return Math.round((l||[]).reduce(function(t,x){ return t + x.a; }, 0)); };
-  var chartLabels = JSON.stringify(cfKeys.map(function(p){ return monShort(p) + (cfAll[p].days < cfAll[p].days_in_month ? '*' : ''); }));
-  var chartSpends = JSON.stringify(cfKeys.map(function(p){ return cfSum(cfAll[p].tx_out); }));
-  var chartIncomes = JSON.stringify(cfKeys.map(function(p){ return cfSum(cfAll[p].tx_in); }));
-  html += '<div class="panel"><div class="panel-head"><div class="panel-title">Monthly Cash Flow</div><div class="panel-action">income vs spending · tap a month</div></div>';
-  html += '<div class="chart-wrap"><canvas id="cfChart" data-l=\"' + encodeURIComponent(chartLabels) + '\" data-s=\"' + encodeURIComponent(chartSpends) + '\" data-i=\"' + encodeURIComponent(chartIncomes) + '\"></canvas></div>'
-    + '<div style="font-size:11px;color:var(--muted);margin-top:6px">Leaves out card payments and moves between your own accounts. * month in progress.</div></div>';
-
-  // Pending transactions panel
-  var pending = D.pending_transactions || [];
-  if (pending.length) {
-    html += '<div class="panel" style="border-color:rgba(245,197,24,0.3);background:rgba(245,197,24,0.04)">';
-    html += '<div class="panel-head"><div class="panel-title" style="color:var(--yellow)">⏳ Pending · Not Yet Settled</div>';
-    html += '<div class="panel-action" style="color:var(--yellow)">' + pending.length + ' transactions</div></div>';
-    pending.forEach(function(t) {
-      var col = CAT_COLORS[t.category] || '#6b6b80';
-      var bankShort = {'BofA':'BOA','Wells Fargo':'WF','TD Bank':'TD','Discover':'DISC','Robinhood':'RH'}[t.bank] || (t.bank||'').substring(0,4).toUpperCase();
-      html += '<div style="display:flex;align-items:baseline;gap:8px;padding:6px 0;border-bottom:1px solid var(--border2);font-size:12px;opacity:0.8">';
-      html += '<span style="font-family:IBM Plex Mono,monospace;color:var(--yellow);font-size:10px;width:40px;flex-shrink:0">PEND</span>';
-      if(bankShort) html += '<span style="font-size:9px;font-family:IBM Plex Mono,monospace;color:var(--muted2);background:var(--s2);border-radius:3px;padding:1px 4px;flex-shrink:0">' + bankShort + '</span>';
-      html += '<span style="flex:1;word-break:break-word;line-height:1.4;color:var(--muted)">' + t.desc + '</span>';
-      html += '<span style="font-size:10px;color:'+col+';margin-right:6px">' + t.category + '</span>';
-      html += '<span style="font-family:IBM Plex Mono,monospace;color:var(--yellow);white-space:nowrap">' + fmt2(t.amount) + '</span>';
-      html += '</div>';
-    });
-    html += '<div style="font-size:10px;color:var(--muted);padding:6px 0 2px">These will appear in spending once settled (1-2 days)</div>';
-    html += '</div>';
-  }
-
-  html += '<div class="two-col">';
-
+  var html = '';
   // Monthly Spend — table: categories=rows, months=cols, tap cell=modal
   var allCats2 = {};
   periods.forEach(function(p) {
@@ -1820,6 +1751,71 @@ function renderOverview() {
   });
   html += '<td style="padding:7px 8px;text-align:right;font-family:IBM Plex Mono,monospace;font-weight:700">'+fmt(grandTotal)+'</td>';
   html += '</tr></tbody></table></div>';
+  return html;
+}
+
+function renderOverview() {
+  var ms = D.monthly_spending || {};
+  var mh = D.monthly_history || [];
+  var periods = Object.keys(ms).sort();
+  var latest = periods[periods.length - 1] || '';
+  var latestV = ms[latest] || {transactions:[], categories:{}, total:0, label:''};
+  var nw = D.net_worth || {};
+  var allAccts = dedupAccts(D.all_accounts);
+  // Always compute from all_accounts — server value excludes wifebofa/myrobin
+  var checkingBal = allAccts.filter(function(a){return !a.is_credit && a.type!=='loan';}).reduce(function(s,a){return s+a.balance;},0);
+  var creditBal = allAccts.filter(function(a){return a.is_credit&&a.balance>0;}).reduce(function(s,a){return s+a.balance;},0);
+  var loanBal = allAccts.filter(function(a){return a.type==='loan';}).reduce(function(s,a){return s+a.balance;},0);
+  var netWorth = checkingBal - creditBal - loanBal + savingsTotal(); // assets − cards − loans + private savings
+
+  // Connected banks strip — on top so missing banks are obvious
+  var html = renderBanksStrip(allAccts);
+  // Dashboard per the owner's design: net balance (cash & investments minus
+  // card debt), this month vs usual, then categories. Net worth with the house,
+  // loans and private savings is one tap away (showNetWorth).
+  html += renderDashboard(checkingBal - creditBal, checkingBal, creditBal);
+
+  // Text insights — what moved net worth, MoM + last 7 days
+  html += renderInsights();
+
+  // Monthly cash flow from D.cashflow — the same money in / money out as the
+  // insights and the spending timeline: transfers between our own accounts,
+  // card payments and duplicates are already left out; mortgage, Zelle and
+  // money sent to India are counted. (It used to plot card purchases only.)
+  var cfAll = D.cashflow || {};
+  var cfKeys = Object.keys(cfAll).sort().filter(function(p){ return (cfAll[p].tx_in||[]).length || (cfAll[p].tx_out||[]).length; }).slice(-7);
+  window._cfKeys = cfKeys;
+  var cfSum = function(l){ return Math.round((l||[]).reduce(function(t,x){ return t + x.a; }, 0)); };
+  var chartLabels = JSON.stringify(cfKeys.map(function(p){ return monShort(p) + (cfAll[p].days < cfAll[p].days_in_month ? '*' : ''); }));
+  var chartSpends = JSON.stringify(cfKeys.map(function(p){ return cfSum(cfAll[p].tx_out); }));
+  var chartIncomes = JSON.stringify(cfKeys.map(function(p){ return cfSum(cfAll[p].tx_in); }));
+  html += '<div class="panel"><div class="panel-head"><div class="panel-title">Monthly Cash Flow</div><div class="panel-action">income vs spending · tap a month</div></div>';
+  html += '<div class="chart-wrap"><canvas id="cfChart" data-l=\"' + encodeURIComponent(chartLabels) + '\" data-s=\"' + encodeURIComponent(chartSpends) + '\" data-i=\"' + encodeURIComponent(chartIncomes) + '\"></canvas></div>'
+    + '<div style="font-size:11px;color:var(--muted);margin-top:6px">Leaves out card payments and moves between your own accounts. * month in progress.</div></div>';
+
+  // Pending transactions panel
+  var pending = D.pending_transactions || [];
+  if (pending.length) {
+    html += '<div class="panel" style="border-color:rgba(245,197,24,0.3);background:rgba(245,197,24,0.04)">';
+    html += '<div class="panel-head"><div class="panel-title" style="color:var(--yellow)">⏳ Pending · Not Yet Settled</div>';
+    html += '<div class="panel-action" style="color:var(--yellow)">' + pending.length + ' transactions</div></div>';
+    pending.forEach(function(t) {
+      var col = CAT_COLORS[t.category] || '#6b6b80';
+      var bankShort = {'BofA':'BOA','Wells Fargo':'WF','TD Bank':'TD','Discover':'DISC','Robinhood':'RH'}[t.bank] || (t.bank||'').substring(0,4).toUpperCase();
+      html += '<div style="display:flex;align-items:baseline;gap:8px;padding:6px 0;border-bottom:1px solid var(--border2);font-size:12px;opacity:0.8">';
+      html += '<span style="font-family:IBM Plex Mono,monospace;color:var(--yellow);font-size:10px;width:40px;flex-shrink:0">PEND</span>';
+      if(bankShort) html += '<span style="font-size:9px;font-family:IBM Plex Mono,monospace;color:var(--muted2);background:var(--s2);border-radius:3px;padding:1px 4px;flex-shrink:0">' + bankShort + '</span>';
+      html += '<span style="flex:1;word-break:break-word;line-height:1.4;color:var(--muted)">' + t.desc + '</span>';
+      html += '<span style="font-size:10px;color:'+col+';margin-right:6px">' + t.category + '</span>';
+      html += '<span style="font-family:IBM Plex Mono,monospace;color:var(--yellow);white-space:nowrap">' + fmt2(t.amount) + '</span>';
+      html += '</div>';
+    });
+    html += '<div style="font-size:10px;color:var(--muted);padding:6px 0 2px">These will appear in spending once settled (1-2 days)</div>';
+    html += '</div>';
+  }
+
+  html += '<div class="two-col">';
+
 
   // Recent transactions
   var allTxns = [];
