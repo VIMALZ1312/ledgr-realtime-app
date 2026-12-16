@@ -2,7 +2,7 @@
   "kpis": {
     "income": 8326.38,
     "income_period": "December 2026",
-    "true_outflows": 4577.84,
+    "true_outflows": 4970.73,
     "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
@@ -92,7 +92,7 @@
       "type": "depository",
       "subtype": "checking",
       "balance": 779.15,
-      "available": 763.17,
+      "available": 370.28,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -189,8 +189,8 @@
       "mask": "2776",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 423.01,
-      "available": 1776.99,
+      "balance": 479.3,
+      "available": 1720.7,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -311,9 +311,9 @@
   ],
   "net_worth": {
     "total_checking": 73849.16,
-    "total_credit": 4076.48,
+    "total_credit": 4132.77,
     "total_loans": 384060.32,
-    "net": -314287.64
+    "net": -314343.93
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -325,10 +325,10 @@
   },
   "spending": {
     "TV & streaming": 512.5600000000001,
-    "Recurring": 9953.55,
+    "Recurring": 10346.439999999999,
     "Gas & car": 3217.1800000000003,
     "Travel & fun": 9745,
-    "Shopping": 17056.12,
+    "Shopping": 17072.1,
     "Amazon": 3560.1400000000003,
     "Kids": 8453.71,
     "Groceries": 9343.79,
@@ -338,7 +338,6 @@
     "Home & help": 1671.1299999999999,
     "Legal & immigration": 5096.13,
     "Zelle to people": 101,
-    "Other": 15.98,
     "Taxes & govt": 17896.32,
     "Bank & card fees": 13.23
   },
@@ -604,18 +603,10 @@
   ],
   "pending_transactions": [
     {
-      "date": "12-15",
-      "desc": "ACH HOLD PAYPAL PURCHASE ON 12/15",
-      "amount": 15.98,
-      "category": "Shopping",
-      "bank": "BofA",
-      "pending": true
-    },
-    {
-      "date": "12-14",
-      "desc": "ShopRite",
-      "amount": 56.29,
-      "category": "Groceries",
+      "date": "12-16",
+      "desc": "Verizon",
+      "amount": 392.89,
+      "category": "Tech/Subs",
       "bank": "BofA",
       "pending": true
     }
@@ -726,6 +717,14 @@
       "last_amount": 82.65
     },
     {
+      "desc": "Verizon",
+      "category": "Tech/Subs",
+      "count": 7,
+      "months": 7,
+      "avg_amount": 393.62,
+      "last_amount": 392.89
+    },
+    {
       "desc": "Patidar Supermarket",
       "category": "Groceries",
       "count": 13,
@@ -756,14 +755,6 @@
       "months": 7,
       "avg_amount": 7.66,
       "last_amount": 10.36
-    },
-    {
-      "desc": "Verizon",
-      "category": "Tech/Subs",
-      "count": 6,
-      "months": 6,
-      "avg_amount": 393.74,
-      "last_amount": 392.15
     },
     {
       "desc": "Kumon North America Inc",
@@ -862,6 +853,14 @@
       "last_amount": 55.45
     },
     {
+      "desc": "PetSmart",
+      "category": "Shopping",
+      "count": 10,
+      "months": 5,
+      "avg_amount": 44.94,
+      "last_amount": 15.98
+    },
+    {
       "desc": "Dollar Tree",
       "category": "Shopping",
       "count": 5,
@@ -892,14 +891,6 @@
       "months": 4,
       "avg_amount": 220.18,
       "last_amount": 263
-    },
-    {
-      "desc": "PetSmart",
-      "category": "Shopping",
-      "count": 9,
-      "months": 4,
-      "avg_amount": 48.16,
-      "last_amount": 18.1
     },
     {
       "desc": "Trader Joe's",
@@ -1603,7 +1594,7 @@
       "income": 8326.380000000001,
       "bofa_income": 8326.380000000001,
       "td_income": 0,
-      "outflows": 4577.84,
+      "outflows": 4970.73,
       "xoom": 0,
       "investments": 0
     }
@@ -10265,19 +10256,18 @@
       "label": "December 2026",
       "period": "2026-12",
       "categories": {
-        "Recurring": 576.27,
+        "Recurring": 969.16,
         "TV & streaming": 63.16,
-        "Other": 15.98,
+        "Shopping": 52.15,
         "Kids": 834.2,
         "Travel & fun": 1983.42,
         "Restaurants & food": 446.34,
         "Groceries": 294.12,
         "Amazon": 245.13,
-        "Shopping": 36.17,
         "Health & personal care": 0.3,
         "Gas & car": 82.75
       },
-      "total": 4577.84,
+      "total": 4970.73,
       "transactions": [
         {
           "id": "Mm41XXQDq0tj64Z9mPYpHVX0eB9AjZtpZ4vJE",
@@ -10350,11 +10340,11 @@
           "refund": false
         },
         {
-          "id": "AAPabb7DoLFLkOwXorYzUyMnJQZEVpcMM0B7O",
-          "date": "12-15",
-          "desc": "ACH HOLD PAYPAL PURCHASE ON 12/15",
-          "amount": 15.98,
-          "category": "Other",
+          "id": "vdMawwY7XBCO7dnrYAKgsq7m5adMw9IVVj7QD",
+          "date": "12-14",
+          "desc": "Hulu",
+          "amount": 13.85,
+          "category": "TV & streaming",
           "city": null,
           "state": null,
           "bank": "BofA",
@@ -10364,11 +10354,25 @@
           "refund": false
         },
         {
-          "id": "vdMawwY7XBCO7dnrYAKgsq7m5adMw9IVVj7QD",
-          "date": "12-14",
-          "desc": "Hulu",
-          "amount": 13.85,
-          "category": "TV & streaming",
+          "id": "ejp1ZZ6BQ0t06pm3nyZasgeAZdN7vxI4ev6kE",
+          "date": "12-16",
+          "desc": "Verizon",
+          "amount": 392.89,
+          "category": "Recurring",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "jJEy77qLQxHNznaqxjJAhmEBM05B06iRRwaZd",
+          "mask": "7309",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "YDE1KKBbaLt1rwnmzMKPFZr8zAa0Vqfzp6mw0",
+          "date": "12-15",
+          "desc": "PetSmart",
+          "amount": 15.98,
+          "category": "Shopping",
           "city": null,
           "state": null,
           "bank": "BofA",
@@ -10798,10 +10802,10 @@
           "refund": false
         },
         {
-          "id": "NOZAV3JRKmhZ9DAYA97RtZkXz0eBL6toKOgD8",
+          "id": "83zEvxkPmLhAbZm6mb91TKYN66AVr3txqvjbe",
           "date": "12-14",
-          "desc": "ShopRite",
-          "amount": 56.29,
+          "desc": "Patel Brothers",
+          "amount": 107.18,
           "category": "Groceries",
           "city": null,
           "state": null,
@@ -10812,10 +10816,10 @@
           "refund": false
         },
         {
-          "id": "83zEvxkPmLhAbZm6mb91TKYN66AVr3txqvjbe",
-          "date": "12-14",
-          "desc": "Patel Brothers",
-          "amount": 107.18,
+          "id": "wB5kYRdp0LijdyvmvdDwUJY0mnP1voUvBZkq9",
+          "date": "12-15",
+          "desc": "ShopRite",
+          "amount": 56.29,
           "category": "Groceries",
           "city": null,
           "state": null,
@@ -29574,8 +29578,8 @@
         "other_in": 40.71
       },
       "spent": {
-        "total": 10906.2,
-        "purchases": 4505.57,
+        "total": 10978.47,
+        "purchases": 4577.84,
         "refunds": 0,
         "loans": 4100.68,
         "fees": 7,
@@ -29596,12 +29600,12 @@
         "TV & streaming": 63.16,
         "Zelle to people": 36,
         "Kids": 1254.2,
+        "Shopping": 52.15,
         "Travel & fun": 1983.42,
         "Restaurants & food": 446.34,
-        "Groceries": 237.83,
+        "Groceries": 294.12,
         "Amazon": 245.13,
         "Gas & car": 82.75,
-        "Shopping": 36.17,
         "Health & personal care": 0.3
       },
       "ai": {},
@@ -30092,6 +30096,24 @@
           "g": "Groceries",
           "b": "BofA",
           "k": "2776"
+        },
+        {
+          "id": "YDE1KKBbaLt1rwnmzMKPFZr8zAa0Vqfzp6mw0",
+          "d": "12-15",
+          "n": "PetSmart",
+          "a": 15.98,
+          "g": "Shopping",
+          "b": "BofA",
+          "k": "7309"
+        },
+        {
+          "id": "wB5kYRdp0LijdyvmvdDwUJY0mnP1voUvBZkq9",
+          "d": "12-15",
+          "n": "ShopRite",
+          "a": 56.29,
+          "g": "Groceries",
+          "b": "BofA",
+          "k": "2776"
         }
       ],
       "tx_moved": [
@@ -30105,7 +30127,7 @@
           "k": "7309"
         }
       ],
-      "days": 15,
+      "days": 16,
       "days_in_month": 31
     }
   },
@@ -30259,7 +30281,7 @@
       "nickname": "wifebofa",
       "name": "Customized Cash Rewards Visa Signature",
       "mask": "2776",
-      "balance": 423.01,
+      "balance": 479.3,
       "limit": 2200,
       "payments": [
         {
@@ -30310,7 +30332,7 @@
       "statement_date": "2026-12-03",
       "statement_date_estimated": true,
       "paid_since_statement": 0,
-      "remaining_due": 423.01
+      "remaining_due": 479.3
     },
     {
       "bank": "Robinhood",
@@ -30410,8 +30432,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-15T23:01:51.546Z",
-  "rebuilt_at": "2026-12-15T23:01:52.217Z",
+  "generated_at": "2026-12-16T11:01:54.078Z",
+  "rebuilt_at": "2026-12-16T11:01:54.732Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -30439,10 +30461,10 @@
           "7309",
           "8206"
         ],
-        "txns": 276,
+        "txns": 277,
         "pages": 1,
         "truncated": false,
-        "last_txn": "2026-12-15"
+        "last_txn": "2026-12-16"
       },
       {
         "nickname": "wf",
@@ -30493,7 +30515,7 @@
         "txns": 416,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-12-14"
+        "last_txn": "2026-12-15"
       },
       {
         "nickname": "zillow",
@@ -30545,16 +30567,16 @@
       "pnc",
       "discover",
       "zillow",
-      "robin",
       "bofa",
       "wifebofa",
+      "robin",
       "wf"
     ],
     "refresh_errors": {
       "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1534,
+    "txns_fetched": 1535,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
