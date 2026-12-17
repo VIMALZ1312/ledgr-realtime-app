@@ -1,25 +1,25 @@
 {
   "kpis": {
-    "income": 8326.38,
+    "income": 8826.38,
     "income_period": "December 2026",
-    "true_outflows": 4994.69,
+    "true_outflows": 4921.12,
     "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
   },
   "accounts": {
     "bofa": {
-      "balance": 18207.829999999998,
+      "balance": 17814.94,
       "is_checking": true,
       "period_label": "Live",
       "payroll": 0,
       "outflows": 0
     },
     "wf": {
-      "balance": 2880.45,
+      "balance": 2796.22,
       "is_credit": true,
       "period_label": "Live",
-      "wf_checking": 0
+      "wf_checking": 500
     },
     "td": {
       "balance": 0,
@@ -91,8 +91,8 @@
       "mask": "7309",
       "type": "depository",
       "subtype": "checking",
-      "balance": 763.17,
-      "available": 370.28,
+      "balance": 370.28,
+      "available": 359.62,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -119,8 +119,8 @@
       "mask": "3068",
       "type": "depository",
       "subtype": "checking",
-      "balance": 0,
-      "available": null,
+      "balance": 500,
+      "available": 500,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -147,8 +147,8 @@
       "mask": "9762",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 2878.46,
-      "available": 121,
+      "balance": 2794.23,
+      "available": 205,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -301,8 +301,8 @@
       "mask": "7724",
       "type": "investment",
       "subtype": "brokerage",
-      "balance": 55972.35,
-      "available": 6706.48,
+      "balance": 55981.28,
+      "available": 6715.41,
       "is_credit": false,
       "is_loan": false,
       "is_checking": false,
@@ -310,10 +310,10 @@
     }
   ],
   "net_worth": {
-    "total_checking": 74788.6,
-    "total_credit": 4132.77,
+    "total_checking": 74904.64,
+    "total_credit": 4048.54,
     "total_loans": 384060.32,
-    "net": -313404.49
+    "net": -313204.22
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -325,7 +325,7 @@
   },
   "spending": {
     "TV & streaming": 512.5600000000001,
-    "Recurring": 10346.439999999999,
+    "Recurring": 10357.099999999999,
     "Gas & car": 3217.1800000000003,
     "Travel & fun": 9745,
     "Shopping": 17072.1,
@@ -603,10 +603,10 @@
   ],
   "pending_transactions": [
     {
-      "date": "12-16",
-      "desc": "Verizon",
-      "amount": 392.89,
-      "category": "Tech/Subs",
+      "date": "12-17",
+      "desc": "Planet Fitness",
+      "amount": 10.66,
+      "category": "Healthcare",
       "bank": "BofA",
       "pending": true
     },
@@ -757,6 +757,14 @@
       "last_amount": 21.31
     },
     {
+      "desc": "Planet Fitness",
+      "category": "Healthcare",
+      "count": 8,
+      "months": 7,
+      "avg_amount": 15.86,
+      "last_amount": 10.66
+    },
+    {
       "desc": "Dunkin'",
       "category": "Restaurants",
       "count": 10,
@@ -811,14 +819,6 @@
       "months": 6,
       "avg_amount": 27.8,
       "last_amount": 23.96
-    },
-    {
-      "desc": "Planet Fitness",
-      "category": "Healthcare",
-      "count": 7,
-      "months": 6,
-      "avg_amount": 16.6,
-      "last_amount": 10.66
     },
     {
       "desc": "Netlify Fy",
@@ -1599,10 +1599,10 @@
     {
       "period": "2026-12",
       "period_label": "December 2026",
-      "income": 8326.380000000001,
-      "bofa_income": 8326.380000000001,
+      "income": 8826.380000000001,
+      "bofa_income": 8826.380000000001,
       "td_income": 0,
-      "outflows": 4994.69,
+      "outflows": 4921.12,
       "xoom": 0,
       "investments": 0
     }
@@ -10264,7 +10264,7 @@
       "label": "December 2026",
       "period": "2026-12",
       "categories": {
-        "Recurring": 969.16,
+        "Recurring": 979.82,
         "TV & streaming": 63.16,
         "Shopping": 52.15,
         "Kids": 834.2,
@@ -10275,7 +10275,7 @@
         "Health & personal care": 0.3,
         "Gas & car": 82.75
       },
-      "total": 4994.69,
+      "total": 5005.35,
       "transactions": [
         {
           "id": "Mm41XXQDq0tj64Z9mPYpHVX0eB9AjZtpZ4vJE",
@@ -10362,10 +10362,24 @@
           "refund": false
         },
         {
-          "id": "ejp1ZZ6BQ0t06pm3nyZasgeAZdN7vxI4ev6kE",
-          "date": "12-16",
-          "desc": "Verizon",
-          "amount": 392.89,
+          "id": "YDE1KKBbaLt1rwnmzMKPFZr8zAa0Vqfzp6mw0",
+          "date": "12-15",
+          "desc": "PetSmart",
+          "amount": 15.98,
+          "category": "Shopping",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "jJEy77qLQxHNznaqxjJAhmEBM05B06iRRwaZd",
+          "mask": "7309",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "L5rDppkLPvtzwXZdAx63uaJvN0eP1XcZZgNeD",
+          "date": "12-17",
+          "desc": "Planet Fitness",
+          "amount": 10.66,
           "category": "Recurring",
           "city": null,
           "state": null,
@@ -10376,11 +10390,11 @@
           "refund": false
         },
         {
-          "id": "YDE1KKBbaLt1rwnmzMKPFZr8zAa0Vqfzp6mw0",
-          "date": "12-15",
-          "desc": "PetSmart",
-          "amount": 15.98,
-          "category": "Shopping",
+          "id": "Dj3r99XK7PtMqRzA1B8acn9Ba3bKvzHwwbMDd",
+          "date": "12-16",
+          "desc": "Verizon",
+          "amount": 392.89,
+          "category": "Recurring",
           "city": null,
           "state": null,
           "bank": "BofA",
@@ -10710,6 +10724,20 @@
           "mask": "9762",
           "pending": false,
           "refund": false
+        },
+        {
+          "id": "YJQ8z6Dj8AH6mpeeeynJULDxgr63vofJL5Lm0",
+          "date": "12-16",
+          "desc": "APPLE.COM/US",
+          "amount": -84.23,
+          "category": "Refund",
+          "city": null,
+          "state": "CA",
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": true
         },
         {
           "id": "K7KyXPmNBgCRMgyXyMzyF7QZNenZ75Tmoj67d",
@@ -17132,6 +17160,16 @@
       "desc": "Gong Cha",
       "amount": 27.57,
       "category": "Restaurants",
+      "city": null,
+      "state": "CA",
+      "period": "2026-12",
+      "period_label": "December 2026"
+    },
+    {
+      "date": "12-16",
+      "desc": "APPLE.COM/US",
+      "amount": -84.23,
+      "category": "Refund",
       "city": null,
       "state": "CA",
       "period": "2026-12",
@@ -29600,9 +29638,9 @@
         "other_in": 40.71
       },
       "spent": {
-        "total": 10978.47,
-        "purchases": 4577.84,
-        "refunds": 0,
+        "total": 11287.13,
+        "purchases": 4970.73,
+        "refunds": 84.23,
         "loans": 4100.68,
         "fees": 7,
         "zelle_out": 456,
@@ -29617,7 +29655,7 @@
         "total": 5358.25
       },
       "by_category": {
-        "Recurring": 576.27,
+        "Recurring": 969.16,
         "Sent to India": 1836.95,
         "TV & streaming": 63.16,
         "Zelle to people": 36,
@@ -30136,6 +30174,24 @@
           "g": "Groceries",
           "b": "BofA",
           "k": "2776"
+        },
+        {
+          "id": "Dj3r99XK7PtMqRzA1B8acn9Ba3bKvzHwwbMDd",
+          "d": "12-16",
+          "n": "Verizon",
+          "a": 392.89,
+          "g": "Recurring",
+          "b": "BofA",
+          "k": "7309"
+        },
+        {
+          "id": "YJQ8z6Dj8AH6mpeeeynJULDxgr63vofJL5Lm0",
+          "d": "12-16",
+          "n": "APPLE.COM/US",
+          "a": -84.23,
+          "g": "Refunds & cashback",
+          "b": "Wells Fargo",
+          "k": "9762"
         }
       ],
       "tx_moved": [
@@ -30149,7 +30205,7 @@
           "k": "7309"
         }
       ],
-      "days": 16,
+      "days": 17,
       "days_in_month": 31
     }
   },
@@ -30245,7 +30301,7 @@
       "nickname": "wf",
       "name": "WELLS FARGO ACTIVE CASH VISA CARD ...9762",
       "mask": "9762",
-      "balance": 2878.46,
+      "balance": 2794.23,
       "limit": 3000,
       "payments": [
         {
@@ -30296,7 +30352,7 @@
       "statement_date": "2026-12-02",
       "statement_date_estimated": true,
       "paid_since_statement": 0,
-      "remaining_due": 2878.46
+      "remaining_due": 2794.23
     },
     {
       "bank": "BofA",
@@ -30454,8 +30510,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-16T23:01:51.535Z",
-  "rebuilt_at": "2026-12-16T23:01:52.140Z",
+  "generated_at": "2026-12-17T11:01:54.915Z",
+  "rebuilt_at": "2026-12-17T11:01:55.550Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -30483,10 +30539,10 @@
           "7309",
           "8206"
         ],
-        "txns": 277,
+        "txns": 278,
         "pages": 1,
         "truncated": false,
-        "last_txn": "2026-12-16"
+        "last_txn": "2026-12-17"
       },
       {
         "nickname": "wf",
@@ -30498,10 +30554,10 @@
           "8036",
           "9762"
         ],
-        "txns": 685,
+        "txns": 687,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-12-14"
+        "last_txn": "2026-12-17"
       },
       {
         "nickname": "pnc",
@@ -30586,19 +30642,19 @@
       "td (NO_ACCOUNTS)"
     ],
     "forced_refresh": [
-      "discover",
       "pnc",
+      "discover",
       "zillow",
       "robin",
       "wifebofa",
-      "wf",
-      "bofa"
+      "bofa",
+      "wf"
     ],
     "refresh_errors": {
       "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1536,
+    "txns_fetched": 1539,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
