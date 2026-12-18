@@ -2,7 +2,7 @@
   "kpis": {
     "income": 16652.78,
     "income_period": "December 2026",
-    "true_outflows": 4921.12,
+    "true_outflows": 4933.37,
     "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
@@ -16,10 +16,10 @@
       "outflows": 0
     },
     "wf": {
-      "balance": 2796.22,
+      "balance": 1796.22,
       "is_credit": true,
       "period_label": "Live",
-      "wf_checking": 500
+      "wf_checking": 0
     },
     "td": {
       "balance": 0,
@@ -119,8 +119,8 @@
       "mask": "3068",
       "type": "depository",
       "subtype": "checking",
-      "balance": 500,
-      "available": 500,
+      "balance": 0,
+      "available": null,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -147,8 +147,8 @@
       "mask": "9762",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 2794.23,
-      "available": 155,
+      "balance": 1794.23,
+      "available": 333,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -287,7 +287,7 @@
       "mask": "7397",
       "type": "investment",
       "subtype": "crypto exchange",
-      "balance": 11.29,
+      "balance": 11.02,
       "available": null,
       "is_credit": false,
       "is_loan": false,
@@ -301,8 +301,8 @@
       "mask": "7724",
       "type": "investment",
       "subtype": "brokerage",
-      "balance": 58376.75,
-      "available": 16973.9,
+      "balance": 59377.39,
+      "available": 9581.09,
       "is_credit": false,
       "is_loan": false,
       "is_checking": false,
@@ -310,10 +310,10 @@
     }
   ],
   "net_worth": {
-    "total_checking": 77289.45,
-    "total_credit": 4072.4999999999995,
+    "total_checking": 77790.09,
+    "total_credit": 3072.5,
     "total_loans": 384060.32,
-    "net": -310843.37
+    "net": -309342.73
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -331,7 +331,7 @@
     "Shopping": 17072.1,
     "Amazon": 3560.1400000000003,
     "Kids": 8453.71,
-    "Groceries": 9367.75,
+    "Groceries": 9380,
     "Restaurants & food": 5663.08,
     "Health & personal care": 3304.8300000000004,
     "Temple & gifts": 343.76,
@@ -601,7 +601,16 @@
       "period_label": "October 2026"
     }
   ],
-  "pending_transactions": [],
+  "pending_transactions": [
+    {
+      "date": "12-18",
+      "desc": "Deccan Halal Mart",
+      "amount": 12.25,
+      "category": "Groceries",
+      "bank": "BofA",
+      "pending": true
+    }
+  ],
   "detected_recurring": [
     {
       "desc": "ShopRite",
@@ -798,10 +807,10 @@
     {
       "desc": "Deccan Halal Mart",
       "category": "Groceries",
-      "count": 24,
+      "count": 25,
       "months": 6,
-      "avg_amount": 27.8,
-      "last_amount": 23.96
+      "avg_amount": 27.18,
+      "last_amount": 12.25
     },
     {
       "desc": "Netlify Fy",
@@ -1585,7 +1594,7 @@
       "income": 16652.78,
       "bofa_income": 16652.78,
       "td_income": 0,
-      "outflows": 4921.12,
+      "outflows": 4933.37,
       "xoom": 0,
       "investments": 0
     }
@@ -10253,12 +10262,12 @@
         "Kids": 834.2,
         "Travel & fun": 1983.42,
         "Restaurants & food": 446.34,
-        "Groceries": 318.08,
+        "Groceries": 330.33,
         "Amazon": 245.13,
         "Health & personal care": 0.3,
         "Gas & car": 82.75
       },
-      "total": 5005.35,
+      "total": 5017.6,
       "transactions": [
         {
           "id": "Mm41XXQDq0tj64Z9mPYpHVX0eB9AjZtpZ4vJE",
@@ -10853,6 +10862,20 @@
           "date": "12-17",
           "desc": "Deccan Halal Mart",
           "amount": 23.96,
+          "category": "Groceries",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
+          "mask": "2776",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "OY7vVyOXkETbqNvdvqYzf98k47k0K6fgmVBBo",
+          "date": "12-18",
+          "desc": "Deccan Halal Mart",
+          "amount": 12.25,
           "category": "Groceries",
           "city": null,
           "state": null,
@@ -30302,7 +30325,7 @@
       "nickname": "wf",
       "name": "WELLS FARGO ACTIVE CASH VISA CARD ...9762",
       "mask": "9762",
-      "balance": 2794.23,
+      "balance": 1794.23,
       "limit": 3000,
       "payments": [
         {
@@ -30353,7 +30376,7 @@
       "statement_date": "2026-12-02",
       "statement_date_estimated": true,
       "paid_since_statement": 0,
-      "remaining_due": 2794.23
+      "remaining_due": 1794.23
     },
     {
       "bank": "BofA",
@@ -30511,8 +30534,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-18T11:01:53.980Z",
-  "rebuilt_at": "2026-12-18T11:01:54.631Z",
+  "generated_at": "2026-12-18T23:01:52.543Z",
+  "rebuilt_at": "2026-12-18T23:01:53.201Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -30555,7 +30578,7 @@
           "8036",
           "9762"
         ],
-        "txns": 687,
+        "txns": 690,
         "pages": 2,
         "truncated": false,
         "last_txn": "2026-12-18"
@@ -30591,7 +30614,7 @@
           "5677",
           "9715"
         ],
-        "txns": 418,
+        "txns": 419,
         "pages": 2,
         "truncated": false,
         "last_txn": "2026-12-18"
@@ -30655,7 +30678,7 @@
       "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1541,
+    "txns_fetched": 1545,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
