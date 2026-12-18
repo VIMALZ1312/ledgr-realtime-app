@@ -1,6 +1,6 @@
 {
   "kpis": {
-    "income": 8826.38,
+    "income": 16652.78,
     "income_period": "December 2026",
     "true_outflows": 4921.12,
     "outflows_period": "December 2026",
@@ -9,7 +9,7 @@
   },
   "accounts": {
     "bofa": {
-      "balance": 17814.94,
+      "balance": 17804.28,
       "is_checking": true,
       "period_label": "Live",
       "payroll": 0,
@@ -91,8 +91,8 @@
       "mask": "7309",
       "type": "depository",
       "subtype": "checking",
-      "balance": 370.28,
-      "available": 359.62,
+      "balance": 359.62,
+      "available": 4710.43,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -148,7 +148,7 @@
       "type": "credit",
       "subtype": "credit card",
       "balance": 2794.23,
-      "available": 170,
+      "available": 155,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -189,8 +189,8 @@
       "mask": "2776",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 479.3,
-      "available": 1720.7,
+      "balance": 503.26,
+      "available": 1696.74,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -218,7 +218,7 @@
       "type": "depository",
       "subtype": "checking",
       "balance": 17196.51,
-      "available": 17196.51,
+      "available": 20672.1,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -310,10 +310,10 @@
     }
   ],
   "net_worth": {
-    "total_checking": 77300.11,
-    "total_credit": 4048.54,
+    "total_checking": 77289.45,
+    "total_credit": 4072.4999999999995,
     "total_loans": 384060.32,
-    "net": -310808.75
+    "net": -310843.37
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -601,24 +601,7 @@
       "period_label": "October 2026"
     }
   ],
-  "pending_transactions": [
-    {
-      "date": "12-17",
-      "desc": "Planet Fitness",
-      "amount": 10.66,
-      "category": "Healthcare",
-      "bank": "BofA",
-      "pending": true
-    },
-    {
-      "date": "12-16",
-      "desc": "Deccan Halal Mart",
-      "amount": 23.96,
-      "category": "Groceries",
-      "bank": "BofA",
-      "pending": true
-    }
-  ],
+  "pending_transactions": [],
   "detected_recurring": [
     {
       "desc": "ShopRite",
@@ -1599,8 +1582,8 @@
     {
       "period": "2026-12",
       "period_label": "December 2026",
-      "income": 8826.380000000001,
-      "bofa_income": 8826.380000000001,
+      "income": 16652.78,
+      "bofa_income": 16652.78,
       "td_income": 0,
       "outflows": 4921.12,
       "xoom": 0,
@@ -10376,10 +10359,10 @@
           "refund": false
         },
         {
-          "id": "L5rDppkLPvtzwXZdAx63uaJvN0eP1XcZZgNeD",
-          "date": "12-17",
-          "desc": "Planet Fitness",
-          "amount": 10.66,
+          "id": "Dj3r99XK7PtMqRzA1B8acn9Ba3bKvzHwwbMDd",
+          "date": "12-16",
+          "desc": "Verizon",
+          "amount": 392.89,
           "category": "Recurring",
           "city": null,
           "state": null,
@@ -10390,10 +10373,10 @@
           "refund": false
         },
         {
-          "id": "Dj3r99XK7PtMqRzA1B8acn9Ba3bKvzHwwbMDd",
-          "date": "12-16",
-          "desc": "Verizon",
-          "amount": 392.89,
+          "id": "4dabAA5zkOCQ0VdKkajnh33maaZ9j9CJxDZx1",
+          "date": "12-17",
+          "desc": "Planet Fitness",
+          "amount": 10.66,
           "category": "Recurring",
           "city": null,
           "state": null,
@@ -10866,8 +10849,8 @@
           "refund": false
         },
         {
-          "id": "Ba0w5xVjnAHRoQw4wo3XhODpN8gz1Xs39DrRj",
-          "date": "12-16",
+          "id": "eYoneDMaRPTzEQX8XErJHrrLn6woxLUnkxPQ3",
+          "date": "12-17",
           "desc": "Deccan Halal Mart",
           "amount": 23.96,
           "category": "Groceries",
@@ -29638,8 +29621,8 @@
         "other_in": 40.71
       },
       "spent": {
-        "total": 11287.13,
-        "purchases": 4970.73,
+        "total": 11321.75,
+        "purchases": 5005.35,
         "refunds": 84.23,
         "loans": 4100.68,
         "fees": 7,
@@ -29655,7 +29638,7 @@
         "total": 5358.25
       },
       "by_category": {
-        "Recurring": 969.16,
+        "Recurring": 979.82,
         "Sent to India": 1836.95,
         "TV & streaming": 63.16,
         "Zelle to people": 36,
@@ -29663,7 +29646,7 @@
         "Shopping": 52.15,
         "Travel & fun": 1983.42,
         "Restaurants & food": 446.34,
-        "Groceries": 294.12,
+        "Groceries": 318.08,
         "Amazon": 245.13,
         "Gas & car": 82.75,
         "Health & personal care": 0.3
@@ -30192,6 +30175,24 @@
           "g": "Refunds & cashback",
           "b": "Wells Fargo",
           "k": "9762"
+        },
+        {
+          "id": "4dabAA5zkOCQ0VdKkajnh33maaZ9j9CJxDZx1",
+          "d": "12-17",
+          "n": "Planet Fitness",
+          "a": 10.66,
+          "g": "Recurring",
+          "b": "BofA",
+          "k": "7309"
+        },
+        {
+          "id": "eYoneDMaRPTzEQX8XErJHrrLn6woxLUnkxPQ3",
+          "d": "12-17",
+          "n": "Deccan Halal Mart",
+          "a": 23.96,
+          "g": "Groceries",
+          "b": "BofA",
+          "k": "2776"
         }
       ],
       "tx_moved": [
@@ -30205,7 +30206,7 @@
           "k": "7309"
         }
       ],
-      "days": 17,
+      "days": 18,
       "days_in_month": 31
     }
   },
@@ -30359,7 +30360,7 @@
       "nickname": "wifebofa",
       "name": "Customized Cash Rewards Visa Signature",
       "mask": "2776",
-      "balance": 479.3,
+      "balance": 503.26,
       "limit": 2200,
       "payments": [
         {
@@ -30410,7 +30411,7 @@
       "statement_date": "2026-12-03",
       "statement_date_estimated": true,
       "paid_since_statement": 0,
-      "remaining_due": 479.3
+      "remaining_due": 503.26
     },
     {
       "bank": "Robinhood",
@@ -30510,8 +30511,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-17T23:01:54.727Z",
-  "rebuilt_at": "2026-12-17T23:01:55.392Z",
+  "generated_at": "2026-12-18T11:01:53.980Z",
+  "rebuilt_at": "2026-12-18T11:01:54.631Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -30539,10 +30540,10 @@
           "7309",
           "8206"
         ],
-        "txns": 278,
+        "txns": 279,
         "pages": 1,
         "truncated": false,
-        "last_txn": "2026-12-17"
+        "last_txn": "2026-12-18"
       },
       {
         "nickname": "wf",
@@ -30557,7 +30558,7 @@
         "txns": 687,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-12-17"
+        "last_txn": "2026-12-18"
       },
       {
         "nickname": "pnc",
@@ -30590,10 +30591,10 @@
           "5677",
           "9715"
         ],
-        "txns": 417,
+        "txns": 418,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-12-16"
+        "last_txn": "2026-12-18"
       },
       {
         "nickname": "zillow",
@@ -30646,15 +30647,15 @@
       "discover",
       "zillow",
       "robin",
-      "bofa",
       "wifebofa",
+      "bofa",
       "wf"
     ],
     "refresh_errors": {
       "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1539,
+    "txns_fetched": 1541,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
