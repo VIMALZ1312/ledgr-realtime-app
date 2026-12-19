@@ -2,21 +2,21 @@
   "kpis": {
     "income": 16652.78,
     "income_period": "December 2026",
-    "true_outflows": 4933.37,
+    "true_outflows": 4983.55,
     "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
   },
   "accounts": {
     "bofa": {
-      "balance": 17804.28,
+      "balance": 25630.68,
       "is_checking": true,
       "period_label": "Live",
       "payroll": 0,
       "outflows": 0
     },
     "wf": {
-      "balance": 1796.22,
+      "balance": 1846.4,
       "is_credit": true,
       "period_label": "Live",
       "wf_checking": 0
@@ -91,7 +91,7 @@
       "mask": "7309",
       "type": "depository",
       "subtype": "checking",
-      "balance": 359.62,
+      "balance": 4710.43,
       "available": 4710.43,
       "is_credit": false,
       "is_loan": false,
@@ -147,7 +147,7 @@
       "mask": "9762",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 1794.23,
+      "balance": 1844.41,
       "available": 333,
       "is_credit": true,
       "is_loan": false,
@@ -217,7 +217,7 @@
       "mask": "9715",
       "type": "depository",
       "subtype": "checking",
-      "balance": 17196.51,
+      "balance": 20672.1,
       "available": 20672.1,
       "is_credit": false,
       "is_loan": false,
@@ -310,10 +310,10 @@
     }
   ],
   "net_worth": {
-    "total_checking": 77790.09,
-    "total_credit": 3072.5,
+    "total_checking": 85616.48999999999,
+    "total_credit": 3122.68,
     "total_loans": 384060.32,
-    "net": -309342.73
+    "net": -301566.51
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -325,7 +325,7 @@
   },
   "spending": {
     "TV & streaming": 512.5600000000001,
-    "Recurring": 10357.099999999999,
+    "Recurring": 10407.279999999999,
     "Gas & car": 3217.1800000000003,
     "Travel & fun": 9745,
     "Shopping": 17072.1,
@@ -653,6 +653,14 @@
       "last_amount": 20.09
     },
     {
+      "desc": "Simplisafe",
+      "category": "Shopping",
+      "count": 11,
+      "months": 11,
+      "avg_amount": 35.18,
+      "last_amount": 35.18
+    },
+    {
       "desc": "Walgreens",
       "category": "Healthcare",
       "count": 26,
@@ -675,14 +683,6 @@
       "months": 10,
       "avg_amount": 239.05,
       "last_amount": 266
-    },
-    {
-      "desc": "Simplisafe",
-      "category": "Shopping",
-      "count": 10,
-      "months": 10,
-      "avg_amount": 35.18,
-      "last_amount": 35.18
     },
     {
       "desc": "Delight Big Bazar",
@@ -893,6 +893,14 @@
       "last_amount": 263
     },
     {
+      "desc": "Anthropic",
+      "category": "Tech/Subs",
+      "count": 4,
+      "months": 4,
+      "avg_amount": 78.75,
+      "last_amount": 15
+    },
+    {
       "desc": "Trader Joe's",
       "category": "Groceries",
       "count": 4,
@@ -1014,14 +1022,6 @@
     },
     {
       "desc": "Claude Sub Anthropic.comca",
-      "category": "Tech/Subs",
-      "count": 3,
-      "months": 3,
-      "avg_amount": 100,
-      "last_amount": 100
-    },
-    {
-      "desc": "Anthropic",
       "category": "Tech/Subs",
       "count": 3,
       "months": 3,
@@ -1594,7 +1594,7 @@
       "income": 16652.78,
       "bofa_income": 16652.78,
       "td_income": 0,
-      "outflows": 4933.37,
+      "outflows": 4983.55,
       "xoom": 0,
       "investments": 0
     }
@@ -10256,7 +10256,7 @@
       "label": "December 2026",
       "period": "2026-12",
       "categories": {
-        "Recurring": 979.82,
+        "Recurring": 1030,
         "TV & streaming": 63.16,
         "Shopping": 52.15,
         "Kids": 834.2,
@@ -10267,7 +10267,7 @@
         "Health & personal care": 0.3,
         "Gas & car": 82.75
       },
-      "total": 5017.6,
+      "total": 5067.78,
       "transactions": [
         {
           "id": "Mm41XXQDq0tj64Z9mPYpHVX0eB9AjZtpZ4vJE",
@@ -10730,6 +10730,34 @@
           "mask": "9762",
           "pending": false,
           "refund": true
+        },
+        {
+          "id": "Xx5JzwLjJkIB1Xggg3Y1T1nDZBQp8xudZNBAL",
+          "date": "12-18",
+          "desc": "Simplisafe",
+          "amount": 35.18,
+          "category": "Recurring",
+          "city": null,
+          "state": "MA",
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "NyoKzMbvKZSa5M999Yz5COa0KpRzkYcoE6Be6",
+          "date": "12-18",
+          "desc": "Anthropic",
+          "amount": 15,
+          "category": "Recurring",
+          "city": null,
+          "state": null,
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
         },
         {
           "id": "K7KyXPmNBgCRMgyXyMzyF7QZNenZ75Tmoj67d",
@@ -17178,6 +17206,16 @@
       "category": "Refund",
       "city": null,
       "state": "CA",
+      "period": "2026-12",
+      "period_label": "December 2026"
+    },
+    {
+      "date": "12-18",
+      "desc": "Simplisafe",
+      "amount": 35.18,
+      "category": "Shopping",
+      "city": null,
+      "state": "MA",
       "period": "2026-12",
       "period_label": "December 2026"
     },
@@ -29637,15 +29675,15 @@
     },
     "2026-12": {
       "income": {
-        "total": 8367.09,
-        "salary": 8326.38,
+        "total": 16693.49,
+        "salary": 16652.78,
         "zelle_in": 0,
         "interest": 0,
         "other_in": 40.71
       },
       "spent": {
-        "total": 11321.75,
-        "purchases": 5005.35,
+        "total": 11371.93,
+        "purchases": 5055.53,
         "refunds": 84.23,
         "loans": 4100.68,
         "fees": 7,
@@ -29657,11 +29695,11 @@
         "invested": 100
       },
       "internal": {
-        "count": 9,
-        "total": 5358.25
+        "count": 12,
+        "total": 6858.25
       },
       "by_category": {
-        "Recurring": 979.82,
+        "Recurring": 1030,
         "Sent to India": 1836.95,
         "TV & streaming": 63.16,
         "Zelle to people": 36,
@@ -29674,7 +29712,9 @@
         "Gas & car": 82.75,
         "Health & personal care": 0.3
       },
-      "ai": {},
+      "ai": {
+        "Anthropic": 15
+      },
       "fees": [
         {
           "date": "2026-12-10",
@@ -29734,6 +29774,33 @@
           "d": "12-04",
           "n": "WIPRO LTD DES:PAYROLL ID:XXXXX5864078ZSL INDN:VIST",
           "a": 3475.57,
+          "g": "Salary",
+          "b": "BofA",
+          "k": "9715"
+        },
+        {
+          "id": "AAPabb7DoLFLkOwXorY9h0d8mwOgaYUwxv6yK",
+          "d": "12-18",
+          "n": "VERIZON V3 DES:DIR DEP ID:NJ2551601 INDN:LOGANATHA",
+          "a": 4350.81,
+          "g": "Salary",
+          "b": "BofA",
+          "k": "7309"
+        },
+        {
+          "id": "rk1yvE9PyBCz8ARRRxe8fPND4xvYpzFVkLOq7",
+          "d": "12-18",
+          "n": "VERIZON V3 DIR DEP 121226 NJ2551601 LOGANATHAN,VIM",
+          "a": 500,
+          "g": "Salary",
+          "b": "Wells Fargo",
+          "k": "3068"
+        },
+        {
+          "id": "mYm6ek4p1vTxjayVyjbAtq7D787Xevt3nEpYa",
+          "d": "12-18",
+          "n": "WIPRO LTD DES:PAYROLL ID:XXXXX8013601ZSL INDN:VIST",
+          "a": 3475.59,
           "g": "Salary",
           "b": "BofA",
           "k": "9715"
@@ -30216,6 +30283,24 @@
           "g": "Groceries",
           "b": "BofA",
           "k": "2776"
+        },
+        {
+          "id": "Xx5JzwLjJkIB1Xggg3Y1T1nDZBQp8xudZNBAL",
+          "d": "12-18",
+          "n": "Simplisafe",
+          "a": 35.18,
+          "g": "Recurring",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
+          "id": "NyoKzMbvKZSa5M999Yz5COa0KpRzkYcoE6Be6",
+          "d": "12-18",
+          "n": "Anthropic",
+          "a": 15,
+          "g": "Recurring",
+          "b": "Wells Fargo",
+          "k": "9762"
         }
       ],
       "tx_moved": [
@@ -30229,49 +30314,11 @@
           "k": "7309"
         }
       ],
-      "days": 18,
+      "days": 19,
       "days_in_month": 31
     }
   },
   "cards": [
-    {
-      "bank": "Discover",
-      "nickname": "discover",
-      "name": "Discover it",
-      "mask": "0494",
-      "balance": 0,
-      "limit": null,
-      "payments": [
-        {
-          "date": "2026-11-17",
-          "amount": 10.2,
-          "pending": false
-        },
-        {
-          "date": "2026-09-17",
-          "amount": 37,
-          "pending": false
-        },
-        {
-          "date": "2026-07-17",
-          "amount": 74,
-          "pending": false
-        },
-        {
-          "date": "2026-06-17",
-          "amount": 50,
-          "pending": false
-        }
-      ],
-      "source": "estimated",
-      "due_date": "2026-12-18",
-      "due_basis": "statement closed ~2026-11-23 (interest posted) + 25 days",
-      "due_estimated": true,
-      "statement_date": "2026-11-23",
-      "statement_date_estimated": true,
-      "paid_since_statement": 0,
-      "remaining_due": 0
-    },
     {
       "bank": "Wells Fargo",
       "nickname": "wf",
@@ -30325,9 +30372,19 @@
       "nickname": "wf",
       "name": "WELLS FARGO ACTIVE CASH VISA CARD ...9762",
       "mask": "9762",
-      "balance": 1794.23,
+      "balance": 1844.41,
       "limit": 3000,
       "payments": [
+        {
+          "date": "2026-12-18",
+          "amount": 500,
+          "pending": false
+        },
+        {
+          "date": "2026-12-18",
+          "amount": 500,
+          "pending": false
+        },
         {
           "date": "2026-11-23",
           "amount": 2629.04,
@@ -30357,16 +30414,6 @@
           "date": "2026-10-27",
           "amount": 1210,
           "pending": false
-        },
-        {
-          "date": "2026-10-05",
-          "amount": 384.23,
-          "pending": false
-        },
-        {
-          "date": "2026-09-30",
-          "amount": 18.76,
-          "pending": false
         }
       ],
       "source": "estimated",
@@ -30375,8 +30422,8 @@
       "due_estimated": true,
       "statement_date": "2026-12-02",
       "statement_date_estimated": true,
-      "paid_since_statement": 0,
-      "remaining_due": 1794.23
+      "paid_since_statement": 1000,
+      "remaining_due": 1844.41
     },
     {
       "bank": "BofA",
@@ -30484,9 +30531,9 @@
       "due_date": "2027-01-12",
       "due_basis": "late fee on 2026-10-13 (posted the day after the due date)",
       "due_estimated": true,
-      "statement_date": "2026-11-19",
+      "statement_date": "2026-12-19",
       "statement_date_estimated": true,
-      "paid_since_statement": 25,
+      "paid_since_statement": 0,
       "remaining_due": 773.02
     },
     {
@@ -30507,6 +30554,44 @@
       "due_date": "2027-01-14",
       "due_basis": "the day you usually pay this card",
       "due_estimated": true,
+      "paid_since_statement": 0,
+      "remaining_due": 0
+    },
+    {
+      "bank": "Discover",
+      "nickname": "discover",
+      "name": "Discover it",
+      "mask": "0494",
+      "balance": 0,
+      "limit": null,
+      "payments": [
+        {
+          "date": "2026-11-17",
+          "amount": 10.2,
+          "pending": false
+        },
+        {
+          "date": "2026-09-17",
+          "amount": 37,
+          "pending": false
+        },
+        {
+          "date": "2026-07-17",
+          "amount": 74,
+          "pending": false
+        },
+        {
+          "date": "2026-06-17",
+          "amount": 50,
+          "pending": false
+        }
+      ],
+      "source": "estimated",
+      "due_date": "2027-01-18",
+      "due_basis": "statement closed ~2026-11-23 (interest posted) + 25 days",
+      "due_estimated": true,
+      "statement_date": "2026-11-23",
+      "statement_date_estimated": true,
       "paid_since_statement": 0,
       "remaining_due": 0
     },
@@ -30534,8 +30619,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-18T23:01:52.543Z",
-  "rebuilt_at": "2026-12-18T23:01:53.201Z",
+  "generated_at": "2026-12-19T11:01:50.750Z",
+  "rebuilt_at": "2026-12-19T11:01:51.427Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -30578,7 +30663,7 @@
           "8036",
           "9762"
         ],
-        "txns": 690,
+        "txns": 692,
         "pages": 2,
         "truncated": false,
         "last_txn": "2026-12-18"
@@ -30669,16 +30754,16 @@
       "pnc",
       "discover",
       "zillow",
-      "robin",
       "wifebofa",
       "bofa",
+      "robin",
       "wf"
     ],
     "refresh_errors": {
       "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1545,
+    "txns_fetched": 1547,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
