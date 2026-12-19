@@ -218,7 +218,7 @@
       "type": "depository",
       "subtype": "checking",
       "balance": 20672.1,
-      "available": 20672.1,
+      "available": 20589.1,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -30619,8 +30619,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-19T11:01:50.750Z",
-  "rebuilt_at": "2026-12-19T11:01:51.427Z",
+  "generated_at": "2026-12-19T23:01:51.911Z",
+  "rebuilt_at": "2026-12-19T23:01:52.641Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -30699,10 +30699,10 @@
           "5677",
           "9715"
         ],
-        "txns": 419,
+        "txns": 420,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-12-18"
+        "last_txn": "2026-12-19"
       },
       {
         "nickname": "zillow",
@@ -30754,16 +30754,16 @@
       "pnc",
       "discover",
       "zillow",
+      "robin",
       "wifebofa",
       "bofa",
-      "robin",
       "wf"
     ],
     "refresh_errors": {
       "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1547,
+    "txns_fetched": 1548,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
