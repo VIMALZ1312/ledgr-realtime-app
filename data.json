@@ -2,7 +2,7 @@
   "kpis": {
     "income": 16652.78,
     "income_period": "December 2026",
-    "true_outflows": 5085.62,
+    "true_outflows": 5935.14,
     "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
@@ -16,7 +16,7 @@
       "outflows": 0
     },
     "wf": {
-      "balance": 1846.4,
+      "balance": 2678.2299999999996,
       "is_credit": true,
       "period_label": "Live",
       "wf_checking": 0
@@ -92,7 +92,7 @@
       "type": "depository",
       "subtype": "checking",
       "balance": 4710.43,
-      "available": 4710.43,
+      "available": 4192.74,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -147,8 +147,8 @@
       "mask": "9762",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 1844.41,
-      "available": 324,
+      "balance": 2676.24,
+      "available": 318,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -311,9 +311,9 @@
   ],
   "net_worth": {
     "total_checking": 85616.48999999999,
-    "total_credit": 3134.93,
+    "total_credit": 3966.7599999999998,
     "total_loans": 384060.32,
-    "net": -301578.76
+    "net": -302410.59
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -325,15 +325,15 @@
   },
   "spending": {
     "TV & streaming": 512.5600000000001,
-    "Recurring": 10407.279999999999,
+    "Recurring": 10416.279999999999,
     "Gas & car": 3217.1800000000003,
     "Travel & fun": 9745,
     "Shopping": 17072.1,
-    "Amazon": 3560.1400000000003,
+    "Amazon": 3574.2700000000004,
     "Kids": 8453.71,
     "Groceries": 9415.470000000001,
     "Restaurants & food": 5669.55,
-    "Health & personal care": 3304.8300000000004,
+    "Health & personal care": 4131.22,
     "Temple & gifts": 343.76,
     "Home & help": 1671.1299999999999,
     "Legal & immigration": 5096.13,
@@ -604,6 +604,14 @@
   ],
   "pending_transactions": [
     {
+      "date": "12-21",
+      "desc": "Walgreens",
+      "amount": 17.69,
+      "category": "Healthcare",
+      "bank": "BofA",
+      "pending": true
+    },
+    {
       "date": "12-19",
       "desc": "ShopRite",
       "amount": 35.47,
@@ -640,9 +648,9 @@
     {
       "desc": "Amazon",
       "category": "Shopping",
-      "count": 115,
+      "count": 116,
       "months": 12,
-      "avg_amount": 27.8,
+      "avg_amount": 27.68,
       "last_amount": 28.95
     },
     {
@@ -680,9 +688,9 @@
     {
       "desc": "Walgreens",
       "category": "Healthcare",
-      "count": 26,
+      "count": 27,
       "months": 11,
-      "avg_amount": 30.02,
+      "avg_amount": 29.57,
       "last_amount": 3.26
     },
     {
@@ -1478,6 +1486,14 @@
       "last_amount": 9
     },
     {
+      "desc": "Netlify",
+      "category": "Tech/Subs",
+      "count": 2,
+      "months": 2,
+      "avg_amount": 9,
+      "last_amount": 9
+    },
+    {
       "desc": "PAYPAL DES:PURCHASE ID:FACEBOOKTEC INDN:VIMAL RAJ LOGANATHAN CO ID:PAYPALSI77 WEB",
       "category": "Tech/Subs",
       "count": 3,
@@ -1611,7 +1627,7 @@
       "income": 16652.78,
       "bofa_income": 16652.78,
       "td_income": 0,
-      "outflows": 5085.62,
+      "outflows": 5935.14,
       "xoom": 0,
       "investments": 0
     }
@@ -10273,19 +10289,19 @@
       "label": "December 2026",
       "period": "2026-12",
       "categories": {
-        "Recurring": 1030,
+        "Recurring": 1039,
         "TV & streaming": 63.16,
         "Shopping": 52.15,
+        "Health & personal care": 826.69,
         "Kids": 834.2,
         "Travel & fun": 1983.42,
         "Restaurants & food": 452.81,
         "Groceries": 365.8,
-        "Amazon": 245.13,
-        "Health & personal care": 0.3,
+        "Amazon": 259.26,
         "Gas & car": 82.75,
         "Other": 60.13
       },
-      "total": 5169.85,
+      "total": 6019.37,
       "transactions": [
         {
           "id": "Mm41XXQDq0tj64Z9mPYpHVX0eB9AjZtpZ4vJE",
@@ -10405,6 +10421,20 @@
           "desc": "Planet Fitness",
           "amount": 10.66,
           "category": "Recurring",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "jJEy77qLQxHNznaqxjJAhmEBM05B06iRRwaZd",
+          "mask": "7309",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "r9Mgnn0ZYDi69ke8XmQ7I3wmBymJk7Cre3av6",
+          "date": "12-21",
+          "desc": "Walgreens",
+          "amount": 17.69,
+          "category": "Health & personal care",
           "city": null,
           "state": null,
           "bank": "BofA",
@@ -10771,6 +10801,48 @@
           "category": "Recurring",
           "city": null,
           "state": null,
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "a95VzAknVQhwQ5ggg4E1SbX6xw37jyF9ERomQ",
+          "date": "12-20",
+          "desc": "Netlify",
+          "amount": 9,
+          "category": "Recurring",
+          "city": null,
+          "state": "CA",
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "x4Kjxg6kjZH970PPPNzecoB50NxMrdsJnYZ96",
+          "date": "12-19",
+          "desc": "Amazon",
+          "amount": 14.13,
+          "category": "Amazon",
+          "city": null,
+          "state": null,
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "JPXqzL8rqZCpyZAAAde1SYmp0MQ7oefXn6jeO",
+          "date": "12-18",
+          "desc": "Wenqing Zhang Dds",
+          "amount": 808.7,
+          "category": "Health & personal care",
+          "city": "North Brunswick",
+          "state": "NJ",
           "bank": "Wells Fargo",
           "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
           "mask": "9762",
@@ -17276,6 +17348,16 @@
       "category": "Shopping",
       "city": null,
       "state": "MA",
+      "period": "2026-12",
+      "period_label": "December 2026"
+    },
+    {
+      "date": "12-20",
+      "desc": "Netlify",
+      "amount": 9,
+      "category": "Tech/Subs",
+      "city": null,
+      "state": "CA",
       "period": "2026-12",
       "period_label": "December 2026"
     },
@@ -29742,8 +29824,8 @@
         "other_in": 40.71
       },
       "spent": {
-        "total": 11384.18,
-        "purchases": 5067.78,
+        "total": 12216.01,
+        "purchases": 5899.61,
         "refunds": 84.23,
         "loans": 4100.68,
         "fees": 7,
@@ -29759,7 +29841,7 @@
         "total": 6858.25
       },
       "by_category": {
-        "Recurring": 1030,
+        "Recurring": 1039,
         "Sent to India": 1836.95,
         "TV & streaming": 63.16,
         "Zelle to people": 36,
@@ -29768,9 +29850,9 @@
         "Travel & fun": 1983.42,
         "Restaurants & food": 446.34,
         "Groceries": 330.33,
-        "Amazon": 245.13,
+        "Amazon": 259.26,
         "Gas & car": 82.75,
-        "Health & personal care": 0.3
+        "Health & personal care": 809
       },
       "ai": {
         "Anthropic": 15
@@ -30363,6 +30445,24 @@
           "k": "9762"
         },
         {
+          "id": "JPXqzL8rqZCpyZAAAde1SYmp0MQ7oefXn6jeO",
+          "d": "12-18",
+          "n": "Wenqing Zhang Dds",
+          "a": 808.7,
+          "g": "Health & personal care",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
+          "id": "x4Kjxg6kjZH970PPPNzecoB50NxMrdsJnYZ96",
+          "d": "12-19",
+          "n": "Amazon",
+          "a": 14.13,
+          "g": "Amazon",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
           "id": "XYkZOX8aJgTogwZ3ZgEpsjkoqBD7reIzeR6zg",
           "d": "12-19",
           "n": "Deccan Halal Mart",
@@ -30370,6 +30470,15 @@
           "g": "Groceries",
           "b": "BofA",
           "k": "2776"
+        },
+        {
+          "id": "a95VzAknVQhwQ5ggg4E1SbX6xw37jyF9ERomQ",
+          "d": "12-20",
+          "n": "Netlify",
+          "a": 9,
+          "g": "Recurring",
+          "b": "Wells Fargo",
+          "k": "9762"
         }
       ],
       "tx_moved": [
@@ -30383,7 +30492,7 @@
           "k": "7309"
         }
       ],
-      "days": 20,
+      "days": 21,
       "days_in_month": 31
     }
   },
@@ -30391,57 +30500,9 @@
     {
       "bank": "Wells Fargo",
       "nickname": "wf",
-      "name": "WELLS FARGO REFLECT VISA CARD ...8036",
-      "mask": "8036",
-      "balance": 1.99,
-      "limit": 1000,
-      "payments": [
-        {
-          "date": "2026-08-14",
-          "amount": 11.5,
-          "pending": false
-        },
-        {
-          "date": "2026-06-18",
-          "amount": 33.97,
-          "pending": false
-        },
-        {
-          "date": "2026-06-14",
-          "amount": 150.15,
-          "pending": false
-        },
-        {
-          "date": "2026-05-08",
-          "amount": 85.06,
-          "pending": false
-        },
-        {
-          "date": "2026-02-27",
-          "amount": 112.13,
-          "pending": false
-        },
-        {
-          "date": "2026-02-01",
-          "amount": 460.29,
-          "pending": false
-        }
-      ],
-      "source": "estimated",
-      "due_date": "2026-12-20",
-      "due_basis": "statement closed ~2026-11-25 (interest posted) + 25 days",
-      "due_estimated": true,
-      "statement_date": "2026-11-25",
-      "statement_date_estimated": true,
-      "paid_since_statement": 0,
-      "remaining_due": 1.99
-    },
-    {
-      "bank": "Wells Fargo",
-      "nickname": "wf",
       "name": "WELLS FARGO ACTIVE CASH VISA CARD ...9762",
       "mask": "9762",
-      "balance": 1844.41,
+      "balance": 2676.24,
       "limit": 3000,
       "payments": [
         {
@@ -30492,7 +30553,7 @@
       "statement_date": "2026-12-02",
       "statement_date_estimated": true,
       "paid_since_statement": 1000,
-      "remaining_due": 1844.41
+      "remaining_due": 2676.24
     },
     {
       "bank": "BofA",
@@ -30665,6 +30726,54 @@
       "remaining_due": 0
     },
     {
+      "bank": "Wells Fargo",
+      "nickname": "wf",
+      "name": "WELLS FARGO REFLECT VISA CARD ...8036",
+      "mask": "8036",
+      "balance": 1.99,
+      "limit": 1000,
+      "payments": [
+        {
+          "date": "2026-08-14",
+          "amount": 11.5,
+          "pending": false
+        },
+        {
+          "date": "2026-06-18",
+          "amount": 33.97,
+          "pending": false
+        },
+        {
+          "date": "2026-06-14",
+          "amount": 150.15,
+          "pending": false
+        },
+        {
+          "date": "2026-05-08",
+          "amount": 85.06,
+          "pending": false
+        },
+        {
+          "date": "2026-02-27",
+          "amount": 112.13,
+          "pending": false
+        },
+        {
+          "date": "2026-02-01",
+          "amount": 460.29,
+          "pending": false
+        }
+      ],
+      "source": "estimated",
+      "due_date": "2027-01-20",
+      "due_basis": "statement closed ~2026-11-25 (interest posted) + 25 days",
+      "due_estimated": true,
+      "statement_date": "2026-11-25",
+      "statement_date_estimated": true,
+      "paid_since_statement": 0,
+      "remaining_due": 1.99
+    },
+    {
       "bank": "Discover",
       "nickname": "discover",
       "name": "VentureOne",
@@ -30688,8 +30797,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-20T23:01:52.504Z",
-  "rebuilt_at": "2026-12-20T23:01:53.158Z",
+  "generated_at": "2026-12-21T11:01:56.794Z",
+  "rebuilt_at": "2026-12-21T11:01:57.446Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -30717,10 +30826,10 @@
           "7309",
           "8206"
         ],
-        "txns": 279,
+        "txns": 281,
         "pages": 1,
         "truncated": false,
-        "last_txn": "2026-12-18"
+        "last_txn": "2026-12-21"
       },
       {
         "nickname": "wf",
@@ -30732,10 +30841,10 @@
           "8036",
           "9762"
         ],
-        "txns": 692,
+        "txns": 695,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-12-18"
+        "last_txn": "2026-12-20"
       },
       {
         "nickname": "pnc",
@@ -30771,7 +30880,7 @@
         "txns": 422,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-12-20"
+        "last_txn": "2026-12-21"
       },
       {
         "nickname": "zillow",
@@ -30832,7 +30941,7 @@
       "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1551,
+    "txns_fetched": 1556,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
