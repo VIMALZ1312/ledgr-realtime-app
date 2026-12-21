@@ -2,7 +2,7 @@
   "kpis": {
     "income": 16652.78,
     "income_period": "December 2026",
-    "true_outflows": 5935.14,
+    "true_outflows": 5979.34,
     "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
@@ -273,8 +273,8 @@
       "mask": "1345",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 773.02,
-      "available": 9166,
+      "balance": 788.46,
+      "available": 9151,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -311,9 +311,9 @@
   ],
   "net_worth": {
     "total_checking": 85616.48999999999,
-    "total_credit": 3966.7599999999998,
+    "total_credit": 3982.2,
     "total_loans": 384060.32,
-    "net": -302410.59
+    "net": -302426.03
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -328,7 +328,7 @@
     "Recurring": 10416.279999999999,
     "Gas & car": 3217.1800000000003,
     "Travel & fun": 9745,
-    "Shopping": 17072.1,
+    "Shopping": 17116.3,
     "Amazon": 3574.2700000000004,
     "Kids": 8453.71,
     "Groceries": 9415.470000000001,
@@ -628,6 +628,14 @@
       "pending": true
     },
     {
+      "date": "12-21",
+      "desc": "Walmart",
+      "amount": 44.2,
+      "category": "Shopping",
+      "bank": "BofA",
+      "pending": true
+    },
+    {
       "date": "12-20",
       "desc": "Rte Gas",
       "amount": 60.13,
@@ -710,20 +718,20 @@
       "last_amount": 266
     },
     {
+      "desc": "Walmart",
+      "category": "Shopping",
+      "count": 27,
+      "months": 10,
+      "avg_amount": 37.18,
+      "last_amount": 60.46
+    },
+    {
       "desc": "Delight Big Bazar",
       "category": "Groceries",
       "count": 15,
       "months": 9,
       "avg_amount": 54.12,
       "last_amount": 42.93
-    },
-    {
-      "desc": "Walmart",
-      "category": "Shopping",
-      "count": 26,
-      "months": 9,
-      "avg_amount": 36.91,
-      "last_amount": 60.46
     },
     {
       "desc": "Apple",
@@ -1627,7 +1635,7 @@
       "income": 16652.78,
       "bofa_income": 16652.78,
       "td_income": 0,
-      "outflows": 5935.14,
+      "outflows": 5979.34,
       "xoom": 0,
       "investments": 0
     }
@@ -10291,7 +10299,7 @@
       "categories": {
         "Recurring": 1039,
         "TV & streaming": 63.16,
-        "Shopping": 52.15,
+        "Shopping": 96.35,
         "Health & personal care": 826.69,
         "Kids": 834.2,
         "Travel & fun": 1983.42,
@@ -10301,7 +10309,7 @@
         "Gas & car": 82.75,
         "Other": 60.13
       },
-      "total": 6019.37,
+      "total": 6063.57,
       "transactions": [
         {
           "id": "Mm41XXQDq0tj64Z9mPYpHVX0eB9AjZtpZ4vJE",
@@ -11025,6 +11033,20 @@
           "category": "Restaurants & food",
           "city": "North Brunswick",
           "state": "NJ",
+          "bank": "BofA",
+          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
+          "mask": "2776",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "pwX1ex4pBrHyoNAPAoZbubVr3rwORxC4aJobA",
+          "date": "12-21",
+          "desc": "Walmart",
+          "amount": 44.2,
+          "category": "Shopping",
+          "city": null,
+          "state": null,
           "bank": "BofA",
           "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
           "mask": "2776",
@@ -29824,11 +29846,11 @@
         "other_in": 40.71
       },
       "spent": {
-        "total": 12216.01,
+        "total": 12231.45,
         "purchases": 5899.61,
         "refunds": 84.23,
         "loans": 4100.68,
-        "fees": 7,
+        "fees": 22.44,
         "zelle_out": 456,
         "other_out": 0,
         "india": 1836.95
@@ -29863,6 +29885,12 @@
           "desc": "MONTHLY SERVICE CHARGE VR",
           "amount": 7,
           "label": "maintenance"
+        },
+        {
+          "date": "2026-12-20",
+          "desc": "Interest Charge",
+          "amount": 15.44,
+          "label": "interest"
         }
       ],
       "big": [],
@@ -30479,6 +30507,15 @@
           "g": "Recurring",
           "b": "Wells Fargo",
           "k": "9762"
+        },
+        {
+          "id": "j1ZvRq5RrmCVPV7YLg8XHQepP777enieV6vdZ",
+          "d": "12-20",
+          "n": "Interest Charge",
+          "a": 15.44,
+          "g": "Bank & card fees",
+          "b": "Robinhood",
+          "k": "1345"
         }
       ],
       "tx_moved": [
@@ -30618,7 +30655,7 @@
       "nickname": "robin",
       "name": "Robinhood Credit Card",
       "mask": "1345",
-      "balance": 773.02,
+      "balance": 788.46,
       "limit": 10000,
       "payments": [
         {
@@ -30661,10 +30698,10 @@
       "due_date": "2027-01-12",
       "due_basis": "late fee on 2026-10-13 (posted the day after the due date)",
       "due_estimated": true,
-      "statement_date": "2026-12-19",
+      "statement_date": "2026-12-20",
       "statement_date_estimated": true,
       "paid_since_statement": 0,
-      "remaining_due": 773.02
+      "remaining_due": 788.46
     },
     {
       "bank": "BofA",
@@ -30797,8 +30834,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-21T11:01:56.794Z",
-  "rebuilt_at": "2026-12-21T11:01:57.446Z",
+  "generated_at": "2026-12-21T12:13:12.618Z",
+  "rebuilt_at": "2026-12-21T12:13:13.287Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -30877,7 +30914,7 @@
           "5677",
           "9715"
         ],
-        "txns": 422,
+        "txns": 423,
         "pages": 2,
         "truncated": false,
         "last_txn": "2026-12-21"
@@ -30919,7 +30956,7 @@
           "7397",
           "7724"
         ],
-        "txns": 94,
+        "txns": 95,
         "pages": 1,
         "truncated": false,
         "last_txn": "2026-12-20"
@@ -30932,16 +30969,16 @@
       "pnc",
       "discover",
       "zillow",
-      "robin",
-      "wifebofa",
+      "wf",
       "bofa",
-      "wf"
+      "wifebofa",
+      "robin"
     ],
     "refresh_errors": {
       "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1556,
+    "txns_fetched": 1558,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
