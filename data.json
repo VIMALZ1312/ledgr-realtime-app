@@ -2,7 +2,7 @@
   "kpis": {
     "income": 16652.78,
     "income_period": "December 2026",
-    "true_outflows": 6050.25,
+    "true_outflows": 6046.65,
     "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
@@ -287,7 +287,7 @@
       "mask": "7397",
       "type": "investment",
       "subtype": "crypto exchange",
-      "balance": 10.7,
+      "balance": 11.01,
       "available": null,
       "is_credit": false,
       "is_loan": false,
@@ -301,8 +301,8 @@
       "mask": "7724",
       "type": "investment",
       "subtype": "brokerage",
-      "balance": 59574.37,
-      "available": 19616.15,
+      "balance": 59471.78,
+      "available": 19632.91,
       "is_credit": false,
       "is_loan": false,
       "is_checking": false,
@@ -310,10 +310,10 @@
     }
   ],
   "net_worth": {
-    "total_checking": 85212.78,
+    "total_checking": 85110.19,
     "total_credit": 4084.2699999999995,
     "total_loans": 384060.32,
-    "net": -302931.81
+    "net": -303034.4
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -328,7 +328,7 @@
     "Recurring": 10416.279999999999,
     "Gas & car": 3277.3100000000004,
     "Travel & fun": 9745,
-    "Shopping": 17116.3,
+    "Shopping": 17156.9,
     "Amazon": 3574.2700000000004,
     "Kids": 8453.71,
     "Groceries": 9415.470000000001,
@@ -612,6 +612,14 @@
       "pending": true
     },
     {
+      "date": "12-22",
+      "desc": "Walmart",
+      "amount": 40.6,
+      "category": "Shopping",
+      "bank": "BofA",
+      "pending": true
+    },
+    {
       "date": "12-21",
       "desc": "The Black Horse Tavern & Pub",
       "amount": 70.91,
@@ -696,9 +704,9 @@
     {
       "desc": "Walmart",
       "category": "Shopping",
-      "count": 27,
+      "count": 29,
       "months": 10,
-      "avg_amount": 37.18,
+      "avg_amount": 34.49,
       "last_amount": 60.46
     },
     {
@@ -1611,7 +1619,7 @@
       "income": 16652.78,
       "bofa_income": 16652.78,
       "td_income": 0,
-      "outflows": 6050.25,
+      "outflows": 6046.65,
       "xoom": 0,
       "investments": 0
     }
@@ -10275,7 +10283,7 @@
       "categories": {
         "Recurring": 1039,
         "TV & streaming": 63.16,
-        "Shopping": 96.35,
+        "Shopping": 136.95,
         "Health & personal care": 826.69,
         "Kids": 834.2,
         "Travel & fun": 1983.42,
@@ -10285,7 +10293,7 @@
         "Gas & car": 142.88,
         "Other": 70.91
       },
-      "total": 6134.48,
+      "total": 6175.08,
       "transactions": [
         {
           "id": "Mm41XXQDq0tj64Z9mPYpHVX0eB9AjZtpZ4vJE",
@@ -11028,6 +11036,34 @@
           "mask": "2776",
           "pending": false,
           "refund": false
+        },
+        {
+          "id": "OY7vVyOXkETbqNvdvqYRsB4J1Mp41YCxzZ93L",
+          "date": "12-22",
+          "desc": "Walmart",
+          "amount": 40.6,
+          "category": "Shopping",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
+          "mask": "2776",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "MVjkYBJRygcMbvkqkbx3IvPLrZkPrAFX7BwVv",
+          "date": "12-22",
+          "desc": "Walmart",
+          "amount": -44.2,
+          "category": "Refund",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
+          "mask": "2776",
+          "pending": false,
+          "refund": true
         },
         {
           "id": "RBp67wo7eEtByBDLrnvkCEqyAKdwrkHePe0Q5",
@@ -30874,8 +30910,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-22T12:57:04.314Z",
-  "rebuilt_at": "2026-12-22T12:57:04.973Z",
+  "generated_at": "2026-12-22T23:01:53.398Z",
+  "rebuilt_at": "2026-12-22T23:01:54.066Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -30954,10 +30990,10 @@
           "5677",
           "9715"
         ],
-        "txns": 423,
+        "txns": 425,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-12-21"
+        "last_txn": "2026-12-22"
       },
       {
         "nickname": "zillow",
@@ -31006,8 +31042,8 @@
       "td (NO_ACCOUNTS)"
     ],
     "forced_refresh": [
-      "pnc",
       "discover",
+      "pnc",
       "zillow",
       "robin",
       "wifebofa",
@@ -31018,7 +31054,7 @@
       "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1561,
+    "txns_fetched": 1563,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
