@@ -2,14 +2,14 @@
   "kpis": {
     "income": 16652.78,
     "income_period": "December 2026",
-    "true_outflows": 5979.34,
+    "true_outflows": 6050.25,
     "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
   },
   "accounts": {
     "bofa": {
-      "balance": 25630.68,
+      "balance": 25029.989999999998,
       "is_checking": true,
       "period_label": "Live",
       "payroll": 0,
@@ -91,8 +91,8 @@
       "mask": "7309",
       "type": "depository",
       "subtype": "checking",
-      "balance": 4710.43,
-      "available": 4192.74,
+      "balance": 4192.74,
+      "available": 3692.74,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -148,7 +148,7 @@
       "type": "credit",
       "subtype": "credit card",
       "balance": 2676.24,
-      "available": 308,
+      "available": 274,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -189,8 +189,8 @@
       "mask": "2776",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 515.51,
-      "available": 1684.49,
+      "balance": 557.45,
+      "available": 1642.55,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -217,7 +217,7 @@
       "mask": "9715",
       "type": "depository",
       "subtype": "checking",
-      "balance": 20672.1,
+      "balance": 20589.1,
       "available": 20589.1,
       "is_credit": false,
       "is_loan": false,
@@ -273,8 +273,8 @@
       "mask": "1345",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 788.46,
-      "available": 9151,
+      "balance": 848.59,
+      "available": 9081,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -310,10 +310,10 @@
     }
   ],
   "net_worth": {
-    "total_checking": 85813.47,
-    "total_credit": 3982.2,
+    "total_checking": 85212.78,
+    "total_credit": 4084.2699999999995,
     "total_loans": 384060.32,
-    "net": -302229.05
+    "net": -302931.81
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -326,7 +326,7 @@
   "spending": {
     "TV & streaming": 512.5600000000001,
     "Recurring": 10416.279999999999,
-    "Gas & car": 3217.1800000000003,
+    "Gas & car": 3277.3100000000004,
     "Travel & fun": 9745,
     "Shopping": 17116.3,
     "Amazon": 3574.2700000000004,
@@ -338,7 +338,7 @@
     "Home & help": 1671.1299999999999,
     "Legal & immigration": 5096.13,
     "Zelle to people": 101,
-    "Other": 60.13,
+    "Other": 70.91,
     "Taxes & govt": 17896.32,
     "Bank & card fees": 13.23
   },
@@ -605,30 +605,6 @@
   "pending_transactions": [
     {
       "date": "12-21",
-      "desc": "Walgreens",
-      "amount": 17.69,
-      "category": "Healthcare",
-      "bank": "BofA",
-      "pending": true
-    },
-    {
-      "date": "12-19",
-      "desc": "ShopRite",
-      "amount": 35.47,
-      "category": "Groceries",
-      "bank": "BofA",
-      "pending": true
-    },
-    {
-      "date": "12-20",
-      "desc": "Dunkin'",
-      "amount": 6.47,
-      "category": "Restaurants",
-      "bank": "BofA",
-      "pending": true
-    },
-    {
-      "date": "12-21",
       "desc": "Walmart",
       "amount": 44.2,
       "category": "Shopping",
@@ -636,10 +612,10 @@
       "pending": true
     },
     {
-      "date": "12-20",
-      "desc": "Rte Gas",
-      "amount": 60.13,
-      "category": "Gas/Travel",
+      "date": "12-21",
+      "desc": "The Black Horse Tavern & Pub",
+      "amount": 70.91,
+      "category": "Restaurants",
       "bank": "Robinhood",
       "pending": true
     }
@@ -1635,7 +1611,7 @@
       "income": 16652.78,
       "bofa_income": 16652.78,
       "td_income": 0,
-      "outflows": 5979.34,
+      "outflows": 6050.25,
       "xoom": 0,
       "investments": 0
     }
@@ -10306,10 +10282,10 @@
         "Restaurants & food": 452.81,
         "Groceries": 365.8,
         "Amazon": 259.26,
-        "Gas & car": 82.75,
-        "Other": 60.13
+        "Gas & car": 142.88,
+        "Other": 70.91
       },
-      "total": 6063.57,
+      "total": 6134.48,
       "transactions": [
         {
           "id": "Mm41XXQDq0tj64Z9mPYpHVX0eB9AjZtpZ4vJE",
@@ -10438,7 +10414,7 @@
           "refund": false
         },
         {
-          "id": "r9Mgnn0ZYDi69ke8XmQ7I3wmBymJk7Cre3av6",
+          "id": "VwE6BB1bjmt1nKOLmADOI0k5nE3B9PIn8aav9",
           "date": "12-21",
           "desc": "Walgreens",
           "amount": 17.69,
@@ -10998,20 +10974,6 @@
           "refund": false
         },
         {
-          "id": "pwX1ex4pBrHyoNAPAoZpsnQmOPzjr6tABqaA8",
-          "date": "12-19",
-          "desc": "ShopRite",
-          "amount": 35.47,
-          "category": "Groceries",
-          "city": null,
-          "state": null,
-          "bank": "BofA",
-          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
-          "mask": "2776",
-          "pending": false,
-          "refund": false
-        },
-        {
           "id": "XYkZOX8aJgTogwZ3ZgEpsjkoqBD7reIzeR6zg",
           "date": "12-19",
           "desc": "Deccan Halal Mart",
@@ -11026,8 +10988,22 @@
           "refund": false
         },
         {
-          "id": "mYm6ek4p1vTxjayVyjbefqjr7MpX0mu8zeqpe",
-          "date": "12-20",
+          "id": "pwX1ex4pBrHyoNAPAoZbubVr3rwORxC4aJobA",
+          "date": "12-21",
+          "desc": "Walmart",
+          "amount": 44.2,
+          "category": "Shopping",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
+          "mask": "2776",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "ZYroVXRaZgTP54oKo5Ephyv50V08bEskgayxn",
+          "date": "12-21",
           "desc": "Dunkin'",
           "amount": 6.47,
           "category": "Restaurants & food",
@@ -11040,11 +11016,11 @@
           "refund": false
         },
         {
-          "id": "pwX1ex4pBrHyoNAPAoZbubVr3rwORxC4aJobA",
+          "id": "5PgVKn3LZdunz4Z9ZzD5t4rdX7X5k1F4nxEKp",
           "date": "12-21",
-          "desc": "Walmart",
-          "amount": 44.2,
-          "category": "Shopping",
+          "desc": "ShopRite",
+          "amount": 35.47,
+          "category": "Groceries",
           "city": null,
           "state": null,
           "bank": "BofA",
@@ -11082,12 +11058,26 @@
           "refund": false
         },
         {
-          "id": "L6O07ko7eVH9L96gKaNwHdZ5B6YbB6Umqw8Pp",
-          "date": "12-20",
+          "id": "rmOx5015oeI3Q3qxrK01HxV4nV1OYdHw4ZLJD",
+          "date": "12-21",
           "desc": "Rte Gas",
           "amount": 60.13,
-          "category": "Other",
+          "category": "Gas & car",
           "city": "North Brunswick",
+          "state": "NJ",
+          "bank": "Robinhood",
+          "account_id": "5MB5q7zqbKTgrg69ZA7muD1V9Od3wPU14MOok",
+          "mask": "1345",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "aZv1rq5rBpIbZbN4MYpoHw4VL4Jjdgf1kjAPN",
+          "date": "12-21",
+          "desc": "The Black Horse Tavern & Pub",
+          "amount": 70.91,
+          "category": "Other",
+          "city": "Mendham",
           "state": "NJ",
           "bank": "Robinhood",
           "account_id": "5MB5q7zqbKTgrg69ZA7muD1V9Od3wPU14MOok",
@@ -29846,12 +29836,12 @@
         "other_in": 40.71
       },
       "spent": {
-        "total": 12231.45,
-        "purchases": 5899.61,
+        "total": 12434.21,
+        "purchases": 6019.37,
         "refunds": 84.23,
         "loans": 4100.68,
         "fees": 22.44,
-        "zelle_out": 456,
+        "zelle_out": 539,
         "other_out": 0,
         "india": 1836.95
       },
@@ -29859,22 +29849,22 @@
         "invested": 100
       },
       "internal": {
-        "count": 12,
-        "total": 6858.25
+        "count": 13,
+        "total": 7358.25
       },
       "by_category": {
         "Recurring": 1039,
         "Sent to India": 1836.95,
         "TV & streaming": 63.16,
-        "Zelle to people": 36,
+        "Zelle to people": 119,
         "Kids": 1254.2,
         "Shopping": 52.15,
+        "Health & personal care": 826.69,
         "Travel & fun": 1983.42,
-        "Restaurants & food": 446.34,
-        "Groceries": 330.33,
+        "Restaurants & food": 452.81,
+        "Groceries": 365.8,
         "Amazon": 259.26,
-        "Gas & car": 82.75,
-        "Health & personal care": 809
+        "Gas & car": 142.88
       },
       "ai": {
         "Anthropic": 15
@@ -30516,6 +30506,51 @@
           "g": "Bank & card fees",
           "b": "Robinhood",
           "k": "1345"
+        },
+        {
+          "id": "VwE6BB1bjmt1nKOLmADOI0k5nE3B9PIn8aav9",
+          "d": "12-21",
+          "n": "Walgreens",
+          "a": 17.69,
+          "g": "Health & personal care",
+          "b": "BofA",
+          "k": "7309"
+        },
+        {
+          "id": "aYQMpdmRV6T7gOM4Mgo9Cw4Vg9gbpyI1AOqen",
+          "d": "12-21",
+          "n": "Zelle payment to Priyadresses Conf# tb2tv9wuq",
+          "a": 83,
+          "g": "Zelle to people",
+          "b": "BofA",
+          "k": "9715"
+        },
+        {
+          "id": "ZYroVXRaZgTP54oKo5Ephyv50V08bEskgayxn",
+          "d": "12-21",
+          "n": "Dunkin'",
+          "a": 6.47,
+          "g": "Restaurants & food",
+          "b": "BofA",
+          "k": "2776"
+        },
+        {
+          "id": "5PgVKn3LZdunz4Z9ZzD5t4rdX7X5k1F4nxEKp",
+          "d": "12-21",
+          "n": "ShopRite",
+          "a": 35.47,
+          "g": "Groceries",
+          "b": "BofA",
+          "k": "2776"
+        },
+        {
+          "id": "rmOx5015oeI3Q3qxrK01HxV4nV1OYdHw4ZLJD",
+          "d": "12-21",
+          "n": "Rte Gas",
+          "a": 60.13,
+          "g": "Gas & car",
+          "b": "Robinhood",
+          "k": "1345"
         }
       ],
       "tx_moved": [
@@ -30529,7 +30564,7 @@
           "k": "7309"
         }
       ],
-      "days": 21,
+      "days": 22,
       "days_in_month": 31
     }
   },
@@ -30597,7 +30632,7 @@
       "nickname": "wifebofa",
       "name": "Customized Cash Rewards Visa Signature",
       "mask": "2776",
-      "balance": 515.51,
+      "balance": 557.45,
       "limit": 2200,
       "payments": [
         {
@@ -30648,14 +30683,14 @@
       "statement_date": "2026-12-03",
       "statement_date_estimated": true,
       "paid_since_statement": 0,
-      "remaining_due": 515.51
+      "remaining_due": 557.45
     },
     {
       "bank": "Robinhood",
       "nickname": "robin",
       "name": "Robinhood Credit Card",
       "mask": "1345",
-      "balance": 788.46,
+      "balance": 848.59,
       "limit": 10000,
       "payments": [
         {
@@ -30701,7 +30736,7 @@
       "statement_date": "2026-12-20",
       "statement_date_estimated": true,
       "paid_since_statement": 0,
-      "remaining_due": 788.46
+      "remaining_due": 848.59
     },
     {
       "bank": "BofA",
@@ -30834,8 +30869,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-21T23:02:00.788Z",
-  "rebuilt_at": "2026-12-21T23:02:01.451Z",
+  "generated_at": "2026-12-22T11:01:54.368Z",
+  "rebuilt_at": "2026-12-22T11:01:55.032Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -30863,10 +30898,10 @@
           "7309",
           "8206"
         ],
-        "txns": 281,
+        "txns": 282,
         "pages": 1,
         "truncated": false,
-        "last_txn": "2026-12-21"
+        "last_txn": "2026-12-22"
       },
       {
         "nickname": "wf",
@@ -30956,10 +30991,10 @@
           "7397",
           "7724"
         ],
-        "txns": 95,
+        "txns": 96,
         "pages": 1,
         "truncated": false,
-        "last_txn": "2026-12-20"
+        "last_txn": "2026-12-21"
       }
     ],
     "failed": [
@@ -30969,16 +31004,16 @@
       "pnc",
       "discover",
       "zillow",
-      "wifebofa",
       "robin",
       "bofa",
+      "wifebofa",
       "wf"
     ],
     "refresh_errors": {
       "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1558,
+    "txns_fetched": 1560,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
