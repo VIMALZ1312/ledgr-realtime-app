@@ -274,7 +274,7 @@
       "type": "credit",
       "subtype": "credit card",
       "balance": 848.59,
-      "available": 9081,
+      "available": 9822,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -30694,6 +30694,11 @@
       "limit": 10000,
       "payments": [
         {
+          "date": "2026-12-22",
+          "amount": 741.31,
+          "pending": true
+        },
+        {
           "date": "2026-11-22",
           "amount": 25,
           "pending": false
@@ -30735,8 +30740,8 @@
       "due_estimated": true,
       "statement_date": "2026-12-20",
       "statement_date_estimated": true,
-      "paid_since_statement": 0,
-      "remaining_due": 848.59
+      "paid_since_statement": 741.31,
+      "remaining_due": 107.28
     },
     {
       "bank": "BofA",
@@ -30869,8 +30874,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-22T11:01:54.368Z",
-  "rebuilt_at": "2026-12-22T11:01:55.032Z",
+  "generated_at": "2026-12-22T12:57:04.314Z",
+  "rebuilt_at": "2026-12-22T12:57:04.973Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -30991,10 +30996,10 @@
           "7397",
           "7724"
         ],
-        "txns": 96,
+        "txns": 97,
         "pages": 1,
         "truncated": false,
-        "last_txn": "2026-12-21"
+        "last_txn": "2026-12-22"
       }
     ],
     "failed": [
@@ -31005,15 +31010,15 @@
       "discover",
       "zillow",
       "robin",
-      "bofa",
       "wifebofa",
+      "bofa",
       "wf"
     ],
     "refresh_errors": {
       "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1560,
+    "txns_fetched": 1561,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
