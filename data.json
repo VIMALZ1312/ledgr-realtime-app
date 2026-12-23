@@ -148,7 +148,7 @@
       "type": "credit",
       "subtype": "credit card",
       "balance": 2726.18,
-      "available": 248,
+      "available": 102,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -287,7 +287,7 @@
       "mask": "7397",
       "type": "investment",
       "subtype": "crypto exchange",
-      "balance": 11.01,
+      "balance": 11.06,
       "available": null,
       "is_credit": false,
       "is_loan": false,
@@ -301,8 +301,8 @@
       "mask": "7724",
       "type": "investment",
       "subtype": "brokerage",
-      "balance": 59471.78,
-      "available": 19632.91,
+      "balance": 58904.84,
+      "available": 16140.59,
       "is_credit": false,
       "is_loan": false,
       "is_checking": false,
@@ -310,10 +310,10 @@
     }
   ],
   "net_worth": {
-    "total_checking": 84610.19,
+    "total_checking": 84043.25,
     "total_credit": 3285.62,
     "total_loans": 384060.32,
-    "net": -302735.75
+    "net": -303302.69
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -31006,8 +31006,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-23T11:01:56.548Z",
-  "rebuilt_at": "2026-12-23T11:01:57.181Z",
+  "generated_at": "2026-12-23T23:01:54.187Z",
+  "rebuilt_at": "2026-12-23T23:01:54.839Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -31141,9 +31141,9 @@
       "pnc",
       "discover",
       "zillow",
+      "robin",
       "bofa",
       "wifebofa",
-      "robin",
       "wf"
     ],
     "refresh_errors": {
