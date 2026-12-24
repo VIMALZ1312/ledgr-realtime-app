@@ -2,14 +2,14 @@
   "kpis": {
     "income": 16652.78,
     "income_period": "December 2026",
-    "true_outflows": 6430.18,
+    "true_outflows": 6434.52,
     "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
   },
   "accounts": {
     "bofa": {
-      "balance": 24529.989999999998,
+      "balance": 23632.51,
       "is_checking": true,
       "period_label": "Live",
       "payroll": 0,
@@ -91,7 +91,7 @@
       "mask": "7309",
       "type": "depository",
       "subtype": "checking",
-      "balance": 3692.74,
+      "balance": 2795.26,
       "available": 2053.95,
       "is_credit": false,
       "is_loan": false,
@@ -148,7 +148,7 @@
       "type": "credit",
       "subtype": "credit card",
       "balance": 2726.18,
-      "available": 99,
+      "available": 79,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -287,7 +287,7 @@
       "mask": "7397",
       "type": "investment",
       "subtype": "crypto exchange",
-      "balance": 11.06,
+      "balance": 11.7,
       "available": null,
       "is_credit": false,
       "is_loan": false,
@@ -301,8 +301,8 @@
       "mask": "7724",
       "type": "investment",
       "subtype": "brokerage",
-      "balance": 58914.92,
-      "available": 16150.67,
+      "balance": 59191.5,
+      "available": 16267.21,
       "is_credit": false,
       "is_loan": false,
       "is_checking": false,
@@ -310,10 +310,10 @@
     }
   ],
   "net_worth": {
-    "total_checking": 84053.32999999999,
+    "total_checking": 83432.43,
     "total_credit": 3407.129999999999,
     "total_loans": 384060.32,
-    "net": -303414.12
+    "net": -304035.02
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -326,9 +326,9 @@
   "spending": {
     "TV & streaming": 512.5600000000001,
     "Recurring": 10687.439999999999,
-    "Gas & car": 3277.3100000000004,
+    "Gas & car": 3290.0700000000006,
     "Travel & fun": 9745,
-    "Shopping": 17170.46,
+    "Shopping": 17219.8,
     "Amazon": 3608.7799999999997,
     "Kids": 8453.71,
     "Groceries": 9415.470000000001,
@@ -609,6 +609,22 @@
       "category": "Shopping",
       "bank": "BofA",
       "pending": true
+    },
+    {
+      "date": "12-24",
+      "desc": "Walmart",
+      "amount": 49.34,
+      "category": "Shopping",
+      "bank": "BofA",
+      "pending": true
+    },
+    {
+      "date": "12-24",
+      "desc": "Sunoco",
+      "amount": 12.76,
+      "category": "Gas/Travel",
+      "bank": "BofA",
+      "pending": true
     }
   ],
   "detected_recurring": [
@@ -687,9 +703,9 @@
     {
       "desc": "Walmart",
       "category": "Shopping",
-      "count": 28,
+      "count": 30,
       "months": 10,
-      "avg_amount": 37.78,
+      "avg_amount": 34.98,
       "last_amount": 60.46
     },
     {
@@ -1341,6 +1357,14 @@
       "last_amount": 62.66
     },
     {
+      "desc": "Sunoco",
+      "category": "Gas/Travel",
+      "count": 2,
+      "months": 2,
+      "avg_amount": 45.19,
+      "last_amount": 77.61
+    },
+    {
       "desc": "Nj Motor Vehicle",
       "category": "Tax/Professional",
       "count": 2,
@@ -1602,7 +1626,7 @@
       "income": 16652.78,
       "bofa_income": 16652.78,
       "td_income": 0,
-      "outflows": 6430.18,
+      "outflows": 6434.52,
       "xoom": 0,
       "investments": 0
     }
@@ -10266,16 +10290,16 @@
       "categories": {
         "Recurring": 1310.16,
         "TV & streaming": 63.16,
-        "Shopping": 150.51,
+        "Shopping": 199.85,
         "Health & personal care": 826.69,
         "Kids": 834.2,
         "Travel & fun": 1983.42,
         "Restaurants & food": 543.82,
         "Groceries": 365.8,
         "Amazon": 293.77,
-        "Gas & car": 142.88
+        "Gas & car": 155.64
       },
-      "total": 6514.41,
+      "total": 6576.51,
       "transactions": [
         {
           "id": "Mm41XXQDq0tj64Z9mPYpHVX0eB9AjZtpZ4vJE",
@@ -11083,6 +11107,48 @@
           "category": "Shopping",
           "city": null,
           "state": "AR",
+          "bank": "BofA",
+          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
+          "mask": "2776",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "5PgVKn3LZdunz4Z9ZzDgT40kM5Pd3wIbDq0Yq",
+          "date": "12-24",
+          "desc": "Walmart",
+          "amount": -57.76,
+          "category": "Refund",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
+          "mask": "2776",
+          "pending": false,
+          "refund": true
+        },
+        {
+          "id": "odaDer4pmjibqVvavqZXCdzY7XoZ1pFdJ89VX",
+          "date": "12-24",
+          "desc": "Walmart",
+          "amount": 49.34,
+          "category": "Shopping",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
+          "mask": "2776",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "gYKXeP8anBT0bwg5gbKmcr8NB7xQ41t6xrjDP",
+          "date": "12-24",
+          "desc": "Sunoco",
+          "amount": 12.76,
+          "category": "Gas & car",
+          "city": "Waterfall",
+          "state": "PA",
           "bank": "BofA",
           "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
           "mask": "2776",
@@ -31031,8 +31097,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-24T11:01:56.509Z",
-  "rebuilt_at": "2026-12-24T11:01:57.162Z",
+  "generated_at": "2026-12-24T23:01:54.011Z",
+  "rebuilt_at": "2026-12-24T23:01:54.640Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -31111,10 +31177,10 @@
           "5677",
           "9715"
         ],
-        "txns": 424,
+        "txns": 427,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-12-23"
+        "last_txn": "2026-12-24"
       },
       {
         "nickname": "zillow",
@@ -31165,17 +31231,17 @@
     "forced_refresh": [
       "pnc",
       "discover",
-      "zillow",
       "robin",
       "wifebofa",
       "bofa",
-      "wf"
+      "wf",
+      "zillow"
     ],
     "refresh_errors": {
       "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1569,
+    "txns_fetched": 1572,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
