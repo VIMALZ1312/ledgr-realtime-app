@@ -2,7 +2,7 @@
   "kpis": {
     "income": 16652.78,
     "income_period": "December 2026",
-    "true_outflows": 6605.54,
+    "true_outflows": 6601.21,
     "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
@@ -225,6 +225,20 @@
       "is_savings": false
     },
     {
+      "bank": "Rocket Mortgage",
+      "nickname": "zillow",
+      "name": "*****4351",
+      "mask": "4351",
+      "type": "loan",
+      "subtype": "mortgage",
+      "balance": 384060.32,
+      "available": null,
+      "is_credit": false,
+      "is_loan": true,
+      "is_checking": false,
+      "is_savings": false
+    },
+    {
       "bank": "Discover",
       "nickname": "discover",
       "name": "Discover it",
@@ -298,8 +312,8 @@
   "net_worth": {
     "total_checking": 82691.12,
     "total_credit": 3578.1499999999996,
-    "total_loans": 0,
-    "net": 79112.97
+    "total_loans": 384060.32,
+    "net": -304947.35
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -681,9 +695,9 @@
     {
       "desc": "Walmart",
       "category": "Shopping",
-      "count": 28,
+      "count": 29,
       "months": 10,
-      "avg_amount": 37.48,
+      "avg_amount": 36.04,
       "last_amount": 60.46
     },
     {
@@ -1612,7 +1626,7 @@
       "income": 16652.78,
       "bofa_income": 16652.78,
       "td_income": 0,
-      "outflows": 6605.54,
+      "outflows": 6601.21,
       "xoom": 0,
       "investments": 0
     }
@@ -11154,6 +11168,20 @@
           "mask": "2776",
           "pending": false,
           "refund": false
+        },
+        {
+          "id": "A49dZ8N0QkcPzvd0dzJxiBnXRRQpD1UbVm57Y",
+          "date": "12-25",
+          "desc": "Walmart",
+          "amount": -4.33,
+          "category": "Refund",
+          "city": null,
+          "state": null,
+          "bank": "BofA",
+          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
+          "mask": "2776",
+          "pending": false,
+          "refund": true
         },
         {
           "id": "RBp67wo7eEtByBDLrnvkCEqyAKdwrkHePe0Q5",
@@ -31124,8 +31152,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-25T11:01:52.263Z",
-  "rebuilt_at": "2026-12-25T11:01:52.938Z",
+  "generated_at": "2026-12-25T16:20:35.398Z",
+  "rebuilt_at": "2026-12-25T16:20:36.048Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -31204,17 +31232,23 @@
           "5677",
           "9715"
         ],
-        "txns": 425,
+        "txns": 426,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-12-24"
+        "last_txn": "2026-12-25"
       },
       {
         "nickname": "zillow",
-        "ok": false,
-        "accounts": 0,
-        "error": "ITEM_LOGIN_REQUIRED",
-        "source": "PLAID_TOKEN_ZILLOW"
+        "ok": true,
+        "accounts": 1,
+        "source": "PLAID_TOKEN_ZILLOW",
+        "masks": [
+          "4351"
+        ],
+        "txns": 10,
+        "pages": 1,
+        "truncated": false,
+        "last_txn": "2026-12-10"
       },
       {
         "nickname": "discover",
@@ -31247,23 +31281,22 @@
       }
     ],
     "failed": [
-      "td (NO_ACCOUNTS)",
-      "zillow (ITEM_LOGIN_REQUIRED)"
+      "td (NO_ACCOUNTS)"
     ],
     "forced_refresh": [
-      "discover",
+      "zillow",
       "pnc",
+      "discover",
       "robin",
       "wifebofa",
-      "wf",
-      "bofa"
+      "bofa",
+      "wf"
     ],
     "refresh_errors": {
-      "td": "NO_ACCOUNTS",
-      "zillow": "ITEM_LOGIN_REQUIRED"
+      "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1563,
+    "txns_fetched": 1574,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
