@@ -392,6 +392,37 @@ body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:14.5px;-webk
   .kpi-row{grid-template-columns:1fr 1fr;}
   .kpi-val{font-size:18px;}
 }
+/* Income & card spend per person (Overview) */
+.pp-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+.pp-card{background:var(--s2);border-radius:14px;padding:10px 12px;min-width:0;}
+.pp-name{display:flex;align-items:center;gap:8px;font-size:13.5px;font-weight:800;margin-bottom:4px;}
+.pp-av{width:24px;height:24px;border-radius:50%;background:var(--p-lav);color:var(--purple);display:inline-flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;}
+.pp-row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 0;border-top:1px solid var(--border2);cursor:pointer;}
+.pp-row:hover .pp-v{text-decoration:underline;}
+.pp-l{font-size:12px;font-weight:700;}
+.pp-s{font-size:10.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:150px;}
+.pp-v{font-size:17px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap;}
+.pp-v.in{color:var(--green);}
+@media (max-width:420px){ .pp-grid{grid-template-columns:1fr;} }
+/* Recurring by date: name and amount kept close, in a statement-style column */
+.rc-main{max-width:420px;}
+.rc-line{display:grid;grid-template-columns:minmax(0,1fr) 76px;gap:10px;font-size:12.5px;line-height:1.55;}
+.rc-line-a{font-size:12.5px;font-weight:600;color:var(--text);text-align:right;}
+.rc-day{padding:8px 8px;gap:10px;}
+.rc-date{width:40px;padding:4px 0;}
+.rc-dnum{font-size:16px;}
+.rc-acct{font-size:10.5px;}
+.rc-right{min-width:76px;}
+/* Monthly Spend: compact, last 3 months, fits without scrolling */
+.ms-table{font-size:12.5px;}
+.ms-table th{padding:6px 6px;}
+.ms-table td{padding:3px 6px;}
+.ms-cat{min-width:0;max-width:170px;overflow:hidden;text-overflow:ellipsis;}
+.ms-icon{width:22px;height:22px;border-radius:7px;font-size:12px;margin-right:7px;}
+.ms-amt{padding:2px 6px;min-width:0;}
+.ms-kpis{margin-bottom:10px;gap:8px;}
+.ms-kpi{padding:9px 12px;}
+.ms-kpi-v{font-size:19px;}
 </style>
 <script>
 // ── Passcode lock ──
@@ -1183,6 +1214,7 @@ function renderDashboard(netBal, cashBal, cardBal){
   html += '<div class="dash-head"><span>'+mon+(partial ? ' · day '+b.m.days+' of '+b.m.days_in_month : '')+'</span><span>full bar = your usual month</span></div>';
   html += bar('sub', 'Subscriptions & recurring', b.paidSub, b.expSub, b.avg.sub, 'var(--p-lav)', '#b7abfb');
   html += bar('non', 'Everything else', b.paidNon, 0, b.avg.non, 'var(--p-peach)', '#f7bf98');
+  html += renderPeople(b);
 
   // 2b. Recurring grouped by date (how much leaves on each day), then the
   //     unusual-spending check against the previous 5 months.
@@ -1190,8 +1222,9 @@ function renderDashboard(netBal, cashBal, cardBal){
   html += renderMonthlySpend();
   html += renderUnusual(b);
 
-  // 3. Categories, biggest spend first
-  if(b.cats.length){
+  // 3. "Where it went" (this month's categories vs usual) was retired: the
+  //    Monthly Spend table above covers it with the average column.
+  if(false && b.cats.length){
     html += '<div class="panel dash-cats"><div class="panel-head"><div class="panel-title">Where it went · '+mon+'</div><div class="panel-action">vs usual</div></div>';
     b.cats.forEach(function(c, i){
       var col = DASH_COLORS[i % DASH_COLORS.length];
@@ -1206,6 +1239,57 @@ function renderDashboard(netBal, cashBal, cardBal){
     html += '<div style="font-size:11px;color:var(--muted);margin-top:8px">The tick marks your 6-month average for that category. Tap a row to see its transactions.</div></div>';
   }
   return html;
+}
+
+
+// ── Who earned & spent (Overview, under the two month bars) ────────────────
+// Vimal: income into BofA checking ••7309 and Wells Fargo checking; spend on
+// every credit card except the wife's BofA login. Chaitanya: income into BofA
+// checking ••9715; spend on the cards under the wife's BofA login (wifebofa).
+// Card spend only: checking-account bills (mortgage etc.) stay in the bars above.
+var PEOPLE = [
+  { name:'Vimal',     income:['7309','3068'], incomeLbl:'BofA ••7309 · Wells Fargo', cards:'others' },
+  { name:'Chaitanya', income:['9715'],        incomeLbl:'BofA ••9715',               cards:'wife' }
+];
+function personSplit(p){
+  var cf = (D.cashflow || {})[p]; if(!cf) return null;
+  var wifeCards = {}, otherCards = {};
+  (D.all_accounts || []).forEach(function(a){
+    if(!a.is_credit) return;
+    (bankKeyOf(a) === 'wifebofa' ? wifeCards : otherCards)[a.mask] = 1;
+  });
+  var tx = function(x){ return { id:x.id, date:x.d, desc:niceName(x.n), amount:x.a, bank:x.b, mask:x.k, category:x.g }; };
+  return PEOPLE.map(function(pp){
+    var inc = (cf.tx_in || []).filter(function(x){ return pp.income.indexOf(x.k) >= 0; });
+    var set = pp.cards === 'wife' ? wifeCards : otherCards;
+    var out = (cf.tx_out || []).filter(function(x){ return set[x.k]; });
+    var cardNames = Object.keys(set).map(function(m){
+      var a = (D.all_accounts || []).filter(function(z){ return z.mask === m; })[0];
+      return a ? (BANK_SHORT[a.bank] || a.bank) + ' ••' + m : '••' + m;
+    });
+    var sum = function(l){ return l.reduce(function(t,x){ return t + x.a; }, 0); };
+    return { name:pp.name, incomeLbl:pp.incomeLbl, cardLbl: pp.cards === 'wife' ? 'BofA card ••' + Object.keys(set).join(' ••') : cardNames.length + ' cards',
+             cardTitle: cardNames.join(', '), inc:sum(inc), out:sum(out), incTx:inc.map(tx), outTx:out.map(tx) };
+  });
+}
+function renderPeople(b){
+  var rows = personSplit(b.cur); if(!rows) return '';
+  window._ppl = rows;
+  var mon = new Date(b.cur+'-15T00:00:00').toLocaleString('en-US',{month:'long'});
+  var html = '<div class="panel pp-panel"><div class="panel-head"><div class="panel-title">Income &amp; card spend · '+mon+'</div><div class="panel-action">tap a number</div></div>'
+    + '<div class="pp-grid">';
+  rows.forEach(function(r, i){
+    html += '<div class="pp-card">'
+      + '<div class="pp-name"><span class="pp-av">'+r.name[0]+'</span>'+esc(r.name)+'</div>'
+      + '<div class="pp-row" onclick="pplShow('+i+',\'in\')"><div><div class="pp-l">Income</div><div class="pp-s">'+esc(r.incomeLbl)+'</div></div><div class="pp-v in">'+fmt(r.inc)+'</div></div>'
+      + '<div class="pp-row" onclick="pplShow('+i+',\'out\')" title="'+esc(r.cardTitle)+'"><div><div class="pp-l">Card spend</div><div class="pp-s">'+esc(r.cardLbl)+'</div></div><div class="pp-v out">'+fmt(r.out)+'</div></div>'
+      + '</div>';
+  });
+  return html + '</div></div>';
+}
+function pplShow(i, dir){
+  var r = (window._ppl || [])[i]; if(!r) return;
+  showTxns(r.name + (dir === 'in' ? ' · income' : ' · card spend'), dir === 'in' ? r.incTx : r.outTx, dir === 'in' ? 'var(--green)' : 'var(--text)');
 }
 
 // ── Recurring by date (Overview, under "Everything else") ──────────────────
@@ -1747,12 +1831,13 @@ function renderMonthlySpend() {
   var ms = D.monthly_spending || {};
   var all = Object.keys(ms).sort();
   if(!all.length) return '';
-  if(!window._msRange){ var saved = 6; try { saved = +localStorage.getItem('lgr_ms_range') || 6; } catch(e) {} window._msRange = saved; }
-  var periods = all.slice(-window._msRange);           // oldest → newest
+  // Always the last 3 months on screen (older months stay in data.json). The
+  // "usual" / Avg figures use up to 6 full months so they stay meaningful.
+  var periods = all.slice(-3);                         // oldest → newest
   var cur = all[all.length-1];
   var cfCur = (D.cashflow || {})[cur];
   var partial = !!(cfCur && cfCur.days < cfCur.days_in_month);
-  var full = periods.filter(function(p){ return !(partial && p === cur); });   // months for "usual"
+  var full = all.filter(function(p){ return !(partial && p === cur); }).slice(-6);   // months for "usual"
   var cols = periods.slice().reverse();                  // newest first on screen
   var amt = function(p, c){ var v = ((ms[p] || {}).categories || {})[c] || 0; return v >= 0.5 ? v : 0; };
   // Mid-month, "usual" means usual by this day of the month, not a whole month.
@@ -1760,7 +1845,7 @@ function renderMonthlySpend() {
 
   var cats = {};
   periods.forEach(function(p){ Object.keys(ms[p].categories || {}).forEach(function(c){ if(c !== 'Refund') cats[c] = (cats[c] || 0) + amt(p, c); }); });
-  var catList = Object.keys(cats).filter(function(c){ return cats[c] >= 1; }).sort(function(a,b){ return cats[b] - cats[a]; });
+  var catList = Object.keys(cats).filter(function(c){ return cats[c] >= 1; }).sort(function(a,b){ return (amt(cur, b) - amt(cur, a)) || (cats[b] - cats[a]); });
   var monthTotal = function(p){ return catList.reduce(function(t,c){ return t + amt(p, c); }, 0); };
   var avgOf = function(f){ return full.length ? full.reduce(function(t,p){ return t + f(p); }, 0) / full.length : 0; };
   var curTotal = monthTotal(cur), usual = avgOf(monthTotal);
@@ -1778,9 +1863,7 @@ function renderMonthlySpend() {
 
   var html = '<div class="panel ms-panel" id="ms-panel">';
   html += '<div class="ms-head"><div><div class="panel-title">Monthly Spend</div>'
-    + '<div class="ms-sub">By category · tap any amount for its transactions</div></div>'
-    + '<div class="seg"><button class="seg-btn'+(window._msRange === 6 ? ' on' : '')+'" onclick="msRange(6)">6M</button>'
-    + '<button class="seg-btn'+(window._msRange === 12 ? ' on' : '')+'" onclick="msRange(12)">12M</button></div></div>';
+    + '<div class="ms-sub">Last 3 months · biggest this month first · Avg = last '+full.length+' full months · tap an amount</div></div></div>';
   html += '<div class="ms-kpis">'
     + '<div class="ms-kpi"><div class="ms-kpi-l">'+curName+(partial ? ' so far' : '')+'</div><div class="ms-kpi-v">'+fmt(curTotal)+'</div>'+pill(curTotal, usual * pace)+(partial ? '<span class="ms-kpi-n"> vs usual by day '+cfCur.days+'</span>' : '')+'</div>'
     + '<div class="ms-kpi"><div class="ms-kpi-l">Usual month</div><div class="ms-kpi-v">'+fmt(usual)+'</div><div class="ms-kpi-n">avg of '+full.length+' full month'+(full.length === 1 ? '' : 's')+'</div></div>'
@@ -1793,7 +1876,7 @@ function renderMonthlySpend() {
     var isCur = p === cur;
     html += '<th class="'+(isCur ? 'ms-cur' : '')+'">'+monShort(p)+(isCur && partial ? '<span class="ms-th-sub">so far</span>' : '<span class="ms-th-sub">'+p.slice(2,4)+'</span>')+'</th>';
   });
-  html += '<th class="ms-trend-h">Trend</th><th>Avg</th></tr></thead><tbody>';
+  html += '<th>Avg</th></tr></thead><tbody>';
 
   catList.forEach(function(cat, ci){
     var col = CAT_COLORS[cat] || '#8b8aa0';
@@ -1814,15 +1897,14 @@ function renderMonthlySpend() {
       var shade = Math.round(6 + a / rowMax * 26);
       html += '<td class="ms-cell'+(isCur ? ' ms-cur' : '')+'" onclick="_showMs(\''+key+'\',\''+col+'\',\''+q(cat+' · '+monShort(p)+' '+p.slice(0,4))+'\')">'
         + '<span class="ms-amt" style="background:color-mix(in srgb,'+col+' '+shade+'%,transparent)">'+fmt(a)+'</span>'
-        + (isCur ? pill(a, avg * pace) : '') + '</td>';
+        + '</td>';
     });
-    html += '<td class="ms-trend">'+msSpark(periods.map(function(p){ return amt(p, cat); }), col)+'</td>'
-      + '<td class="ms-avg">'+(avg ? fmt(avg) : '—')+'</td></tr>';
+    html += '<td class="ms-avg">'+(avg ? fmt(avg) : '—')+'</td></tr>';
   });
 
   html += '</tbody><tfoot><tr><td class="ms-cat ms-total-l">Total</td>';
   cols.forEach(function(p){ html += '<td class="ms-cell'+(p === cur ? ' ms-cur' : '')+'"><b>'+fmt(monthTotal(p))+'</b></td>'; });
-  html += '<td class="ms-trend">'+msSpark(periods.map(monthTotal), 'var(--accent)')+'</td><td class="ms-avg"><b>'+fmt(usual)+'</b></td></tr></tfoot></table></div>';
+  html += '<td class="ms-avg"><b>'+fmt(usual)+'</b></td></tr></tfoot></table></div>';
   html += '</div>';
   return html;
 }

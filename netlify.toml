@@ -36,6 +36,15 @@
 [functions."sync-scheduled"]
   schedule = "0 11,23 * * *"   # UTC
 
+# data.json holds every transaction and balance. The app reads it only through
+# /api/data (passcode-gated), so the copy that the "publish = ." build puts at
+# /data.json must never be served.
+[[redirects]]
+  from = "/data.json"
+  to = "/404"
+  status = 404
+  force = true
+
 # Friendly /api/* paths proxy to the functions so the frontend can use
 # same-origin relative URLs (no CORS, no Replit hostname).
 [[redirects]]
