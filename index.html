@@ -400,7 +400,7 @@ body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:14.5px;-webk
 .pp-row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 0;border-top:1px solid var(--border2);cursor:pointer;}
 .pp-row:hover .pp-v{text-decoration:underline;}
 .pp-l{font-size:12px;font-weight:700;}
-.pp-s{font-size:10.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:150px;}
+.pp-s{font-size:10.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:220px;}
 .pp-v{font-size:17px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap;}
 .pp-v.in{color:var(--green);}
 @media (max-width:420px){ .pp-grid{grid-template-columns:1fr;} }
@@ -1246,12 +1246,13 @@ function renderDashboard(netBal, cashBal, cardBal){
 // Vimal: income into BofA checking ••7309 and Wells Fargo checking; spend on
 // every credit card except the wife's BofA login, plus what leaves BofA checking
 // ••7309 (mortgage, loans, bills paid from checking). Chaitanya: income into
-// BofA checking ••9715; spend on the cards under the wife's BofA login.
+// BofA checking ••9715; spend on the cards under the wife's BofA login, plus
+// what leaves her checking ••9715.
 // tx_out already leaves out card payments and moves between our own accounts,
 // so counting checking alongside the cards does not double-count.
 var PEOPLE = [
   { name:'Vimal',     income:['7309','3068'], incomeLbl:'BofA ••7309 · Wells Fargo', cards:'others', checking:['7309'] },
-  { name:'Chaitanya', income:['9715'],        incomeLbl:'BofA ••9715',               cards:'wife',   checking:[] }
+  { name:'Chaitanya', income:['9715'],        incomeLbl:'BofA ••9715',               cards:'wife',   checking:['9715'] }
 ];
 function personSplit(p){
   var cf = (D.cashflow || {})[p]; if(!cf) return null;
@@ -1271,7 +1272,7 @@ function personSplit(p){
       return a ? (BANK_SHORT[a.bank] || a.bank) + ' ••' + m : '••' + m;
     });
     var sum = function(l){ return l.reduce(function(t,x){ return t + x.a; }, 0); };
-    return { name:pp.name, hasChk: chk.length > 0, incomeLbl:pp.incomeLbl, cardLbl: (pp.cards === 'wife' ? 'BofA card ••' + Object.keys(set).join(' ••') : cardNames.length + ' cards') + chk.map(function(m){ return ' + checking ••' + m; }).join(''),
+    return { name:pp.name, hasChk: chk.length > 0, incomeLbl:pp.incomeLbl, cardLbl: (pp.cards === 'wife' ? 'card ••' + Object.keys(set).join(' ••') : cardNames.length + ' cards') + chk.map(function(m){ return ' + checking ••' + m; }).join(''),
              cardTitle: cardNames.concat(chk.map(function(m){ return 'BofA checking ••' + m; })).join(', '), inc:sum(inc), out:sum(out), incTx:inc.map(tx), outTx:out.map(tx) };
   });
 }
