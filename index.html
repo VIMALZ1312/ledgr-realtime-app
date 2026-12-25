@@ -423,6 +423,19 @@ body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:14.5px;-webk
 .ms-kpis{margin-bottom:10px;gap:8px;}
 .ms-kpi{padding:9px 12px;}
 .ms-kpi-v{font-size:19px;}
+/* Person spend → categories modal */
+.pc-cat{display:grid;grid-template-columns:12px 22px minmax(0,1fr) auto;grid-template-rows:auto 4px;column-gap:8px;row-gap:5px;align-items:center;padding:9px 2px;border-bottom:1px solid var(--border2);cursor:pointer}
+.pc-cat:hover{background:var(--s2)}
+.pc-car{color:var(--muted2);font-size:10px;transition:transform .15s}
+.pc-cat.open .pc-car{transform:rotate(90deg)}
+.pc-ic{font-size:14px;text-align:center}
+.pc-n{font-size:13px;color:var(--text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pc-k{font-size:10px;color:var(--muted2);margin-left:6px;font-family:IBM Plex Mono,monospace}
+.pc-v{font-family:IBM Plex Mono,monospace;font-size:13px;color:var(--text)}
+.pc-bar{grid-column:3 / 5;height:4px;border-radius:2px;background:var(--s2);overflow:hidden}
+.pc-bar i{display:block;height:100%;border-radius:2px;opacity:.85}
+.pc-tx{padding:2px 0 8px 42px}
+@media (max-width:480px){.pc-tx{padding-left:8px}}
 </style>
 <script>
 // ── Passcode lock ──
@@ -1293,7 +1306,39 @@ function renderPeople(b){
 }
 function pplShow(i, dir){
   var r = (window._ppl || [])[i]; if(!r) return;
+  if(dir !== 'in') return pplCats(r);
   showTxns(r.name + (dir === 'in' ? ' · income' : (r.hasChk ? ' · spend' : ' · card spend')), dir === 'in' ? r.incTx : r.outTx, dir === 'in' ? 'var(--green)' : 'var(--text)');
+}
+
+// Spend → categories first (biggest first); tap a category to expand its transactions.
+function pplCats(r){
+  var title = r.name + (r.hasChk ? ' · spend' : ' · card spend');
+  var txns = r.outTx || [];
+  if(!txns.length) return showTxns(title, txns, 'var(--text)');
+  var groups = {};
+  txns.forEach(function(t){
+    var c = CAT_OVERRIDES[t.desc] || t.category || 'Other';
+    (groups[c] = groups[c] || []).push(t);
+  });
+  var sum = function(l){ return l.reduce(function(s,t){ return s + (t.amount || 0); }, 0); };
+  var list = Object.keys(groups).map(function(c){ return { c:c, l:groups[c], v:sum(groups[c]) }; })
+    .sort(function(a,b){ return b.v - a.v; });
+  var total = sum(txns), top = Math.max.apply(null, list.map(function(g){ return g.v; }).concat([1]));
+  var b = '<div style="font-family:IBM Plex Mono,monospace;font-size:18px;color:var(--text);margin-bottom:12px">'+fmt2(total)+'</div>';
+  list.forEach(function(g, k){
+    var col = CAT_COLORS[g.c] || 'var(--muted2)';
+    var w = Math.max(2, Math.round(Math.max(0, g.v) / top * 100));
+    b += '<div class="pc-cat" onclick="var n=this.nextElementSibling,o=n.style.display===\'none\';n.style.display=o?\'block\':\'none\';this.classList.toggle(\'open\',o)">'
+      + '<span class="pc-car">▸</span><span class="pc-ic">'+(CAT_ICONS[g.c] || '•')+'</span>'
+      + '<span class="pc-n">'+esc(g.c)+'<span class="pc-k">'+g.l.length+'</span></span>'
+      + '<span class="pc-v">'+fmt2(g.v)+'</span>'
+      + '<span class="pc-bar"><i style="width:'+w+'%;background:'+col+'"></i></span></div>'
+      + '<div class="pc-tx" style="display:none">';
+    g.l.slice().sort(function(a,b){ return (b.date||'').localeCompare(a.date||''); })
+      .forEach(function(t){ b += txnLine(t, 'var(--text)', ''); });
+    b += '</div>';
+  });
+  openModal(title, list.length + ' categories · ' + txns.length + ' transactions · tap to expand', b);
 }
 
 // ── Recurring by date (Overview, under "Everything else") ──────────────────
