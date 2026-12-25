@@ -2,21 +2,21 @@
   "kpis": {
     "income": 16652.78,
     "income_period": "December 2026",
-    "true_outflows": 6434.52,
+    "true_outflows": 6605.54,
     "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
   },
   "accounts": {
     "bofa": {
-      "balance": 23632.51,
+      "balance": 22891.199999999997,
       "is_checking": true,
       "period_label": "Live",
       "payroll": 0,
       "outflows": 0
     },
     "wf": {
-      "balance": 2728.1699999999996,
+      "balance": 2899.1899999999996,
       "is_credit": true,
       "period_label": "Live",
       "wf_checking": 0
@@ -91,7 +91,7 @@
       "mask": "7309",
       "type": "depository",
       "subtype": "checking",
-      "balance": 2795.26,
+      "balance": 2053.95,
       "available": 2053.95,
       "is_credit": false,
       "is_loan": false,
@@ -147,8 +147,8 @@
       "mask": "9762",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 2726.18,
-      "available": 79,
+      "balance": 2897.2,
+      "available": 78,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -225,20 +225,6 @@
       "is_savings": false
     },
     {
-      "bank": "Rocket Mortgage",
-      "nickname": "zillow",
-      "name": "*****4351",
-      "mask": "4351",
-      "type": "loan",
-      "subtype": "mortgage",
-      "balance": 384060.32,
-      "available": null,
-      "is_credit": false,
-      "is_loan": true,
-      "is_checking": false,
-      "is_savings": false
-    },
-    {
       "bank": "Discover",
       "nickname": "discover",
       "name": "Discover it",
@@ -310,10 +296,10 @@
     }
   ],
   "net_worth": {
-    "total_checking": 83432.43,
-    "total_credit": 3407.129999999999,
-    "total_loans": 384060.32,
-    "net": -304035.02
+    "total_checking": 82691.12,
+    "total_credit": 3578.1499999999996,
+    "total_loans": 0,
+    "net": 79112.97
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -325,15 +311,15 @@
   },
   "spending": {
     "TV & streaming": 512.5600000000001,
-    "Recurring": 10687.439999999999,
-    "Gas & car": 3290.0700000000006,
+    "Recurring": 10787.439999999999,
+    "Gas & car": 3315.0700000000006,
     "Travel & fun": 9745,
-    "Shopping": 17219.8,
+    "Shopping": 17162.04,
     "Amazon": 3608.7799999999997,
     "Kids": 8453.71,
     "Groceries": 9415.470000000001,
     "Restaurants & food": 5760.56,
-    "Health & personal care": 4131.22,
+    "Health & personal care": 4177.24,
     "Temple & gifts": 343.76,
     "Home & help": 1671.1299999999999,
     "Legal & immigration": 5096.13,
@@ -603,14 +589,6 @@
   ],
   "pending_transactions": [
     {
-      "date": "12-22",
-      "desc": "Walmart",
-      "amount": 57.76,
-      "category": "Shopping",
-      "bank": "BofA",
-      "pending": true
-    },
-    {
       "date": "12-24",
       "desc": "Walmart",
       "amount": 49.34,
@@ -703,9 +681,9 @@
     {
       "desc": "Walmart",
       "category": "Shopping",
-      "count": 30,
+      "count": 28,
       "months": 10,
-      "avg_amount": 34.98,
+      "avg_amount": 37.48,
       "last_amount": 60.46
     },
     {
@@ -733,6 +711,14 @@
       "last_amount": 82.65
     },
     {
+      "desc": "NJ E-ZPass",
+      "category": "Gas/Travel",
+      "count": 11,
+      "months": 8,
+      "avg_amount": 62.9,
+      "last_amount": 25
+    },
+    {
       "desc": "Dunkin'",
       "category": "Restaurants",
       "count": 11,
@@ -755,14 +741,6 @@
       "months": 7,
       "avg_amount": 105.18,
       "last_amount": 121.51
-    },
-    {
-      "desc": "NJ E-ZPass",
-      "category": "Gas/Travel",
-      "count": 10,
-      "months": 7,
-      "avg_amount": 66.68,
-      "last_amount": 25
     },
     {
       "desc": "Netflix",
@@ -911,10 +889,10 @@
     {
       "desc": "Anthropic",
       "category": "Tech/Subs",
-      "count": 4,
+      "count": 5,
       "months": 4,
-      "avg_amount": 78.75,
-      "last_amount": 15
+      "avg_amount": 83,
+      "last_amount": 100
     },
     {
       "desc": "Trader Joe's",
@@ -1349,6 +1327,14 @@
       "last_amount": 149
     },
     {
+      "desc": "Fresh Style Barbershop",
+      "category": "Healthcare",
+      "count": 3,
+      "months": 2,
+      "avg_amount": 49.04,
+      "last_amount": 46.02
+    },
+    {
       "desc": "UPS",
       "category": "Tech/Subs",
       "count": 2,
@@ -1626,7 +1612,7 @@
       "income": 16652.78,
       "bofa_income": 16652.78,
       "td_income": 0,
-      "outflows": 6434.52,
+      "outflows": 6605.54,
       "xoom": 0,
       "investments": 0
     }
@@ -10288,18 +10274,18 @@
       "label": "December 2026",
       "period": "2026-12",
       "categories": {
-        "Recurring": 1310.16,
+        "Recurring": 1410.16,
         "TV & streaming": 63.16,
-        "Shopping": 199.85,
-        "Health & personal care": 826.69,
+        "Shopping": 142.09,
+        "Health & personal care": 872.71,
         "Kids": 834.2,
         "Travel & fun": 1983.42,
         "Restaurants & food": 543.82,
         "Groceries": 365.8,
         "Amazon": 293.77,
-        "Gas & car": 155.64
+        "Gas & car": 180.64
       },
-      "total": 6576.51,
+      "total": 6689.77,
       "transactions": [
         {
           "id": "Mm41XXQDq0tj64Z9mPYpHVX0eB9AjZtpZ4vJE",
@@ -10904,6 +10890,48 @@
           "refund": false
         },
         {
+          "id": "qmD3Aq7139Se8XyyywaMHwBg8owOxaF1PAM8n",
+          "date": "12-23",
+          "desc": "Fresh Style BarberShop",
+          "amount": 46.02,
+          "category": "Health & personal care",
+          "city": null,
+          "state": null,
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "BMpnzkvyn0txKMooo4gJFvRmJ6vgkjtvQOXwQ",
+          "date": "12-23",
+          "desc": "NJ E-ZPass",
+          "amount": 25,
+          "category": "Gas & car",
+          "city": null,
+          "state": "NJ",
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "3rVJpdMRJzIDyEaaad5PfgoLPagEVzIPQOkwx",
+          "date": "12-23",
+          "desc": "Anthropic",
+          "amount": 100,
+          "category": "Recurring",
+          "city": null,
+          "state": null,
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
           "id": "K7KyXPmNBgCRMgyXyMzyF7QZNenZ75Tmoj67d",
           "date": "12-01",
           "desc": "Kumon",
@@ -11086,20 +11114,6 @@
           "refund": false
         },
         {
-          "id": "K7KyXPmNBgCRMgyXyM9YSkgyRq9n1ZHyK4DvV",
-          "date": "12-22",
-          "desc": "Walmart",
-          "amount": 57.76,
-          "category": "Shopping",
-          "city": null,
-          "state": null,
-          "bank": "BofA",
-          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
-          "mask": "2776",
-          "pending": false,
-          "refund": false
-        },
-        {
           "id": "pwX1ex4pBrHyoNAPAoZrIV0Dy6AVazUrne9xE",
           "date": "12-23",
           "desc": "Walmart",
@@ -11112,20 +11126,6 @@
           "mask": "2776",
           "pending": false,
           "refund": false
-        },
-        {
-          "id": "5PgVKn3LZdunz4Z9ZzDgT40kM5Pd3wIbDq0Yq",
-          "date": "12-24",
-          "desc": "Walmart",
-          "amount": -57.76,
-          "category": "Refund",
-          "city": null,
-          "state": null,
-          "bank": "BofA",
-          "account_id": "aYQMpdmRV6T7gOM4MgAPfQbXxN8n51iKae5JO",
-          "mask": "2776",
-          "pending": false,
-          "refund": true
         },
         {
           "id": "odaDer4pmjibqVvavqZXCdzY7XoZ1pFdJ89VX",
@@ -29982,8 +29982,8 @@
         "other_in": 40.71
       },
       "spent": {
-        "total": 13503.14,
-        "purchases": 6456.65,
+        "total": 13674.16,
+        "purchases": 6627.67,
         "refunds": 84.23,
         "loans": 4732.33,
         "fees": 22.44,
@@ -29995,25 +29995,25 @@
         "invested": 600
       },
       "internal": {
-        "count": 15,
-        "total": 8206.84
+        "count": 16,
+        "total": 8948.15
       },
       "by_category": {
-        "Recurring": 1310.16,
+        "Recurring": 1410.16,
         "Sent to India": 1836.95,
         "TV & streaming": 63.16,
         "Zelle to people": 119,
         "Kids": 1254.2,
         "Shopping": 92.75,
-        "Health & personal care": 826.69,
+        "Health & personal care": 872.71,
         "Travel & fun": 1983.42,
         "Restaurants & food": 543.82,
         "Groceries": 365.8,
         "Amazon": 293.77,
-        "Gas & car": 142.88
+        "Gas & car": 167.88
       },
       "ai": {
-        "Anthropic": 15
+        "Anthropic": 115
       },
       "fees": [
         {
@@ -30758,6 +30758,33 @@
           "k": "7309"
         },
         {
+          "id": "qmD3Aq7139Se8XyyywaMHwBg8owOxaF1PAM8n",
+          "d": "12-23",
+          "n": "Fresh Style BarberShop",
+          "a": 46.02,
+          "g": "Health & personal care",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
+          "id": "BMpnzkvyn0txKMooo4gJFvRmJ6vgkjtvQOXwQ",
+          "d": "12-23",
+          "n": "NJ E-ZPass",
+          "a": 25,
+          "g": "Gas & car",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
+          "id": "3rVJpdMRJzIDyEaaad5PfgoLPagEVzIPQOkwx",
+          "d": "12-23",
+          "n": "Anthropic",
+          "a": 100,
+          "g": "Recurring",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
           "id": "pwX1ex4pBrHyoNAPAoZrIV0Dy6AVazUrne9xE",
           "d": "12-23",
           "n": "Walmart",
@@ -30787,7 +30814,7 @@
           "k": "7309"
         }
       ],
-      "days": 24,
+      "days": 25,
       "days_in_month": 31
     }
   },
@@ -30797,7 +30824,7 @@
       "nickname": "wf",
       "name": "WELLS FARGO ACTIVE CASH VISA CARD ...9762",
       "mask": "9762",
-      "balance": 2726.18,
+      "balance": 2897.2,
       "limit": 3000,
       "payments": [
         {
@@ -30848,7 +30875,7 @@
       "statement_date": "2026-12-02",
       "statement_date_estimated": true,
       "paid_since_statement": 1000,
-      "remaining_due": 2726.18
+      "remaining_due": 2897.2
     },
     {
       "bank": "BofA",
@@ -31065,10 +31092,10 @@
         }
       ],
       "source": "estimated",
-      "due_date": "2027-01-20",
-      "due_basis": "statement closed ~2026-11-25 (interest posted) + 25 days",
+      "due_date": "2027-01-19",
+      "due_basis": "statement closed ~2026-12-25 (interest posted) + 25 days",
       "due_estimated": true,
-      "statement_date": "2026-11-25",
+      "statement_date": "2026-12-25",
       "statement_date_estimated": true,
       "paid_since_statement": 0,
       "remaining_due": 1.99
@@ -31097,8 +31124,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-24T23:01:54.011Z",
-  "rebuilt_at": "2026-12-24T23:01:54.640Z",
+  "generated_at": "2026-12-25T11:01:52.263Z",
+  "rebuilt_at": "2026-12-25T11:01:52.938Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -31141,10 +31168,10 @@
           "8036",
           "9762"
         ],
-        "txns": 698,
+        "txns": 701,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-12-22"
+        "last_txn": "2026-12-23"
       },
       {
         "nickname": "pnc",
@@ -31177,23 +31204,17 @@
           "5677",
           "9715"
         ],
-        "txns": 427,
+        "txns": 425,
         "pages": 2,
         "truncated": false,
         "last_txn": "2026-12-24"
       },
       {
         "nickname": "zillow",
-        "ok": true,
-        "accounts": 1,
-        "source": "PLAID_TOKEN_ZILLOW",
-        "masks": [
-          "4351"
-        ],
-        "txns": 10,
-        "pages": 1,
-        "truncated": false,
-        "last_txn": "2026-12-10"
+        "ok": false,
+        "accounts": 0,
+        "error": "ITEM_LOGIN_REQUIRED",
+        "source": "PLAID_TOKEN_ZILLOW"
       },
       {
         "nickname": "discover",
@@ -31226,22 +31247,23 @@
       }
     ],
     "failed": [
-      "td (NO_ACCOUNTS)"
+      "td (NO_ACCOUNTS)",
+      "zillow (ITEM_LOGIN_REQUIRED)"
     ],
     "forced_refresh": [
-      "pnc",
       "discover",
+      "pnc",
       "robin",
       "wifebofa",
-      "bofa",
       "wf",
-      "zillow"
+      "bofa"
     ],
     "refresh_errors": {
-      "td": "NO_ACCOUNTS"
+      "td": "NO_ACCOUNTS",
+      "zillow": "ITEM_LOGIN_REQUIRED"
     },
     "cached_balances": [],
-    "txns_fetched": 1572,
+    "txns_fetched": 1563,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
