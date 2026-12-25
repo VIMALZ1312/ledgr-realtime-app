@@ -302,8 +302,10 @@ function buildStructuredData(accounts, transactions) {
     last_amount: m.amounts[m.amounts.length - 1],
   })).sort((a, b) => b.months - a.months || b.avg_amount - a.avg_amount);
 
-  const zelle = transactions.filter(t => (t.name || '').toLowerCase().includes('zelle') && t.amount < 0).map(t => ({
-    from: t.name.replace(/zelle/i, '').trim(), amount: Math.abs(t.amount), period: t.date.substring(0, 7),
+  // "ZELLE FROM …" (BofA/WF) and "ZEL FROM …" (PNC) both count.
+  const ZELLE_RE = /\bzel(le)?\b/i;
+  const zelle = transactions.filter(t => ZELLE_RE.test(t.name || '') && t.amount < 0).map(t => ({
+    from: t.name.replace(ZELLE_RE, '').trim(), amount: Math.abs(t.amount), period: t.date.substring(0, 7),
     period_label: new Date(t.date + 'T00:00:00').toLocaleString('en-US', { month: 'long', year: 'numeric' }),
   }));
 
