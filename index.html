@@ -423,6 +423,33 @@ body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:14.5px;-webk
 .ms-kpis{margin-bottom:10px;gap:8px;}
 .ms-kpi{padding:9px 12px;}
 .ms-kpi-v{font-size:19px;}
+/* Recurring by date — ledger layout */
+.rv{max-width:620px}
+.rv-top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--muted);padding:0 0 8px}
+.rv-top b{color:var(--text)}
+.rv-leg{display:flex;align-items:center;gap:5px;font-size:11px}
+.rv-leg .rv-dot{margin-left:6px}
+.rv-day{border-top:1px solid var(--border2);padding:8px 0 6px}
+.rv-day.flash{background:var(--s2);border-radius:8px}
+.rv-dh{display:flex;align-items:center;gap:8px;margin-bottom:3px}
+.rv-date{font-size:11px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;color:var(--muted)}
+.rv-tag{font-size:9.5px;font-weight:700;color:#d4566f;background:color-mix(in srgb,#f2788f 16%,transparent);border-radius:999px;padding:1px 7px}
+.rv-tag.today{color:var(--purple);background:color-mix(in srgb,var(--purple) 14%,transparent)}
+.rv-dt{margin-left:auto;margin-right:22px;font-size:12px;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
+.rv-it{display:grid;grid-template-columns:8px minmax(0,1fr) 92px 72px 16px;align-items:center;column-gap:10px;padding:3px 0;font-size:13px}
+.rv-n{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--text)}
+.rv-ac{font-size:10.5px;color:var(--muted2);font-family:IBM Plex Mono,monospace;white-space:nowrap;text-align:right}
+.rv-a{text-align:right;font-weight:600;font-variant-numeric:tabular-nums;color:var(--text)}
+.rv-a.late{color:var(--red)}
+.rv-dot{display:inline-block;width:7px;height:7px;border-radius:50%;flex-shrink:0}
+.rv-dot.paid{background:var(--green)}
+.rv-dot.due{border:1.5px solid var(--muted2);width:5px;height:5px}
+.rv-dot.late{background:var(--red)}
+.rv-x{border:none;background:none;color:var(--muted2);font-size:11px;cursor:pointer;padding:0;opacity:0;transition:opacity .15s}
+.rv-it:hover .rv-x{opacity:1}
+@media (hover:none){.rv-x{opacity:.45}}
+@media (max-width:480px){.rv-it{grid-template-columns:8px minmax(0,1fr) 64px 16px}.rv-ac{display:none}}
+
 /* Person spend → categories modal */
 .pc-cat{display:grid;grid-template-columns:12px 22px minmax(0,1fr) auto;grid-template-rows:auto 4px;column-gap:8px;row-gap:5px;align-items:center;padding:9px 2px;border-bottom:1px solid var(--border2);cursor:pointer}
 .pc-cat:hover{background:var(--s2)}
@@ -1264,8 +1291,8 @@ function renderDashboard(netBal, cashBal, cardBal){
 // tx_out already leaves out card payments and moves between our own accounts,
 // so counting checking alongside the cards does not double-count.
 var PEOPLE = [
-  { name:'Vimal',     income:['7309','3068'], incomeLbl:'BofA ••7309 · Wells Fargo', cards:'others', checking:['7309'] },
-  { name:'Chaitanya', income:['9715'],        incomeLbl:'BofA ••9715',               cards:'wife',   checking:['9715'] }
+  { name:'Vimal',     income:['7309','3068'], zelle:['5961'], incomeLbl:'BofA ••7309 · Wells Fargo · Zelle', cards:'others', checking:['7309'] },
+  { name:'Chaitanya', income:['9715'],        zelle:[],       incomeLbl:'BofA ••9715 · Zelle',             cards:'wife',   checking:['9715'] }
 ];
 function personSplit(p){
   var cf = (D.cashflow || {})[p]; if(!cf) return null;
@@ -1276,7 +1303,9 @@ function personSplit(p){
   });
   var tx = function(x){ return { id:x.id, date:x.d, desc:niceName(x.n), amount:x.a, bank:x.b, mask:x.k, category:x.g }; };
   return PEOPLE.map(function(pp){
-    var inc = (cf.tx_in || []).filter(function(x){ return pp.income.indexOf(x.k) >= 0; });
+    // Income = everything into the income accounts (incl. Zelle received there)
+    // + Zelle received on any extra account listed in pp.zelle (e.g. PNC).
+    var inc = (cf.tx_in || []).filter(function(x){ return pp.income.indexOf(x.k) >= 0 || ((pp.zelle || []).indexOf(x.k) >= 0 && /\bZEL(LE)?\b/i.test(x.n || '')); });
     var set = pp.cards === 'wife' ? wifeCards : otherCards;
     var chk = pp.checking || [];
     var out = (cf.tx_out || []).filter(function(x){ return set[x.k] || chk.indexOf(x.k) >= 0; });
@@ -1422,34 +1451,28 @@ function recurringBody(b, which){
   var heavyAt = Math.max(300, s.total * 0.2);
   var html = '';
 
+  var acLbl = function(x){ return x.b ? (BANK_SHORT[x.b] || x.b) + (x.k ? ' ••'+x.k : '') : ''; };
+  var stOf = function(x){ return x.st === 'paid' ? 'paid' : x.st === 'late' ? 'late' : 'due'; };
+  html += '<div class="rv"><div class="rv-top"><span>'+fmt(s.total)+' total'+(which === 'this' && s.left > 0 ? ' · <b>'+fmt(s.left)+'</b> still to come' : '')+'</span>'
+    + '<span class="rv-leg">'+(which === 'this' ? '<i class="rv-dot paid"></i>paid <i class="rv-dot due"></i>expected <i class="rv-dot late"></i>not seen' : 'all expected')+'</span></div>';
   s.days.forEach(function(g){
     var dt = new Date(s.p+'-'+('0'+g.day).slice(-2)+'T00:00:00');
     var heavy = g.items.length >= 4 || g.total >= heavyAt;
-    var id = 'rcd-'+g.day;
-    var names = g.items.map(function(x){
-      return '<div class="rc-line"><span class="rc-line-n">'+esc(x.name)+'</span><span class="rc-line-a">'+(x.st === 'paid' ? '' : '~')+fmt(x.a)+'</span></div>';
-    }).join('');
-    var acctBits = Object.keys(g.accts).sort(function(x,y){ return g.accts[y] - g.accts[x]; })
-      .map(function(k){ return '<b>'+fmt(g.accts[k])+'</b> from '+esc(k); });
-    if(g.card) acctBits.push('<b>'+fmt(g.card)+'</b> on cards');
-    var st = which === 'next' ? 'expected'
-      : g.paid ? 'paid ✓'
-      : g.late ? g.late+' not seen yet'
-      : g.day === today ? 'today' : g.day < today ? 'partly paid' : 'in '+(g.day - today)+' day'+(g.day - today > 1 ? 's' : '');
-    html += '<div class="rc-day'+(heavy ? ' heavy' : '')+(which === 'this' && g.paid ? ' done' : '')+'" id="'+id+'" onclick="var e=this.nextElementSibling;e.hidden=!e.hidden">'
-      + '<div class="rc-date"><div class="rc-dow">'+dt.toLocaleString('en-US',{weekday:'short'})+'</div><div class="rc-dnum">'+g.day+'</div></div>'
-      + '<div class="rc-main">'+names
-      +   '<div class="rc-acct">'+acctBits.join(' · ')+'</div></div>'
-      + '<div class="rc-right"><div class="rc-amt">'+(which === 'next' || !g.paid ? '~' : '')+fmt(g.total)+'</div>'
-      +   '<div class="rc-st'+(g.late ? ' late' : '')+'">'+st+'</div>'
-      +   (heavy ? '<span class="rc-flag">Big day</span>' : '')+'</div></div>';
-    html += '<div class="rc-items" hidden>' + g.items.map(function(x){
-      return '<div class="rc-item"><span class="rc-item-n">'+esc(x.name)+'<span class="rc-item-m">'+esc(x.g || '')+(x.b ? ' · '+esc(x.b)+(x.k ? ' ••'+esc(x.k) : '') : '')+'</span></span>'
-        + '<span class="rc-item-a'+(x.st === 'late' ? ' late' : '')+'">'+(x.st === 'paid' ? '' : '~')+fmt2(x.a)
-        + (x.st === 'late' ? '<span class="rc-item-m">not seen yet</span>' : x.st === 'due' ? '<span class="rc-item-m">expected</span>' : '<span class="rc-item-m">paid</span>')+'</span>'
-        + '<button class="rc-hide" title="Not recurring — remove from this view" onclick="event.stopPropagation();rcHide('+rcKeyIdx(x.key)+',true)">✕</button></div>';
-    }).join('') + '</div>';
+    var isToday = which === 'this' && g.day === today;
+    html += '<div class="rv-day'+(which === 'this' && g.paid ? ' done' : '')+'" id="rcd-'+g.day+'">'
+      + '<div class="rv-dh"><span class="rv-date">'+dt.toLocaleString('en-US',{weekday:'short'})+', '+dt.toLocaleString('en-US',{month:'short'})+' '+g.day+'</span>'
+      + (isToday ? '<span class="rv-tag today">Today</span>' : '') + (heavy ? '<span class="rv-tag">Big day</span>' : '')
+      + '<span class="rv-dt">'+(g.items.length > 1 ? fmt(g.total) : '')+'</span></div><div class="rv-its">'
+      + g.items.map(function(x){
+          var st = which === 'next' ? 'due' : stOf(x);
+          return '<div class="rv-it"><i class="rv-dot '+st+'" title="'+(st === 'paid' ? 'Paid' : st === 'late' ? 'Not seen yet' : 'Expected')+'"></i>'
+            + '<span class="rv-n" title="'+esc(x.g || '')+'">'+esc(x.name)+'</span>'
+            + '<span class="rv-ac">'+esc(acLbl(x))+'</span>'
+            + '<span class="rv-a'+(st === 'late' ? ' late' : '')+'">'+(st === 'paid' ? '' : '~')+fmt(x.a)+'</span>'
+            + '<button class="rv-x" title="Not recurring — remove from this view" onclick="rcHide('+rcKeyIdx(x.key)+',true)">✕</button></div>';
+        }).join('') + '</div></div>';
   });
+  html += '</div>';
   var hidden = Object.keys(NOT_RECURRING);
   if(hidden.length) html += '<div class="rc-hidden">Not recurring (hidden): ' + hidden.map(function(k){
       return '<button class="rc-unhide" onclick="rcHide('+rcKeyIdx(k)+',false)">'+esc(k.replace(/\b\w/g,function(c){ return c.toUpperCase(); }))+' ↺</button>';
