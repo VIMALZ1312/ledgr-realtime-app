@@ -1244,12 +1244,14 @@ function renderDashboard(netBal, cashBal, cardBal){
 
 // ── Who earned & spent (Overview, under the two month bars) ────────────────
 // Vimal: income into BofA checking ••7309 and Wells Fargo checking; spend on
-// every credit card except the wife's BofA login. Chaitanya: income into BofA
-// checking ••9715; spend on the cards under the wife's BofA login (wifebofa).
-// Card spend only: checking-account bills (mortgage etc.) stay in the bars above.
+// every credit card except the wife's BofA login, plus what leaves BofA checking
+// ••7309 (mortgage, loans, bills paid from checking). Chaitanya: income into
+// BofA checking ••9715; spend on the cards under the wife's BofA login.
+// tx_out already leaves out card payments and moves between our own accounts,
+// so counting checking alongside the cards does not double-count.
 var PEOPLE = [
-  { name:'Vimal',     income:['7309','3068'], incomeLbl:'BofA ••7309 · Wells Fargo', cards:'others' },
-  { name:'Chaitanya', income:['9715'],        incomeLbl:'BofA ••9715',               cards:'wife' }
+  { name:'Vimal',     income:['7309','3068'], incomeLbl:'BofA ••7309 · Wells Fargo', cards:'others', checking:['7309'] },
+  { name:'Chaitanya', income:['9715'],        incomeLbl:'BofA ••9715',               cards:'wife',   checking:[] }
 ];
 function personSplit(p){
   var cf = (D.cashflow || {})[p]; if(!cf) return null;
@@ -1262,34 +1264,35 @@ function personSplit(p){
   return PEOPLE.map(function(pp){
     var inc = (cf.tx_in || []).filter(function(x){ return pp.income.indexOf(x.k) >= 0; });
     var set = pp.cards === 'wife' ? wifeCards : otherCards;
-    var out = (cf.tx_out || []).filter(function(x){ return set[x.k]; });
+    var chk = pp.checking || [];
+    var out = (cf.tx_out || []).filter(function(x){ return set[x.k] || chk.indexOf(x.k) >= 0; });
     var cardNames = Object.keys(set).map(function(m){
       var a = (D.all_accounts || []).filter(function(z){ return z.mask === m; })[0];
       return a ? (BANK_SHORT[a.bank] || a.bank) + ' ••' + m : '••' + m;
     });
     var sum = function(l){ return l.reduce(function(t,x){ return t + x.a; }, 0); };
-    return { name:pp.name, incomeLbl:pp.incomeLbl, cardLbl: pp.cards === 'wife' ? 'BofA card ••' + Object.keys(set).join(' ••') : cardNames.length + ' cards',
-             cardTitle: cardNames.join(', '), inc:sum(inc), out:sum(out), incTx:inc.map(tx), outTx:out.map(tx) };
+    return { name:pp.name, hasChk: chk.length > 0, incomeLbl:pp.incomeLbl, cardLbl: (pp.cards === 'wife' ? 'BofA card ••' + Object.keys(set).join(' ••') : cardNames.length + ' cards') + chk.map(function(m){ return ' + checking ••' + m; }).join(''),
+             cardTitle: cardNames.concat(chk.map(function(m){ return 'BofA checking ••' + m; })).join(', '), inc:sum(inc), out:sum(out), incTx:inc.map(tx), outTx:out.map(tx) };
   });
 }
 function renderPeople(b){
   var rows = personSplit(b.cur); if(!rows) return '';
   window._ppl = rows;
   var mon = new Date(b.cur+'-15T00:00:00').toLocaleString('en-US',{month:'long'});
-  var html = '<div class="panel pp-panel"><div class="panel-head"><div class="panel-title">Income &amp; card spend · '+mon+'</div><div class="panel-action">tap a number</div></div>'
+  var html = '<div class="panel pp-panel"><div class="panel-head"><div class="panel-title">Income &amp; spend · '+mon+'</div><div class="panel-action">tap a number</div></div>'
     + '<div class="pp-grid">';
   rows.forEach(function(r, i){
     html += '<div class="pp-card">'
       + '<div class="pp-name"><span class="pp-av">'+r.name[0]+'</span>'+esc(r.name)+'</div>'
       + '<div class="pp-row" onclick="pplShow('+i+',\'in\')"><div><div class="pp-l">Income</div><div class="pp-s">'+esc(r.incomeLbl)+'</div></div><div class="pp-v in">'+fmt(r.inc)+'</div></div>'
-      + '<div class="pp-row" onclick="pplShow('+i+',\'out\')" title="'+esc(r.cardTitle)+'"><div><div class="pp-l">Card spend</div><div class="pp-s">'+esc(r.cardLbl)+'</div></div><div class="pp-v out">'+fmt(r.out)+'</div></div>'
+      + '<div class="pp-row" onclick="pplShow('+i+',\'out\')" title="'+esc(r.cardTitle)+'"><div><div class="pp-l">'+(r.hasChk ? 'Spend' : 'Card spend')+'</div><div class="pp-s">'+esc(r.cardLbl)+'</div></div><div class="pp-v out">'+fmt(r.out)+'</div></div>'
       + '</div>';
   });
   return html + '</div></div>';
 }
 function pplShow(i, dir){
   var r = (window._ppl || [])[i]; if(!r) return;
-  showTxns(r.name + (dir === 'in' ? ' · income' : ' · card spend'), dir === 'in' ? r.incTx : r.outTx, dir === 'in' ? 'var(--green)' : 'var(--text)');
+  showTxns(r.name + (dir === 'in' ? ' · income' : (r.hasChk ? ' · spend' : ' · card spend')), dir === 'in' ? r.incTx : r.outTx, dir === 'in' ? 'var(--green)' : 'var(--text)');
 }
 
 // ── Recurring by date (Overview, under "Everything else") ──────────────────
