@@ -16,7 +16,7 @@
       "outflows": 0
     },
     "wf": {
-      "balance": 2940.2999999999997,
+      "balance": 2540.2999999999997,
       "is_credit": true,
       "period_label": "Live",
       "wf_checking": 1
@@ -147,8 +147,8 @@
       "mask": "9762",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 2938.31,
-      "available": 58,
+      "balance": 2538.31,
+      "available": 458,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -311,9 +311,9 @@
   ],
   "net_worth": {
     "total_checking": 82692.12,
-    "total_credit": 3619.2599999999993,
+    "total_credit": 3219.2599999999993,
     "total_loans": 384060.32,
-    "net": -304987.46
+    "net": -304587.46
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -31003,7 +31003,7 @@
       "nickname": "wf",
       "name": "WELLS FARGO ACTIVE CASH VISA CARD ...9762",
       "mask": "9762",
-      "balance": 2938.31,
+      "balance": 2538.31,
       "limit": 3000,
       "payments": [
         {
@@ -31054,7 +31054,7 @@
       "statement_date": "2026-12-02",
       "statement_date_estimated": true,
       "paid_since_statement": 1000,
-      "remaining_due": 2938.31
+      "remaining_due": 2538.31
     },
     {
       "bank": "BofA",
@@ -31303,8 +31303,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-26T11:01:54.350Z",
-  "rebuilt_at": "2026-12-26T11:01:55.003Z",
+  "generated_at": "2026-12-26T13:55:41.065Z",
+  "rebuilt_at": "2026-12-26T13:55:41.704Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -31347,7 +31347,7 @@
           "8036",
           "9762"
         ],
-        "txns": 705,
+        "txns": 706,
         "pages": 2,
         "truncated": false,
         "last_txn": "2026-12-26"
@@ -31440,14 +31440,14 @@
       "zillow",
       "robin",
       "wifebofa",
-      "bofa",
-      "wf"
+      "wf",
+      "bofa"
     ],
     "refresh_errors": {
       "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1579,
+    "txns_fetched": 1580,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
