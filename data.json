@@ -2,7 +2,7 @@
   "kpis": {
     "income": 16652.78,
     "income_period": "December 2026",
-    "true_outflows": 6601.21,
+    "true_outflows": 6656.32,
     "outflows_period": "December 2026",
     "investments": 0,
     "india_total": 1083.67
@@ -16,10 +16,10 @@
       "outflows": 0
     },
     "wf": {
-      "balance": 2899.1899999999996,
+      "balance": 2940.2999999999997,
       "is_credit": true,
       "period_label": "Live",
-      "wf_checking": 0
+      "wf_checking": 1
     },
     "td": {
       "balance": 0,
@@ -119,8 +119,8 @@
       "mask": "3068",
       "type": "depository",
       "subtype": "checking",
-      "balance": 0,
-      "available": null,
+      "balance": 1,
+      "available": 1,
       "is_credit": false,
       "is_loan": false,
       "is_checking": true,
@@ -147,8 +147,8 @@
       "mask": "9762",
       "type": "credit",
       "subtype": "credit card",
-      "balance": 2897.2,
-      "available": 78,
+      "balance": 2938.31,
+      "available": 58,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -274,7 +274,7 @@
       "type": "credit",
       "subtype": "credit card",
       "balance": 80.91,
-      "available": 9919,
+      "available": 9905,
       "is_credit": true,
       "is_loan": false,
       "is_checking": false,
@@ -310,10 +310,10 @@
     }
   ],
   "net_worth": {
-    "total_checking": 82691.12,
-    "total_credit": 3578.1499999999996,
+    "total_checking": 82692.12,
+    "total_credit": 3619.2599999999993,
     "total_loans": 384060.32,
-    "net": -304947.35
+    "net": -304987.46
   },
   "india": {
     "hdfc_usd": 283.43,
@@ -326,18 +326,19 @@
   "spending": {
     "TV & streaming": 512.5600000000001,
     "Recurring": 10787.439999999999,
-    "Gas & car": 3315.0700000000006,
+    "Gas & car": 3335.5900000000006,
     "Travel & fun": 9745,
     "Shopping": 17162.04,
     "Amazon": 3608.7799999999997,
     "Kids": 8453.71,
     "Groceries": 9415.470000000001,
-    "Restaurants & food": 5760.56,
+    "Restaurants & food": 5781.15,
     "Health & personal care": 4177.24,
     "Temple & gifts": 343.76,
     "Home & help": 1671.1299999999999,
     "Legal & immigration": 5096.13,
     "Zelle to people": 101,
+    "Other": 14,
     "Taxes & govt": 17896.32,
     "Bank & card fees": 13.23
   },
@@ -493,10 +494,28 @@
       "period_label": "November 2026"
     },
     {
+      "from": "FROM RAKESH KUMAR GALANNAGARI ON 12/25 RE",
+      "amount": 1,
+      "period": "2026-12",
+      "period_label": "December 2026"
+    },
+    {
       "from": "FROM AHMED MOHAMMED",
       "amount": 483.9,
       "period": "2026-04",
       "period_label": "April 2026"
+    },
+    {
+      "from": "FROM DEEPAK REDDY DEVULAPALLY",
+      "amount": 40.71,
+      "period": "2026-03",
+      "period_label": "March 2026"
+    },
+    {
+      "from": "FROM SAIREDDY KASTHURI",
+      "amount": 30,
+      "period": "2026-03",
+      "period_label": "March 2026"
     },
     {
       "from": "FROM VIMALRAJ LOGANATHAN",
@@ -505,10 +524,40 @@
       "period_label": "March 2026"
     },
     {
+      "from": "FROM DEEPAK REDDY DEVULAPALLY",
+      "amount": 40.71,
+      "period": "2026-04",
+      "period_label": "April 2026"
+    },
+    {
+      "from": "FROM DEEPAK REDDY DEVULAPALLY",
+      "amount": 40.71,
+      "period": "2026-05",
+      "period_label": "May 2026"
+    },
+    {
+      "from": "FROM VIMAL RAJ LOGANATHAN",
+      "amount": 30,
+      "period": "2026-06",
+      "period_label": "June 2026"
+    },
+    {
+      "from": "FROM DEEPAK REDDY DEVULAPALLY",
+      "amount": 40.71,
+      "period": "2026-06",
+      "period_label": "June 2026"
+    },
+    {
       "from": "FROM VIMALRAJ LOGANATHAN",
       "amount": 500,
       "period": "2026-11",
       "period_label": "November 2026"
+    },
+    {
+      "from": "FROM DEEPAK REDDY DEVULAPALLY",
+      "amount": 40.71,
+      "period": "2026-12",
+      "period_label": "December 2026"
     },
     {
       "from": "payment from RAKESH VISTARAKULA for \"Enjoy\"; Conf# txd9tvy96",
@@ -616,6 +665,14 @@
       "amount": 12.76,
       "category": "Gas/Travel",
       "bank": "BofA",
+      "pending": true
+    },
+    {
+      "date": "12-26",
+      "desc": "OpenArt",
+      "amount": 14,
+      "category": "Entertainment",
+      "bank": "Robinhood",
       "pending": true
     }
   ],
@@ -735,9 +792,9 @@
     {
       "desc": "Dunkin'",
       "category": "Restaurants",
-      "count": 11,
+      "count": 13,
       "months": 8,
-      "avg_amount": 7.55,
+      "avg_amount": 7.97,
       "last_amount": 10.36
     },
     {
@@ -1626,7 +1683,7 @@
       "income": 16652.78,
       "bofa_income": 16652.78,
       "td_income": 0,
-      "outflows": 6601.21,
+      "outflows": 6656.32,
       "xoom": 0,
       "investments": 0
     }
@@ -10294,12 +10351,13 @@
         "Health & personal care": 872.71,
         "Kids": 834.2,
         "Travel & fun": 1983.42,
-        "Restaurants & food": 543.82,
+        "Restaurants & food": 564.41,
         "Groceries": 365.8,
         "Amazon": 293.77,
-        "Gas & car": 180.64
+        "Gas & car": 201.16,
+        "Other": 14
       },
-      "total": 6689.77,
+      "total": 6744.88,
       "transactions": [
         {
           "id": "Mm41XXQDq0tj64Z9mPYpHVX0eB9AjZtpZ4vJE",
@@ -10946,6 +11004,48 @@
           "refund": false
         },
         {
+          "id": "qmD3Aq7139Se8XyyywaquA7Vo3LbqEf1Je7O3",
+          "date": "12-24",
+          "desc": "Dunkin'",
+          "amount": 11.4,
+          "category": "Restaurants & food",
+          "city": "Waterfall",
+          "state": "PA",
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "BMpnzkvyn0txKMooo4gnSEwa6O58Z9Hv96rMe",
+          "date": "12-24",
+          "desc": "Dunkin'",
+          "amount": 9.19,
+          "category": "Restaurants & food",
+          "city": "Waterfall",
+          "state": "PA",
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "3rVJpdMRJzIDyEaaad5KTXjMaxqNOAtPKbRY6",
+          "date": "12-24",
+          "desc": "Brunswick Roadtrip",
+          "amount": 20.52,
+          "category": "Gas & car",
+          "city": "Monmouth Junction",
+          "state": "NJ",
+          "bank": "Wells Fargo",
+          "account_id": "wry0agwK05I7rpdddQjYh4nQ4mj376tweAYXM",
+          "mask": "9762",
+          "pending": false,
+          "refund": false
+        },
+        {
           "id": "K7KyXPmNBgCRMgyXyMzyF7QZNenZ75Tmoj67d",
           "date": "12-01",
           "desc": "Kumon",
@@ -11233,6 +11333,20 @@
           "category": "Restaurants & food",
           "city": "Mendham",
           "state": "NJ",
+          "bank": "Robinhood",
+          "account_id": "5MB5q7zqbKTgrg69ZA7muD1V9Od3wPU14MOok",
+          "mask": "1345",
+          "pending": false,
+          "refund": false
+        },
+        {
+          "id": "PPQdE5oEeVUPaP6w0bONUxejKAng3qtoYwn0N",
+          "date": "12-26",
+          "desc": "OpenArt",
+          "amount": 14,
+          "category": "Other",
+          "city": null,
+          "state": "CA",
           "bank": "Robinhood",
           "account_id": "5MB5q7zqbKTgrg69ZA7muD1V9Od3wPU14MOok",
           "mask": "1345",
@@ -17886,6 +18000,16 @@
       "state": "OH",
       "period": "2026-06",
       "period_label": "June 2026"
+    },
+    {
+      "date": "12-26",
+      "desc": "OpenArt",
+      "amount": 14,
+      "category": "Entertainment",
+      "city": null,
+      "state": "CA",
+      "period": "2026-12",
+      "period_label": "December 2026"
     }
   ],
   "fixed_obligations": {
@@ -30010,8 +30134,8 @@
         "other_in": 40.71
       },
       "spent": {
-        "total": 13674.16,
-        "purchases": 6627.67,
+        "total": 13715.27,
+        "purchases": 6668.78,
         "refunds": 84.23,
         "loans": 4732.33,
         "fees": 22.44,
@@ -30035,10 +30159,10 @@
         "Shopping": 92.75,
         "Health & personal care": 872.71,
         "Travel & fun": 1983.42,
-        "Restaurants & food": 543.82,
+        "Restaurants & food": 564.41,
         "Groceries": 365.8,
         "Amazon": 293.77,
-        "Gas & car": 167.88
+        "Gas & car": 188.4
       },
       "ai": {
         "Anthropic": 115
@@ -30820,6 +30944,33 @@
           "g": "Shopping",
           "b": "BofA",
           "k": "2776"
+        },
+        {
+          "id": "qmD3Aq7139Se8XyyywaquA7Vo3LbqEf1Je7O3",
+          "d": "12-24",
+          "n": "Dunkin'",
+          "a": 11.4,
+          "g": "Restaurants & food",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
+          "id": "BMpnzkvyn0txKMooo4gnSEwa6O58Z9Hv96rMe",
+          "d": "12-24",
+          "n": "Dunkin'",
+          "a": 9.19,
+          "g": "Restaurants & food",
+          "b": "Wells Fargo",
+          "k": "9762"
+        },
+        {
+          "id": "3rVJpdMRJzIDyEaaad5KTXjMaxqNOAtPKbRY6",
+          "d": "12-24",
+          "n": "Brunswick Roadtrip",
+          "a": 20.52,
+          "g": "Gas & car",
+          "b": "Wells Fargo",
+          "k": "9762"
         }
       ],
       "tx_moved": [
@@ -30842,7 +30993,7 @@
           "k": "7309"
         }
       ],
-      "days": 25,
+      "days": 26,
       "days_in_month": 31
     }
   },
@@ -30852,7 +31003,7 @@
       "nickname": "wf",
       "name": "WELLS FARGO ACTIVE CASH VISA CARD ...9762",
       "mask": "9762",
-      "balance": 2897.2,
+      "balance": 2938.31,
       "limit": 3000,
       "payments": [
         {
@@ -30903,7 +31054,7 @@
       "statement_date": "2026-12-02",
       "statement_date_estimated": true,
       "paid_since_statement": 1000,
-      "remaining_due": 2897.2
+      "remaining_due": 2938.31
     },
     {
       "bank": "BofA",
@@ -31152,8 +31303,8 @@
       "hidden_at": "2026-11-21T22:17:39.649Z"
     }
   ],
-  "generated_at": "2026-12-25T23:01:53.214Z",
-  "rebuilt_at": "2026-12-25T23:01:53.886Z",
+  "generated_at": "2026-12-26T11:01:54.350Z",
+  "rebuilt_at": "2026-12-26T11:01:55.003Z",
   "source": "plaid_realtime",
   "statement_count": "8 live accounts",
   "sync_status": {
@@ -31196,10 +31347,10 @@
           "8036",
           "9762"
         ],
-        "txns": 701,
+        "txns": 705,
         "pages": 2,
         "truncated": false,
-        "last_txn": "2026-12-23"
+        "last_txn": "2026-12-26"
       },
       {
         "nickname": "pnc",
@@ -31274,10 +31425,10 @@
           "7397",
           "7724"
         ],
-        "txns": 98,
+        "txns": 99,
         "pages": 1,
         "truncated": false,
-        "last_txn": "2026-12-22"
+        "last_txn": "2026-12-26"
       }
     ],
     "failed": [
@@ -31296,7 +31447,7 @@
       "td": "NO_ACCOUNTS"
     },
     "cached_balances": [],
-    "txns_fetched": 1574,
+    "txns_fetched": 1579,
     "liabilities_cards": 0,
     "liabilities_errors": {
       "bofa": "ADDITIONAL_CONSENT_REQUIRED",
